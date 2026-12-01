@@ -23,3 +23,18 @@ Append-only. Format: CLAUDE.md section 14.1.
   - An amount left unconfirmed when focus leaves the search is dropped rather than added, so nothing goes in the fridge silently.
 - **Requirements:** FR-01, FR-10, FR-11, NFR-02
 - **Commit / PR:** see `git log` on feature/search-tweaks
+
+### 2026-12-01 18:45 · feature/open-on-results
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** logic
+- **Core prompt for slides:** no
+- **Prompt (verbatim):**
+  > Well, so when moving to the recipe tab, the first time the first screen loads, and after that the recipes are loaded, even though some filters are selected. Make it so the website first checks if there are selected filters, and if so, loads the page with the recipes, not the first page. Thank you very much.
+- **AI output:** `components/recipes/RecipesScreen.tsx`: a layout effect checks the saved fridge, price range, filters and sort before the first paint and, if any is set, starts the search at once (skeleton cards while loading). The screen is invisible until the saved state is read, and layout transitions are switched on only from the next frame, so nothing glides into place on open. Decision D-31, FR-09 updated.
+- **Human in the loop:** the teammate reported the behaviour and set the rule. The AI widened "filters" to everything that can start a search since D-29 (price range, filters, sort, ingredients), to keep one rule. Pending PR review.
+- **AI issues found:**
+  - The old code only auto-searched with ingredients in the fridge, and even then showed the start screen for the 500 ms simulated wait, because results only counted as "shown" once the answer arrived.
+  - React's lint rule against setState in an effect fired; here the extra render before paint is the point (the saved state lives in localStorage), so it is disabled for that one line with a comment.
+  - Checked frame by frame in the static Pages build, on a direct open and on a tab switch from Fridge: with something saved, the first visible frame is the results; with nothing saved, the start screen.
+- **Requirements:** FR-09, FR-10
+- **Commit / PR:** see `git log` on feature/open-on-results

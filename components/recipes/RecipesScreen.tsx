@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowsDownUp, CaretDown, SlidersHorizontal, Wallet } from "@phosphor-icons/react";
 import { BudgetSheet } from "@/components/recipes/BudgetSheet";
 import { FilterSheet } from "@/components/recipes/FilterSheet";
@@ -172,13 +172,24 @@ export function RecipesScreen() {
     [send, reset],
   );
 
-  // Coming back with a filled fridge: fetch the results straight away.
+  /*
+    Opening the tab with ingredients, a price, filters or a sort already saved goes straight to the
+    results, with skeleton cards while they load, instead of showing the start screen first (D-31).
+    A layout effect, so the choice is made before the first paint and the start screen never flashes.
+  */
   const started = useRef(false);
-  useEffect(() => {
+  const [settled, setSettled] = useState(false);
+  useLayoutEffect(() => {
     if (!hydrated || started.current) return;
     started.current = true;
-    if (hasItems) send();
-  }, [hydrated, hasItems, send]);
+    // The saved state lives in localStorage (an external store) and is only readable after hydration; switching
+    // to the results here, before paint, is the point, so the extra render is intended.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (Object.keys(fridgeStore.get()).length > 0 || hasCriteria()) search();
+    // Layout transitions only from the next frame on, so the screen doesn't glide into place on open.
+    const frame = requestAnimationFrame(() => setSettled(true));
+    return () => cancelAnimationFrame(frame);
+  }, [hydrated, search]);
 
   // "Add ingredients" on the Fridge screen links here with #add.
   useEffect(() => {
@@ -264,12 +275,15 @@ export function RecipesScreen() {
         After the first search this block shrinks to its content, so everything glides up to the top.
       */}
       <div
-        className={`flex flex-col justify-center transition-[min-height] duration-300 ease-out ${
+        className={`flex flex-col justify-center ${settled ? "transition-[min-height] duration-300 ease-out" : ""} ${
+          // Hidden until the saved state is read, so a returning user never sees the wrong screen.
+          hydrated ? "" : "invisible"
+        } ${
           committed ? "min-h-0" : "mx-auto min-h-[calc(100dvh-8rem-env(safe-area-inset-bottom))] w-full max-w-[20.5rem]"
         }`}
       >
         {/* Scrolls away with a fade and slight shrink as you scroll down (hero-fx in globals.css). */}
-        <header className={`hero-fx transition-[padding] duration-200 ease-out ${committed ? "pt-8" : "text-center"}`}>
+        <header className={`hero-fx ${settled ? "transition-[padding] duration-200 ease-out" : ""} ${committed ? "pt-8" : "text-center"}`}>
           <h1 className={`font-display font-extrabold ${committed ? "text-2xl" : "text-[1.875rem] leading-tight"}`}>
             What are we cooking?
           </h1>

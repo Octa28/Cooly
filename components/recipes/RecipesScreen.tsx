@@ -60,9 +60,10 @@ function budgetLabel(range: Range): string {
 
 /**
  * The start page and the results in one screen. At first it shows the question and the search
- * controls. Results appear below once a search is committed: Enter, the arrow button or leaving the
- * ingredient field, or applying a budget, filters or a sort. Each commit goes through fetchRecipes(),
- * which simulates the server round trip.
+ * controls. Results appear below once a search is committed with at least one ingredient added:
+ * Enter, the arrow button or leaving the ingredient field, or applying a budget, filters or a sort.
+ * Without ingredients nothing is searched, and removing the last one goes back to the start screen.
+ * Each search goes through fetchRecipes(), which simulates the server round trip.
  */
 export function RecipesScreen() {
   const storedFridge = fridgeStore.useValue();
@@ -90,7 +91,8 @@ export function RecipesScreen() {
   const hydrated = storedFridge !== null && today !== null && staples !== null;
   const fridge = useMemo(() => storedFridge ?? {}, [storedFridge]);
   const hasItems = Object.keys(fridge).length > 0;
-  const committed = committedByUser || result !== null;
+  // Results only ever show for a fridge with something in it.
+  const committed = (committedByUser || result !== null) && hasItems;
 
   /** Sends the current search (read fresh from the stores) and shows the answer when it arrives. */
   const send = useCallback(
@@ -133,6 +135,14 @@ export function RecipesScreen() {
   /** A committed search from the user: controls go inactive until the answer arrives. */
   const search = useCallback(
     (announce?: (r: RecommendPage) => string) => {
+      if (Object.keys(fridgeStore.get()).length === 0) {
+        // Nothing to search with: stay on (or go back to) the start screen, and drop any answer still on its way.
+        request.current++;
+        setLoading(false);
+        setCommitted(false);
+        setResult(null);
+        return;
+      }
       setCommitted(true);
       setLoading(true);
       setLoadingMore(false);
@@ -356,16 +366,6 @@ export function RecipesScreen() {
                     search();
                   }}
                 />
-              ) : !hasItems ? (
-                <section aria-labelledby="popular-title">
-                  <h2 id="popular-title" className="scroll-fx font-display text-title-2 font-semibold">
-                    {sort === "recommended" ? "Popular recipes" : "All recipes"}
-                  </h2>
-                  <p className="mt-1 text-secondary text-ink-muted">
-                    Add what you have, and these turn into recipes you can cook now.
-                  </p>
-                  <ul className="mt-4 flex flex-col gap-3">{result.items.map((r) => card(r, false))}</ul>
-                </section>
               ) : (
                 <>
                   <p className="scroll-fx font-display text-title-2 font-semibold">{summary(result.counts, range)}</p>
@@ -423,7 +423,7 @@ export function RecipesScreen() {
                     budget
                   </button>
                   {showOutside && (
-                    <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, hasItems))}</ul>
+                    <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, true))}</ul>
                   )}
                 </section>
               )}

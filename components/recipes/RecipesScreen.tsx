@@ -13,7 +13,7 @@ import { STATUS_LABEL } from "@/components/ui/StatusPill";
 import { card as cardStyle, chip, chipActive, secondaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { fetchRecipes, PAGE_SIZE, type RecommendPage, type RecommendQuery } from "@/lib/api";
-import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, RECIPES, STORES } from "@/lib/data";
+import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, PRICES_CHECKED_ON, RECIPES, STORES } from "@/lib/data";
 import { formatEUR, plural, spokenAmount } from "@/lib/format";
 import { STATUS_ORDER } from "@/lib/recommender/matching";
 import { ANY_PRICE, type PriceRange as Range, rank, type Ranked, SORT_OPTIONS } from "@/lib/recommender/ranking";
@@ -473,8 +473,10 @@ export function RecipesScreen() {
               )}
 
               <p className="mt-10 text-label text-ink-muted">
-                Basics you always have (set in Settings) aren&apos;t counted. Recipes, amounts and prices are example
-                data for now.
+                Basics you always have (set in Settings) aren&apos;t counted.{" "}
+                {PRICES_ARE_EXAMPLES || !PRICES_CHECKED_ON
+                  ? "Prices are example data for now."
+                  : `Prices from ${STORES.map((st) => st.name).join(" and ")}, checked on ${PRICES_CHECKED_ON}.`}
               </p>
             </div>
           )}

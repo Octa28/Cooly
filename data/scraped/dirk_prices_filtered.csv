@@ -1,0 +1,467 @@
+store,name,brand,price,currency,unit_size,gtin,sku,availability,url,scraped_at
+dirk,Bonduelle Rode kidneybonen,Bonduelle,1.29,EUR,,,143,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-rode-kidneybonen/143,2026-12-01T16:10:52+00:00
+dirk,Kühne Dijon mosterd extra pittig,Kühne,1.39,EUR,,,241,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/kühne-dijon-mosterd-extra-pittig/241,2026-12-01T16:11:02+00:00
+dirk,Duyvis Oven roasted peanuts salted,Duyvis,2.29,EUR,,,303,InStock,https://www.dirk.nl/boodschappen/snacks-snoep/noten-pinda-s/duyvis-oven-roasted-peanuts-salted/303,2026-12-01T16:11:22+00:00
+dirk,Activia Yoghurt naturel,Activia,2.39,EUR,,,327,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/activia-yoghurt-naturel/327,2026-12-01T16:11:29+00:00
+dirk,Vanka Ketjap manis kentel no. 1,Vanka,2.79,EUR,,,475,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/vanka-ketjap-manis-kentel-no-1/475,2026-12-01T16:11:46+00:00
+dirk,Valle Del Sole Kokosmelk,Valle Del Sole,2.19,EUR,,,524,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/valle-del-sole-kokosmelk/524,2026-12-01T16:11:58+00:00
+dirk,Santa Maria Tortilla soft,Santa Maria,1.49,EUR,,,854,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-soft/854,2026-12-01T16:12:35+00:00
+dirk,Bonduelle Bloemkoolroosjes,Bonduelle,2.19,EUR,,,979,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/bonduelle-bloemkoolroosjes/979,2026-12-01T16:12:41+00:00
+dirk,Bonduelle Tuinerwtjes extra fijn,Bonduelle,2.19,EUR,,,981,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/bonduelle-tuinerwtjes-extra-fijn/981,2026-12-01T16:12:41+00:00
+dirk,Bonduelle Broccoliroosjes,Bonduelle,2.25,EUR,,,984,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/bonduelle-broccoliroosjes/984,2026-12-01T16:12:41+00:00
+dirk,Bonduelle Franse sperziebonen,Bonduelle,2.29,EUR,,,986,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/bonduelle-franse-sperziebonen/986,2026-12-01T16:12:42+00:00
+dirk,Dr. Oetker Bakpoeder backin,Dr. Oetker,0.84,EUR,,,1279,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/dr-oetker-bakpoeder-backin/1279,2026-12-01T16:13:04+00:00
+dirk,Hak Spliterwten gedroogd,Hak,1.99,EUR,,,1389,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-spliterwten-gedroogd/1389,2026-12-01T16:13:13+00:00
+dirk,Silvo Chilipoeder,Silvo,2.69,EUR,,,1612,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-chilipoeder/1612,2026-12-01T16:13:33+00:00
+dirk,Silvo 4-seizoenen peper korrels,Silvo,4.99,EUR,,,1613,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-4-seizoenen-peper-korrels/1613,2026-12-01T16:13:34+00:00
+dirk,Silvo Korianderblad,Silvo,1.98,EUR,,,1618,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-korianderblad/1618,2026-12-01T16:13:38+00:00
+dirk,Silvo Kaneel gemalen,Silvo,3.99,EUR,,,1621,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-kaneel-gemalen/1621,2026-12-01T16:13:40+00:00
+dirk,Silvo Kerrie,Silvo,2.79,EUR,,,1625,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-kerrie/1625,2026-12-01T16:13:41+00:00
+dirk,Silvo Kerrie pikant,Silvo,2.99,EUR,,,1626,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-kerrie-pikant/1626,2026-12-01T16:13:42+00:00
+dirk,Silvo Peper zwart,Silvo,4.89,EUR,,,1627,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peper-zwart/1627,2026-12-01T16:13:43+00:00
+dirk,Silvo Cayennepeper gemalen,Silvo,1.69,EUR,,,1631,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-cayennepeper-gemalen/1631,2026-12-01T16:13:45+00:00
+dirk,Silvo Komijn gemalen,Silvo,3.39,EUR,,,1634,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-komijn-gemalen/1634,2026-12-01T16:13:48+00:00
+dirk,Silvo Paprikapoeder pikant,Silvo,2.95,EUR,,,1639,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-paprikapoeder-pikant/1639,2026-12-01T16:13:51+00:00
+dirk,Silvo Paprikapoeder mild,Silvo,2.99,EUR,,,1640,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-paprikapoeder-mild/1640,2026-12-01T16:13:52+00:00
+dirk,Silvo Oregano,Silvo,2.59,EUR,,,1641,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-oregano/1641,2026-12-01T16:13:53+00:00
+dirk,Silvo Kurkuma gemalen,Silvo,2.49,EUR,,,1644,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-kurkuma-gemalen/1644,2026-12-01T16:13:55+00:00
+dirk,Silvo Peper zwart gemalen,Silvo,3.49,EUR,,,1650,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peper-zwart-gemalen/1650,2026-12-01T16:14:00+00:00
+dirk,Silvo Peterselie,Silvo,1.41,EUR,,,1651,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peterselie/1651,2026-12-01T16:14:01+00:00
+dirk,Silvo Peper 4-seizoenen,Silvo,1.79,EUR,,,1654,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peper-4-seizoenen/1654,2026-12-01T16:14:04+00:00
+dirk,Silvo Peper zwart,Silvo,2.99,EUR,,,1657,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peper-zwart/1657,2026-12-01T16:14:07+00:00
+dirk,Silvo Zeezout molen,Silvo,2.75,EUR,,,1658,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-zeezout-molen/1658,2026-12-01T16:14:08+00:00
+dirk,Silvo Sesamzaad,Silvo,2.53,EUR,,,1665,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-sesamzaad/1665,2026-12-01T16:14:10+00:00
+dirk,Campina Botergoud roomboter voor bakken & braden,Campina,2.89,EUR,,,2073,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/campina-botergoud-roomboter-voor-bakken-braden/2073,2026-12-01T16:14:53+00:00
+dirk,Galbani Mozzarella maxi,Galbani,2.69,EUR,,,2252,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/galbani-mozzarella-maxi/2252,2026-12-01T16:15:01+00:00
+dirk,Duyvis Peanuts salted,Duyvis,2.99,EUR,,,2572,InStock,https://www.dirk.nl/boodschappen/snacks-snoep/noten-pinda-s/duyvis-peanuts-salted/2572,2026-12-01T16:15:20+00:00
+dirk,Bonduelle Crispy maïs,Bonduelle,2.09,EUR,,,2887,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-crispy-maïs/2887,2026-12-01T16:15:52+00:00
+dirk,Sawi Surinaamse rijst,Sawi,4.95,EUR,,,3085,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/sawi-surinaamse-rijst/3085,2026-12-01T16:16:04+00:00
+dirk,Kühne Mosterd naturel,Kühne,1.39,EUR,,,3097,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/kühne-mosterd-naturel/3097,2026-12-01T16:16:06+00:00
+dirk,Bonduelle Witte bonen in tomatensaus,Bonduelle,1.19,EUR,,,3160,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-witte-bonen-in-tomatensaus/3160,2026-12-01T16:16:16+00:00
+dirk,Bonduelle Velderwtjes jong,Bonduelle,1.29,EUR,,,3254,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-velderwtjes-jong/3254,2026-12-01T16:16:21+00:00
+dirk,Trostomaten los,,1.9,EUR,,,3376,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/trostomaten-los/3376,2026-12-01T16:16:30+00:00
+dirk,Van Gilse Kristalsuiker,Van Gilse,0.63,EUR,,,3446,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/van-gilse-kristalsuiker/3446,2026-12-01T16:16:34+00:00
+dirk,Bonduelle Jonge velderwtjes,Bonduelle,2.09,EUR,,,3489,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/bonduelle-jonge-velderwtjes/3489,2026-12-01T16:16:46+00:00
+dirk,Grand'Italia Mini penne,Grand'Italia,1.87,EUR,,,3528,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-mini-penne/3528,2026-12-01T16:16:49+00:00
+dirk,Huisman Zaanse mosterd grof gemalen,Huisman,1.55,EUR,,,3572,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/huisman-zaanse-mosterd-grof-gemalen/3572,2026-12-01T16:16:51+00:00
+dirk,Fjord Knäckebröd volkoren,Fjord,0.98,EUR,,,3788,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/fjord-knäckebröd-volkoren/3788,2026-12-01T16:17:12+00:00
+dirk,Frischa Roomkaas naturel,Frischa,1.35,EUR,,,4254,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/frischa-roomkaas-naturel/4254,2026-12-01T16:17:29+00:00
+dirk,Cherry tomaten,,0.92,EUR,,,4413,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/cherry-tomaten/4413,2026-12-01T16:17:33+00:00
+dirk,Golden delicious,,1.99,EUR,,,4418,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/golden-delicious/4418,2026-12-01T16:17:35+00:00
+dirk,Hollandse Elstar,Hollandse,1.99,EUR,,,4422,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/hollandse-elstar/4422,2026-12-01T16:17:36+00:00
+dirk,Hollandse Jonagold,Hollandse,1.39,EUR,,,4423,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/hollandse-jonagold/4423,2026-12-01T16:17:37+00:00
+dirk,Bloemkool,,1.65,EUR,,,4430,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/bloemkool/4430,2026-12-01T16:17:40+00:00
+dirk,Broccoli,,1.98,EUR,,,4431,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/broccoli/4431,2026-12-01T16:17:42+00:00
+dirk,Bleekselderij,,1.29,EUR,,,4435,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/bleekselderij/4435,2026-12-01T16:17:43+00:00
+dirk,Sperziebonen,,3.58,EUR,,,4437,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/sperziebonen/4437,2026-12-01T16:17:45+00:00
+dirk,Courgette,,0.69,EUR,,,4439,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/courgette/4439,2026-12-01T16:17:46+00:00
+dirk,Suikermais,,2.49,EUR,,,4442,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/suikermais/4442,2026-12-01T16:17:48+00:00
+dirk,Bosui,,0.89,EUR,,,4462,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/bosui/4462,2026-12-01T16:17:50+00:00
+dirk,Komkommer,,0.67,EUR,,,4463,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/komkommer/4463,2026-12-01T16:17:51+00:00
+dirk,Aubergine,,0.75,EUR,,,4465,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/aubergine/4465,2026-12-01T16:17:53+00:00
+dirk,IJsbergsla,,0.99,EUR,,,4495,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/ijsbergsla/4495,2026-12-01T16:17:54+00:00
+dirk,1 de Beste Mini romaine,1 de Beste,0.99,EUR,,,4502,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-mini-romaine/4502,2026-12-01T16:17:55+00:00
+dirk,Brandwijk Groene erwten,Brandwijk,1.29,EUR,,,4543,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/brandwijk-groene-erwten/4543,2026-12-01T16:18:01+00:00
+dirk,Brandwijk Groene linzen,Brandwijk,1.49,EUR,,,4546,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/brandwijk-groene-linzen/4546,2026-12-01T16:18:03+00:00
+dirk,Brandwijk Rode linzen,Brandwijk,1.49,EUR,,,4549,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/brandwijk-rode-linzen/4549,2026-12-01T16:18:04+00:00
+dirk,Del Monte Bananen,Del Monte,1.15,EUR,,,4579,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/del-monte-bananen/4579,2026-12-01T16:18:06+00:00
+dirk,Winterpeen verpakt,,1.69,EUR,,,4607,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/winterpeen-verpakt/4607,2026-12-01T16:18:09+00:00
+dirk,Royal gala,,1.99,EUR,,,4608,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/royal-gala/4608,2026-12-01T16:18:10+00:00
+dirk,Bospeen,,1.39,EUR,,,4620,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/bospeen/4620,2026-12-01T16:18:11+00:00
+dirk,Del Monte Tomatenpuree,Del Monte,0.69,EUR,,,4782,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/del-monte-tomatenpuree/4782,2026-12-01T16:18:22+00:00
+dirk,Grand'Italia Penne,Grand'Italia,1.83,EUR,,,4817,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-penne/4817,2026-12-01T16:18:26+00:00
+dirk,MonChou Verse roomkaas,MonChou,1.79,EUR,,,4989,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/monchou-verse-roomkaas/4989,2026-12-01T16:18:45+00:00
+dirk,Carbonell Groene olijven zonder pit,Carbonell,1.09,EUR,,,5219,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/tapas/carbonell-groene-olijven-zonder-pit/5219,2026-12-01T16:19:10+00:00
+dirk,Carbonell Zwarte olijven zonder pit,Carbonell,2.09,EUR,,,5220,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/tapas/carbonell-zwarte-olijven-zonder-pit/5220,2026-12-01T16:19:11+00:00
+dirk,Carbonell Groene olijven zonder pit,Carbonell,2.09,EUR,,,5230,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/tapas/carbonell-groene-olijven-zonder-pit/5230,2026-12-01T16:19:12+00:00
+dirk,Hak Witte bonen in tomatensaus,Hak,2.35,EUR,,,5326,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-witte-bonen-in-tomatensaus/5326,2026-12-01T16:19:22+00:00
+dirk,Hak Witte bonen in tomatensaus,Hak,2.99,EUR,,,5327,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-witte-bonen-in-tomatensaus/5327,2026-12-01T16:19:23+00:00
+dirk,Hak Doperwten extra fijn,Hak,2.35,EUR,,,5330,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-doperwten-extra-fijn/5330,2026-12-01T16:19:26+00:00
+dirk,Hak Wortelen extra fijn,Hak,1.87,EUR,,,5333,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-wortelen-extra-fijn/5333,2026-12-01T16:19:28+00:00
+dirk,Inproba Gehakte knoflook,Inproba,1.89,EUR,,,5414,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/inproba-gehakte-knoflook/5414,2026-12-01T16:19:32+00:00
+dirk,Ambtman Keukenzout fijn,Ambtman,0.75,EUR,,,5455,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/ambtman-keukenzout-fijn/5455,2026-12-01T16:19:35+00:00
+dirk,Ambtman Tafelzout jodium,Ambtman,0.58,EUR,,,5456,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/ambtman-tafelzout-jodium/5456,2026-12-01T16:19:36+00:00
+dirk,Slagerhuis Gelderse rookworst,Slagerhuis,0.79,EUR,,,5524,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/slagerhuis-gelderse-rookworst/5524,2026-12-01T16:19:43+00:00
+dirk,Hak Sperziebonen fijn gebroken,Hak,1.85,EUR,,,5526,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-sperziebonen-fijn-gebroken/5526,2026-12-01T16:19:45+00:00
+dirk,Sammills Penne glutenvrij,Sammills,1.38,EUR,,,5550,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/sammills-penne-glutenvrij/5550,2026-12-01T16:19:46+00:00
+dirk,Sammills Spaghetti glutenvrij,Sammills,1.38,EUR,,,5551,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/sammills-spaghetti-glutenvrij/5551,2026-12-01T16:19:47+00:00
+dirk,Lassie Couscous biologische wereldgranen,Lassie,1.45,EUR,,,5601,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-couscous-biologische-wereldgranen/5601,2026-12-01T16:19:52+00:00
+dirk,Hak Sperziebonen fijn gebroken,Hak,2.65,EUR,,,5660,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-sperziebonen-fijn-gebroken/5660,2026-12-01T16:20:03+00:00
+dirk,Hellmann's Mayonaise,Hellmann's,4.19,EUR,,,5803,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/hellmann-s-mayonaise/5803,2026-12-01T16:20:07+00:00
+dirk,Santa Maria Tortilla original,Santa Maria,1.49,EUR,,,5888,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-original/5888,2026-12-01T16:20:11+00:00
+dirk,Kanzi Appelen,Kanzi,3.69,EUR,,,6091,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/kanzi-appelen/6091,2026-12-01T16:20:29+00:00
+dirk,Ambtman Zeezout bevat jodium,Ambtman,0.97,EUR,,,6154,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/ambtman-zeezout-bevat-jodium/6154,2026-12-01T16:20:31+00:00
+dirk,Silvo Munt,Silvo,1.79,EUR,,,6235,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-munt/6235,2026-12-01T16:20:38+00:00
+dirk,Silvo Komijnzaad djintan,Silvo,2.88,EUR,,,6239,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-komijnzaad-djintan/6239,2026-12-01T16:20:39+00:00
+dirk,Melkunie Halfvolle melk,Melkunie,0.95,EUR,,,6247,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie-halfvolle-melk/6247,2026-12-01T16:20:43+00:00
+dirk,Melkunie Volle melk,Melkunie,1.19,EUR,,,6249,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie-volle-melk/6249,2026-12-01T16:20:45+00:00
+dirk,Melkunie Magere yoghurt mild,Melkunie,1.59,EUR,,,6256,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/melkunie-magere-yoghurt-mild/6256,2026-12-01T16:20:51+00:00
+dirk,Melkunie Halfvolle yoghurt mild,Melkunie,1.75,EUR,,,6257,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/melkunie-halfvolle-yoghurt-mild/6257,2026-12-01T16:20:52+00:00
+dirk,Melkunie Volle yoghurt,Melkunie,1.25,EUR,,,6259,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/melkunie-volle-yoghurt/6259,2026-12-01T16:20:53+00:00
+dirk,Melkunie Halfvolle melk,Melkunie,1.85,EUR,,,6277,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie-halfvolle-melk/6277,2026-12-01T16:20:57+00:00
+dirk,Melkunie Volle melk,Melkunie,1.75,EUR,,,6278,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie-volle-melk/6278,2026-12-01T16:20:58+00:00
+dirk,Melkunie Milde volle yoghurt,Melkunie,1.83,EUR,,,6280,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/melkunie-milde-volle-yoghurt/6280,2026-12-01T16:21:00+00:00
+dirk,Melkunie Halfvolle melk,Melkunie,1.39,EUR,,,6281,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie-halfvolle-melk/6281,2026-12-01T16:21:01+00:00
+dirk,Galbani Mozzarella mini bolletjes,Galbani,2.59,EUR,,,6346,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/galbani-mozzarella-mini-bolletjes/6346,2026-12-01T16:21:03+00:00
+dirk,Hak Spinazie,Hak,3.29,EUR,,,6589,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-spinazie/6589,2026-12-01T16:21:29+00:00
+dirk,Bonduelle Zwarte bonen,Bonduelle,1.93,EUR,,,6599,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-zwarte-bonen/6599,2026-12-01T16:21:30+00:00
+dirk,Hak Witte bonen,Hak,1.99,EUR,,,7011,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-witte-bonen/7011,2026-12-01T16:21:53+00:00
+dirk,Quaker Havermout naturel,Quaker,3.29,EUR,,,7944,InStock,https://www.dirk.nl/boodschappen/voorraadkast/muesli-cereals-pap/quaker-havermout-naturel/7944,2026-12-01T16:22:21+00:00
+dirk,Brandwijk Kikkererwten,Brandwijk,1.49,EUR,,,8800,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/brandwijk-kikkererwten/8800,2026-12-01T16:22:54+00:00
+dirk,Grand'Italia Spaghetti tradizionali,Grand'Italia,1.35,EUR,,,9044,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-spaghetti-tradizionali/9044,2026-12-01T16:23:15+00:00
+dirk,Heinz Tomaten blokjes naturel,Heinz,0.89,EUR,,,9243,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/heinz-tomaten-blokjes-naturel/9243,2026-12-01T16:23:36+00:00
+dirk,Bonduelle Sperziebonen gebroken,Bonduelle,1.19,EUR,,,9283,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-sperziebonen-gebroken/9283,2026-12-01T16:23:43+00:00
+dirk,Soubry Chinese mie,Soubry,0.77,EUR,,,9294,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/soubry-chinese-mie/9294,2026-12-01T16:23:50+00:00
+dirk,Grand'Italia Fusilli,Grand'Italia,1.87,EUR,,,9305,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-fusilli/9305,2026-12-01T16:23:56+00:00
+dirk,Grand'Italia spaghetti all'uovo,Grand'Italia,2.25,EUR,,,9358,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-spaghetti-all-uovo/9358,2026-12-01T16:24:01+00:00
+dirk,Maille Mosterd dijon originale,Maille,2.09,EUR,,,9415,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/maille-mosterd-dijon-originale/9415,2026-12-01T16:24:12+00:00
+dirk,Soubry Eiermie,Soubry,0.77,EUR,,,9515,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/soubry-eiermie/9515,2026-12-01T16:24:40+00:00
+dirk,Bonduelle Crispy mais,Bonduelle,1.29,EUR,,,9526,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-crispy-mais/9526,2026-12-01T16:24:41+00:00
+dirk,Bonduelle Worteltjes extra fijn,Bonduelle,1.19,EUR,,,9544,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-worteltjes-extra-fijn/9544,2026-12-01T16:24:45+00:00
+dirk,Bonduelle Crispy maïs,Bonduelle,1.87,EUR,,,9554,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-crispy-maïs/9554,2026-12-01T16:24:49+00:00
+dirk,Parrano Geraspte kaas,Parrano,2.49,EUR,,,9599,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/parrano-geraspte-kaas/9599,2026-12-01T16:24:58+00:00
+dirk,Melvita Honing bloemen helder,Melvita,4.09,EUR,,,10742,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/melvita-honing-bloemen-helder/10742,2026-12-01T16:25:44+00:00
+dirk,Galbani Mozzarella,Galbani,1.65,EUR,,,12230,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/galbani-mozzarella/12230,2026-12-01T16:26:29+00:00
+dirk,Inproba Ketjap manis,Inproba,1.47,EUR,,,12304,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/inproba-ketjap-manis/12304,2026-12-01T16:26:38+00:00
+dirk,Van Gilse Kristalsuiker fijn,Van Gilse,1.79,EUR,,,12339,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/van-gilse-kristalsuiker-fijn/12339,2026-12-01T16:26:39+00:00
+dirk,Van Gilse Basterd suiker wit,Van Gilse,1.39,EUR,,,12341,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/van-gilse-basterd-suiker-wit/12341,2026-12-01T16:26:41+00:00
+dirk,Van Gilse Basterd suiker donker,Van Gilse,1.45,EUR,,,12342,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/van-gilse-basterd-suiker-donker/12342,2026-12-01T16:26:42+00:00
+dirk,Van Gilse Basterd suiker licht,Van Gilse,1.49,EUR,,,12559,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/van-gilse-basterd-suiker-licht/12559,2026-12-01T16:26:55+00:00
+dirk,Silvo Basilicum,Silvo,2.39,EUR,,,12725,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-basilicum/12725,2026-12-01T16:27:12+00:00
+dirk,Bonduelle Rode kidneybonen,Bonduelle,1.69,EUR,,,12798,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-rode-kidneybonen/12798,2026-12-01T16:27:28+00:00
+dirk,Schär Wrap 2 stuks glutenvrij,Schär,3.35,EUR,,,13687,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/schär-wrap-2-stuks-glutenvrij/13687,2026-12-01T16:28:26+00:00
+dirk,Hak Boerenkool,Hak,2.99,EUR,,,13729,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-boerenkool/13729,2026-12-01T16:28:36+00:00
+dirk,Philadelphia Naturel light,Philadelphia,2.79,EUR,,,13790,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/philadelphia-naturel-light/13790,2026-12-01T16:28:40+00:00
+dirk,Philadelphia Naturel,Philadelphia,2.79,EUR,,,13796,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/philadelphia-naturel/13796,2026-12-01T16:28:41+00:00
+dirk,Koriander grote pot,,1.89,EUR,,,14086,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/koriander-grote-pot/14086,2026-12-01T16:28:52+00:00
+dirk,Honig Mie nestjes,Honig,1.59,EUR,,,14206,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/honig-mie-nestjes/14206,2026-12-01T16:29:00+00:00
+dirk,Wasa Knäckebröd sesam,Wasa,1.19,EUR,,,17891,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-knäckebröd-sesam/17891,2026-12-01T16:29:42+00:00
+dirk,Wasa Knäckebröd volkoren,Wasa,1.19,EUR,,,17892,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-knäckebröd-volkoren/17892,2026-12-01T16:29:43+00:00
+dirk,Wasa Vezelrijk,Wasa,1.19,EUR,,,18390,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-vezelrijk/18390,2026-12-01T16:29:48+00:00
+dirk,Wasa Lichtgewicht,Wasa,1.19,EUR,,,18391,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-lichtgewicht/18391,2026-12-01T16:29:49+00:00
+dirk,ERU Cheddar 45+,ERU,1.89,EUR,,,19093,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/eru-cheddar-45/19093,2026-12-01T16:30:05+00:00
+dirk,Cirio Gepelde tomaten,Cirio,1.59,EUR,,,20252,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/cirio-gepelde-tomaten/20252,2026-12-01T16:31:20+00:00
+dirk,Melkan Verse slagroom 35% vet,Melkan,1.55,EUR,,,20513,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-verse-slagroom-35-vet/20513,2026-12-01T16:31:28+00:00
+dirk,Brandwijk Spliterwten,Brandwijk,0.99,EUR,,,22983,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/brandwijk-spliterwten/22983,2026-12-01T16:31:57+00:00
+dirk,Wasa Knackebrod goudbruin,Wasa,1.19,EUR,,,23135,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-knackebrod-goudbruin/23135,2026-12-01T16:32:07+00:00
+dirk,Santa Maria Wrap salsa mild,Santa Maria,2.15,EUR,,,23334,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-wrap-salsa-mild/23334,2026-12-01T16:32:11+00:00
+dirk,Santa Maria Wrap salsa medium,Santa Maria,2.15,EUR,,,23394,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-wrap-salsa-medium/23394,2026-12-01T16:32:14+00:00
+dirk,Arla Bio volle melk,Arla,1.87,EUR,,,23615,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/arla-bio-volle-melk/23615,2026-12-01T16:32:23+00:00
+dirk,Arla Bio halfvolle melk,Arla,1.69,EUR,,,23616,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/arla-bio-halfvolle-melk/23616,2026-12-01T16:32:24+00:00
+dirk,Kühne Franse mosterd,Kühne,1.32,EUR,,,24306,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/kühne-franse-mosterd/24306,2026-12-01T16:32:31+00:00
+dirk,Nissin Soba noodles Chili,Nissin,2.45,EUR,,,24369,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/nissin-soba-noodles-chili/24369,2026-12-01T16:32:32+00:00
+dirk,Fairtrade Kokosmelk,Fairtrade,2.49,EUR,,,24548,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/fairtrade-kokosmelk/24548,2026-12-01T16:32:35+00:00
+dirk,Zoete aardappelen,,2.78,EUR,,,25560,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/zoete-aardappelen/25560,2026-12-01T16:32:48+00:00
+dirk,Aardappelen kruimig los,,1.98,EUR,,,25561,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/aardappelen-kruimig-los/25561,2026-12-01T16:32:49+00:00
+dirk,Nissin Soba noodles Chili,Nissin,1.45,EUR,,,25710,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/nissin-soba-noodles-chili/25710,2026-12-01T16:32:50+00:00
+dirk,Nissin Soba noodles teriyaki,Nissin,1.45,EUR,,,25712,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/nissin-soba-noodles-teriyaki/25712,2026-12-01T16:32:51+00:00
+dirk,Bio+ Natuurazijn,Bio+,0.99,EUR,,,25972,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/bio-natuurazijn/25972,2026-12-01T16:32:54+00:00
+dirk,Limochef Citroensap,Limochef,0.59,EUR,,,25973,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/limochef-citroensap/25973,2026-12-01T16:32:55+00:00
+dirk,Melvita Honing zacht & rijk biologisch,Melvita,4.75,EUR,,,26629,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/melvita-honing-zacht-rijk-biologisch/26629,2026-12-01T16:33:04+00:00
+dirk,Santa Maria Salsa dip,Santa Maria,2.39,EUR,,,28962,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/santa-maria-salsa-dip/28962,2026-12-01T16:33:36+00:00
+dirk,Quaker Havermout,Quaker,2.45,EUR,,,30847,InStock,https://www.dirk.nl/boodschappen/voorraadkast/muesli-cereals-pap/quaker-havermout/30847,2026-12-01T16:33:49+00:00
+dirk,Carbonell Zwarte olijven gesneden,Carbonell,1.45,EUR,,,33223,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/tapas/carbonell-zwarte-olijven-gesneden/33223,2026-12-01T16:34:35+00:00
+dirk,Lassie Zilvervliesrijst builtjes,Lassie,1.89,EUR,,,33560,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-zilvervliesrijst-builtjes/33560,2026-12-01T16:34:38+00:00
+dirk,Iglo Spinazie boursin,Iglo,3.35,EUR,,,33844,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/iglo-spinazie-boursin/33844,2026-12-01T16:34:44+00:00
+dirk,Heinz Tomaten blokjes basilicum-oregano,Heinz,0.89,EUR,,,33849,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/heinz-tomaten-blokjes-basilicum-oregano/33849,2026-12-01T16:34:45+00:00
+dirk,Honig Lasagnebladen,Honig,1.78,EUR,,,33964,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/honig-lasagnebladen/33964,2026-12-01T16:34:46+00:00
+dirk,Anur Halal Food Rookworst,Anur Halal Food,3.25,EUR,,,34263,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/anur-halal-food-rookworst/34263,2026-12-01T16:34:55+00:00
+dirk,Poldergoud Geschilde aardappeltjes Kruimig ongekookt,Poldergoud,1.19,EUR,,,34317,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/poldergoud-geschilde-aardappeltjes-kruimig-ongekookt/34317,2026-12-01T16:34:57+00:00
+dirk,Honig Macaroni vezelrijk,Honig,1.89,EUR,,,35000,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/honig-macaroni-vezelrijk/35000,2026-12-01T16:35:02+00:00
+dirk,Wasa Knackebrod gluten- en lactosevrij,Wasa,3.75,EUR,,,35290,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/wasa-knackebrod-gluten-en-lactosevrij/35290,2026-12-01T16:35:08+00:00
+dirk,Bonduelle Linzen,Bonduelle,1.42,EUR,,,36998,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-linzen/36998,2026-12-01T16:35:28+00:00
+dirk,Santa Maria Chunky salsa hot,Santa Maria,2.49,EUR,,,40774,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-chunky-salsa-hot/40774,2026-12-01T16:37:01+00:00
+dirk,Valle Del Sole Kikkererwten,Valle Del Sole,3.25,EUR,,,40986,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-kikkererwten/40986,2026-12-01T16:37:12+00:00
+dirk,Pescamar Atun tonijn zonnebloemolie,Pescamar,3.85,EUR,,,40994,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/pescamar-atun-tonijn-zonnebloemolie/40994,2026-12-01T16:37:14+00:00
+dirk,Puntpaprika rood,,2.49,EUR,,,41475,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/puntpaprika-rood/41475,2026-12-01T16:37:27+00:00
+dirk,1 de Beste Snoepkomkommer,1 de Beste,2.69,EUR,,,41683,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-snoepkomkommer/41683,2026-12-01T16:37:32+00:00
+dirk,Riso Vignola Arboriorijst risotto,Riso Vignola,2.99,EUR,,,42404,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/riso-vignola-arboriorijst-risotto/42404,2026-12-01T16:37:47+00:00
+dirk,Alesie Pandan rijst,Alesie,5.89,EUR,,,42458,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/alesie-pandan-rijst/42458,2026-12-01T16:37:50+00:00
+dirk,Wasa Knackebrod zuurdesem rogge,Wasa,1.19,EUR,,,42761,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-knackebrod-zuurdesem-rogge/42761,2026-12-01T16:37:54+00:00
+dirk,NongShim Noedels shin ramyun hot,NongShim,1.79,EUR,,,42850,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/nongshim-noedels-shin-ramyun-hot/42850,2026-12-01T16:37:59+00:00
+dirk,1 de Beste Sperziebonen gebroken voordeel verpakking,1 de Beste,2.19,EUR,,,42911,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-sperziebonen-gebroken-voordeel-verpakking/42911,2026-12-01T16:38:02+00:00
+dirk,1 de Beste Boerenkool grof,1 de Beste,1.95,EUR,,,43126,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-boerenkool-grof/43126,2026-12-01T16:38:13+00:00
+dirk,Alesie Basmati rijst,Alesie,6.45,EUR,,,43156,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/alesie-basmati-rijst/43156,2026-12-01T16:38:14+00:00
+dirk,Grand'Italia Mini fusilli,Grand'Italia,1.87,EUR,,,43188,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-mini-fusilli/43188,2026-12-01T16:38:15+00:00
+dirk,1 de Beste Ijsbergsla melange,1 de Beste,1.19,EUR,,,43355,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-ijsbergsla-melange/43355,2026-12-01T16:38:20+00:00
+dirk,1 de Beste IJsbergsla naturel,1 de Beste,0.99,EUR,,,43357,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-ijsbergsla-naturel/43357,2026-12-01T16:38:21+00:00
+dirk,1 de Beste Ijsbergsla naturel kleinverpakking,1 de Beste,0.79,EUR,,,43358,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-ijsbergsla-naturel-kleinverpakking/43358,2026-12-01T16:38:22+00:00
+dirk,1 de Beste Rucola melange,1 de Beste,1.19,EUR,,,43362,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-rucola-melange/43362,2026-12-01T16:38:23+00:00
+dirk,1 de Beste Sla melange,1 de Beste,1.49,EUR,,,43363,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-sla-melange/43363,2026-12-01T16:38:24+00:00
+dirk,1 de Beste Gemengde sla voordeel verpakking,1 de Beste,1.39,EUR,,,43364,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-gemengde-sla-voordeel-verpakking/43364,2026-12-01T16:38:25+00:00
+dirk,1 de Beste Prei fijn,1 de Beste,0.99,EUR,,,43383,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-prei-fijn/43383,2026-12-01T16:38:28+00:00
+dirk,1 de Beste Boerenkool fijn,1 de Beste,1.99,EUR,,,43409,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-boerenkool-fijn/43409,2026-12-01T16:38:39+00:00
+dirk,1 de Beste Wortelen geschrapt voordeel verpakking,1 de Beste,0.98,EUR,,,43423,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-wortelen-geschrapt-voordeel-verpakking/43423,2026-12-01T16:38:45+00:00
+dirk,1 de Beste Mango stukjes,1 de Beste,2.49,EUR,,,44142,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-mango-stukjes/44142,2026-12-01T16:39:02+00:00
+dirk,Calvé Pindakaas,Calvé,2.99,EUR,,,44286,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/calvé-pindakaas/44286,2026-12-01T16:39:09+00:00
+dirk,Calvé Pindakaas,Calvé,4.35,EUR,,,44287,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/calvé-pindakaas/44287,2026-12-01T16:39:10+00:00
+dirk,Calvé Pindakaas stukjes pinda,Calvé,3.19,EUR,,,44422,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/calvé-pindakaas-stukjes-pinda/44422,2026-12-01T16:39:11+00:00
+dirk,Calvé Pindakaas met stukjes pinda,Calvé,4.49,EUR,,,44559,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/calvé-pindakaas-met-stukjes-pinda/44559,2026-12-01T16:39:16+00:00
+dirk,Bio+ Biologische houdbare volle melk,Bio+,1.35,EUR,,,44838,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/biologisch-zuivel-kaas/bio-biologische-houdbare-volle-melk/44838,2026-12-01T16:39:26+00:00
+dirk,1 de Beste Zilvervliesrijst,1 de Beste,0.44,EUR,,,44841,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/1-de-beste-zilvervliesrijst/44841,2026-12-01T16:39:28+00:00
+dirk,Alesie Surinaamse rijst,Alesie,4.99,EUR,,,45963,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/alesie-surinaamse-rijst/45963,2026-12-01T16:39:54+00:00
+dirk,Grand'Italia Macaroni tradizionali,Grand'Italia,1.69,EUR,,,47882,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-macaroni-tradizionali/47882,2026-12-01T16:40:07+00:00
+dirk,1 de Beste Tomatenblokjes kruiden,1 de Beste,0.99,EUR,,,48276,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/1-de-beste-tomatenblokjes-kruiden/48276,2026-12-01T16:40:13+00:00
+dirk,Lurpak Smeerbare boter gezouten,Lurpak,2.35,EUR,,,48568,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/lurpak-smeerbare-boter-gezouten/48568,2026-12-01T16:40:22+00:00
+dirk,Lurpak Smeerbare boter ongezouten,Lurpak,2.45,EUR,,,48569,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/lurpak-smeerbare-boter-ongezouten/48569,2026-12-01T16:40:23+00:00
+dirk,Uniekaas Belegen plakken 48+,Uniekaas,2.49,EUR,,,48577,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/uniekaas-belegen-plakken-48/48577,2026-12-01T16:40:24+00:00
+dirk,Uniekaas Jong belegen plakken 48+,Uniekaas,2.49,EUR,,,48591,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/uniekaas-jong-belegen-plakken-48/48591,2026-12-01T16:40:25+00:00
+dirk,1 de Beste Zonnebloem-en olijfolie,1 de Beste,3.59,EUR,,,48611,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-zonnebloem-en-olijfolie/48611,2026-12-01T16:40:26+00:00
+dirk,Uniekaas Jonge kaas plakken 48+,Uniekaas,2.49,EUR,,,48619,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/uniekaas-jonge-kaas-plakken-48/48619,2026-12-01T16:40:27+00:00
+dirk,Jozo Zout light,Jozo,2.85,EUR,,,48720,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/jozo-zout-light/48720,2026-12-01T16:40:38+00:00
+dirk,Silvo Gerookte paprikapoeder,Silvo,3.09,EUR,,,48747,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-gerookte-paprikapoeder/48747,2026-12-01T16:40:41+00:00
+dirk,Silvo Garam masala,Silvo,2.99,EUR,,,48772,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-garam-masala/48772,2026-12-01T16:40:42+00:00
+dirk,Jozo Tafelzout,Jozo,0.57,EUR,,,48796,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/jozo-tafelzout/48796,2026-12-01T16:40:43+00:00
+dirk,Riso Vignola Bulgur,Riso Vignola,2.99,EUR,,,49323,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/riso-vignola-bulgur/49323,2026-12-01T16:41:02+00:00
+dirk,Bonduelle Linzen pure,Bonduelle,1.87,EUR,,,49681,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-linzen-pure/49681,2026-12-01T16:41:24+00:00
+dirk,Riso Vignola Couscous,Riso Vignola,1.65,EUR,,,49684,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/riso-vignola-couscous/49684,2026-12-01T16:41:25+00:00
+dirk,1 de Beste Honing vloeibaar,1 de Beste,1.49,EUR,,,49807,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/1-de-beste-honing-vloeibaar/49807,2026-12-01T16:41:32+00:00
+dirk,Vers Voordeel Aardappelen kruimig,Vers Voordeel,0.72,EUR,,,49869,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/vers-voordeel-aardappelen-kruimig/49869,2026-12-01T16:41:36+00:00
+dirk,1 de Beste Baguettes wit 2 stuks,1 de Beste,0.65,EUR,,,50004,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/afbakbrood/1-de-beste-baguettes-wit-2-stuks/50004,2026-12-01T16:41:45+00:00
+dirk,Lassie Zilvervliesrijst,Lassie,1.05,EUR,,,50767,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-zilvervliesrijst/50767,2026-12-01T16:41:58+00:00
+dirk,Lassie Risottorijst,Lassie,2.25,EUR,,,50816,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-risottorijst/50816,2026-12-01T16:42:00+00:00
+dirk,1 de Beste Stokbrood wit,1 de Beste,0.99,EUR,,,50882,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/afbakbrood/1-de-beste-stokbrood-wit/50882,2026-12-01T16:42:01+00:00
+dirk,1 de Beste Blauwe bessen,1 de Beste,3.99,EUR,,,51069,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-blauwe-bessen/51069,2026-12-01T16:42:13+00:00
+dirk,Lassie Zilvervliesrijst panklaar,Lassie,1.68,EUR,,,51148,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-zilvervliesrijst-panklaar/51148,2026-12-01T16:42:15+00:00
+dirk,1 de Beste Mie nestjes,1 de Beste,1.17,EUR,,,51253,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/1-de-beste-mie-nestjes/51253,2026-12-01T16:42:24+00:00
+dirk,Calvé pindakaas met stukjes pinda,Calvé,3.99,EUR,,,51990,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/calvé-pindakaas-met-stukjes-pinda/51990,2026-12-01T16:42:51+00:00
+dirk,Bio+ Biologische aardappelen vastkokend,Bio+,1.49,EUR,,,52224,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/bio-biologische-aardappelen-vastkokend/52224,2026-12-01T16:42:57+00:00
+dirk,Bio+ Biologische aardappelen kruimig,Bio+,1.49,EUR,,,52225,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/bio-biologische-aardappelen-kruimig/52225,2026-12-01T16:42:58+00:00
+dirk,Arla Bio volle yoghurt,Arla,1.87,EUR,,,53017,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/arla-bio-volle-yoghurt/53017,2026-12-01T16:43:26+00:00
+dirk,Bio+ Bouillonblokjes groente,Bio+,0.59,EUR,,,53332,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-soepen/bio-bouillonblokjes-groente/53332,2026-12-01T16:43:36+00:00
+dirk,Santa Maria Tortilla corn-wheat 8 stuks,Santa Maria,1.49,EUR,,,53550,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-corn-wheat-8-stuks/53550,2026-12-01T16:44:04+00:00
+dirk,Santa Maria Tortilla whole wheat 8 stuks,Santa Maria,1.49,EUR,,,53552,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-whole-wheat-8-stuks/53552,2026-12-01T16:44:06+00:00
+dirk,Melkan Smeerbare roomboter ongezouten,Melkan,1.95,EUR,,,54229,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/melkan-smeerbare-roomboter-ongezouten/54229,2026-12-01T16:44:31+00:00
+dirk,Boterboer Roomboter zilverwikkel ongezouten,Boterboer,1.69,EUR,,,54338,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/boterboer-roomboter-zilverwikkel-ongezouten/54338,2026-12-01T16:44:36+00:00
+dirk,Boterboer Roomboter goudwikkel ongezouten,Boterboer,1.85,EUR,,,54459,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/boterboer-roomboter-goudwikkel-ongezouten/54459,2026-12-01T16:44:40+00:00
+dirk,Bio+ Penne volkoren,Bio+,0.65,EUR,,,54688,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/bio-penne-volkoren/54688,2026-12-01T16:44:53+00:00
+dirk,1 de Beste Halfvolle melk,1 de Beste,0.73,EUR,,,54869,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/1-de-beste-halfvolle-melk/54869,2026-12-01T16:45:03+00:00
+dirk,1 de Beste Volle melk,1 de Beste,0.82,EUR,,,54871,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/1-de-beste-volle-melk/54871,2026-12-01T16:45:03+00:00
+dirk,Bio+ Macaroni volkoren,Bio+,0.35,EUR,,,55203,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/bio-macaroni-volkoren/55203,2026-12-01T16:45:18+00:00
+dirk,Mango,,0.99,EUR,,,55252,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/mango/55252,2026-12-01T16:45:25+00:00
+dirk,Campina Houdbare halfvolle melk langlekker,Campina,1.68,EUR,,,55508,InStock,https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/houdbare-zuivel/campina-houdbare-halfvolle-melk-langlekker/55508,2026-12-01T16:45:34+00:00
+dirk,Campina Houdbare volle melk langlekker,Campina,1.87,EUR,,,55509,InStock,https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/houdbare-zuivel/campina-houdbare-volle-melk-langlekker/55509,2026-12-01T16:45:35+00:00
+dirk,Bio+ Fusilli volkoren,Bio+,0.68,EUR,,,55615,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/bio-fusilli-volkoren/55615,2026-12-01T16:45:42+00:00
+dirk,Gember los,,4.98,EUR,,,55786,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/gember-los/55786,2026-12-01T16:45:45+00:00
+dirk,Bio+ Spaghetti volkoren,Bio+,0.48,EUR,,,55867,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/bio-spaghetti-volkoren/55867,2026-12-01T16:45:47+00:00
+dirk,Prei,,0.55,EUR,,,55927,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/prei/55927,2026-12-01T16:45:51+00:00
+dirk,1 de Beste Mayonaise,1 de Beste,0.35,EUR,,,56107,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-mayonaise/56107,2026-12-01T16:46:07+00:00
+dirk,Molina Havermout,Molina,0.73,EUR,,,56158,InStock,https://www.dirk.nl/boodschappen/voorraadkast/muesli-cereals-pap/molina-havermout/56158,2026-12-01T16:46:08+00:00
+dirk,Salakis Feta classic,Salakis,2.99,EUR,,,56327,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/salakis-feta-classic/56327,2026-12-01T16:46:13+00:00
+dirk,1 de Beste Mayonaise,1 de Beste,0.4,EUR,,,56451,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-mayonaise/56451,2026-12-01T16:46:16+00:00
+dirk,1 de Beste Zilvervliesrijst,1 de Beste,0.89,EUR,,,56581,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/1-de-beste-zilvervliesrijst/56581,2026-12-01T16:46:29+00:00
+dirk,1 de Beste Spinazie ongewassen,1 de Beste,1.79,EUR,,,57072,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-spinazie-ongewassen/57072,2026-12-01T16:46:45+00:00
+dirk,1 de Beste Mayonaise halfvol,1 de Beste,1.23,EUR,,,57229,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-mayonaise-halfvol/57229,2026-12-01T16:46:51+00:00
+dirk,1 de Beste Mayonaise,1 de Beste,2.25,EUR,,,57245,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-mayonaise/57245,2026-12-01T16:46:54+00:00
+dirk,Bio+ Biologische winterpeen,Bio+,1.69,EUR,,,57471,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/bio-biologische-winterpeen/57471,2026-12-01T16:47:02+00:00
+dirk,Bio fairtrade bananen,,1.99,EUR,,,57632,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/bio-fairtrade-bananen/57632,2026-12-01T16:47:08+00:00
+dirk,Avocado,,1.29,EUR,,,57948,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/avocado/57948,2026-12-01T16:47:18+00:00
+dirk,Eat Me Avocado ready to eat,Eat Me,1.99,EUR,,,57949,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat-me-avocado-ready-to-eat/57949,2026-12-01T16:47:19+00:00
+dirk,Eat Me Mango ready to eat,Eat Me,2.99,EUR,,,57951,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/eat-me-mango-ready-to-eat/57951,2026-12-01T16:47:21+00:00
+dirk,Paprika rood,,0.85,EUR,,,58132,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/paprika-rood/58132,2026-12-01T16:47:35+00:00
+dirk,1 de Beste Bloemkoolroosjes,1 de Beste,2.39,EUR,,,58195,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-bloemkoolroosjes/58195,2026-12-01T16:47:39+00:00
+dirk,1 de Beste Broccoliroosjes,1 de Beste,2.39,EUR,,,58196,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-broccoliroosjes/58196,2026-12-01T16:47:39+00:00
+dirk,Basilicum grote pot,,1.79,EUR,,,58243,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/basilicum-grote-pot/58243,2026-12-01T16:47:41+00:00
+dirk,Munt grote pot,,1.89,EUR,,,58404,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/munt-grote-pot/58404,2026-12-01T16:47:44+00:00
+dirk,Platte peterselie grote pot,,1.49,EUR,,,58467,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/platte-peterselie-grote-pot/58467,2026-12-01T16:47:50+00:00
+dirk,Heinz Mayonaise seriously good,Heinz,4.49,EUR,,,59214,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/heinz-mayonaise-seriously-good/59214,2026-12-01T16:48:25+00:00
+dirk,Queens Wilde zalmfilets met huid,Queens,4.79,EUR,,,59292,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-vis/queens-wilde-zalmfilets-met-huid/59292,2026-12-01T16:48:27+00:00
+dirk,De Cecco Spaghetti,De Cecco,2.69,EUR,,,59558,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/de-cecco-spaghetti/59558,2026-12-01T16:48:49+00:00
+dirk,De Cecco Penne rigate,De Cecco,2.69,EUR,,,59559,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/de-cecco-penne-rigate/59559,2026-12-01T16:48:50+00:00
+dirk,Wasa Glutenvrij sesam & zeezout,Wasa,4.29,EUR,,,59605,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/wasa-glutenvrij-sesam-zeezout/59605,2026-12-01T16:48:57+00:00
+dirk,1 de Beste Snoeptomaten mix,1 de Beste,2.99,EUR,,,60100,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-snoeptomaten-mix/60100,2026-12-01T16:49:15+00:00
+dirk,Fresca d'oro Mozzarella,Fresca d'oro,0.84,EUR,,,60401,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/fresca-d-oro-mozzarella/60401,2026-12-01T16:49:24+00:00
+dirk,1 de Beste Frambozen,1 de Beste,3.99,EUR,,,60857,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-frambozen/60857,2026-12-01T16:49:45+00:00
+dirk,Bio+ Biologische haverdrink ongezoet plantaardig,Bio+,1.35,EUR,,,61941,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/lactosevrije-zuivel/bio-biologische-haverdrink-ongezoet-plantaardig/61941,2026-12-01T16:50:10+00:00
+dirk,Riso Vignola Couscous parel,Riso Vignola,2.49,EUR,,,62455,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/riso-vignola-couscous-parel/62455,2026-12-01T16:50:42+00:00
+dirk,Vrije uitloop eieren wit M,,1.43,EUR,,,62565,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/eieren/vrije-uitloop-eieren-wit-m/62565,2026-12-01T16:50:49+00:00
+dirk,1 de Beste Spinazie gewassen kleinverpakking,1 de Beste,1.59,EUR,,,62922,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-spinazie-gewassen-kleinverpakking/62922,2026-12-01T16:50:59+00:00
+dirk,Wasa Delicate crisp rosemary & sea salt,Wasa,2.45,EUR,,,63300,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/wasa-delicate-crisp-rosemary-sea-salt/63300,2026-12-01T16:51:24+00:00
+dirk,1 de Beste Stokbrood rustiek wit,1 de Beste,1.19,EUR,,,63368,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/afbakbrood/1-de-beste-stokbrood-rustiek-wit/63368,2026-12-01T16:51:26+00:00
+dirk,1 de Beste Stokbrood rustiek meergranen,1 de Beste,1.19,EUR,,,63369,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/afbakbrood/1-de-beste-stokbrood-rustiek-meergranen/63369,2026-12-01T16:51:27+00:00
+dirk,Raw Organic Food Cacaopoeder,Raw Organic Food,5.79,EUR,,,63635,InStock,https://www.dirk.nl/boodschappen/voorraadkast/speciale-voeding/raw-organic-food-cacaopoeder/63635,2026-12-01T16:51:36+00:00
+dirk,1 de Beste Gerookte zalm,1 de Beste,2.99,EUR,,,63878,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/salades/1-de-beste-gerookte-zalm/63878,2026-12-01T16:51:56+00:00
+dirk,Valle Del Sole Kokosmelk romig,Valle Del Sole,1.26,EUR,,,63918,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/valle-del-sole-kokosmelk-romig/63918,2026-12-01T16:51:59+00:00
+dirk,Iglo Spinazie fijn gehakt deelblokjes,Iglo,1.43,EUR,,,64498,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-groente/iglo-spinazie-fijn-gehakt-deelblokjes/64498,2026-12-01T16:52:28+00:00
+dirk,Silvo Mix kaneel ceylon,Silvo,3.99,EUR,,,64572,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-mix-kaneel-ceylon/64572,2026-12-01T16:52:31+00:00
+dirk,Valle Del Sole Rode kidneybonen,Valle Del Sole,1.49,EUR,,,64657,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-rode-kidneybonen/64657,2026-12-01T16:52:37+00:00
+dirk,Valle Del Sole Kikkererwten,Valle Del Sole,1.19,EUR,,,64658,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-kikkererwten/64658,2026-12-01T16:52:39+00:00
+dirk,Valle Del Sole Groene spliterwten,Valle Del Sole,3.45,EUR,,,64663,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-groene-spliterwten/64663,2026-12-01T16:52:43+00:00
+dirk,Valle Del Sole Kidneybonen rood,Valle Del Sole,3.15,EUR,,,64664,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-kidneybonen-rood/64664,2026-12-01T16:52:43+00:00
+dirk,Valle Del Sole Split linzen rood,Valle Del Sole,2.68,EUR,,,64667,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/valle-del-sole-split-linzen-rood/64667,2026-12-01T16:52:44+00:00
+dirk,Valle Del Sole Mais,Valle Del Sole,2.29,EUR,,,64669,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/valle-del-sole-mais/64669,2026-12-01T16:52:46+00:00
+dirk,Skippy Pindakaas smooth,Skippy,3.99,EUR,,,64724,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/skippy-pindakaas-smooth/64724,2026-12-01T16:52:50+00:00
+dirk,Carapelli Olijfolie extra vergine,Carapelli,9.85,EUR,,,65105,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/carapelli-olijfolie-extra-vergine/65105,2026-12-01T16:53:13+00:00
+dirk,Inproba Sambal oelek,Inproba,0.49,EUR,,,65275,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/inproba-sambal-oelek/65275,2026-12-01T16:53:15+00:00
+dirk,Inproba Sambal oelek,Inproba,1.51,EUR,,,65458,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/inproba-sambal-oelek/65458,2026-12-01T16:53:26+00:00
+dirk,Eat Me Rode pepers,Eat Me,0.99,EUR,,,66735,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/eat-me-rode-pepers/66735,2026-12-01T16:53:45+00:00
+dirk,1 de Beste Natuurazijn wit,1 de Beste,0.77,EUR,,,66853,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-natuurazijn-wit/66853,2026-12-01T16:53:50+00:00
+dirk,1 de Beste Zonnebloemolie,1 de Beste,1.15,EUR,,,67443,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-zonnebloemolie/67443,2026-12-01T16:54:11+00:00
+dirk,Calvé Mayonaise yofresh,Calvé,3.79,EUR,,,67559,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/calvé-mayonaise-yofresh/67559,2026-12-01T16:54:14+00:00
+dirk,Scharreleieren M-L,,3.05,EUR,,,67593,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/eieren/scharreleieren-m-l/67593,2026-12-01T16:54:18+00:00
+dirk,1 de Beste Spitskool,1 de Beste,1.69,EUR,,,67843,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-spitskool/67843,2026-12-01T16:54:31+00:00
+dirk,Remia Mayonaise extra romig,Remia,2.25,EUR,,,67865,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/remia-mayonaise-extra-romig/67865,2026-12-01T16:54:40+00:00
+dirk,Maille Mosterd dijon ancienne,Maille,2.49,EUR,,,68418,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/maille-mosterd-dijon-ancienne/68418,2026-12-01T16:55:54+00:00
+dirk,1 de Beste Granny smith,1 de Beste,3.69,EUR,,,68729,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-granny-smith/68729,2026-12-01T16:56:20+00:00
+dirk,Bio+ Kikkererwten,Bio+,0.99,EUR,,,68735,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bio-kikkererwten/68735,2026-12-01T16:56:22+00:00
+dirk,Bio+ Rode kidney bonen,Bio+,0.99,EUR,,,68737,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bio-rode-kidney-bonen/68737,2026-12-01T16:56:22+00:00
+dirk,Aardappelen primeur nieuwe oogst,,2.49,EUR,,,69221,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/aardappelen-primeur-nieuwe-oogst/69221,2026-12-01T16:56:56+00:00
+dirk,Bieze Rauwkost komkommer,Bieze,1.88,EUR,,,69365,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/bieze-rauwkost-komkommer/69365,2026-12-01T16:57:03+00:00
+dirk,Reddy Zonnebloemolie,Reddy,3.45,EUR,,,70306,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/reddy-zonnebloemolie/70306,2026-12-01T16:57:56+00:00
+dirk,1 de Beste Wijnazijn wit,1 de Beste,1.85,EUR,,,70585,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/1-de-beste-wijnazijn-wit/70585,2026-12-01T16:58:13+00:00
+dirk,Vanka Ketjap kaki tiga medja,Vanka,2.99,EUR,,,71029,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/vanka-ketjap-kaki-tiga-medja/71029,2026-12-01T16:58:48+00:00
+dirk,Inproba Ketjap manis 30% minder suiker,Inproba,0.99,EUR,,,71031,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/inproba-ketjap-manis-30-minder-suiker/71031,2026-12-01T16:58:49+00:00
+dirk,Tilda Rijst basmati pure,Tilda,2.69,EUR,,,71036,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/tilda-rijst-basmati-pure/71036,2026-12-01T16:58:50+00:00
+dirk,Tilda Rijst fragrant jasmine,Tilda,2.85,EUR,,,71037,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/tilda-rijst-fragrant-jasmine/71037,2026-12-01T16:58:52+00:00
+dirk,Van Wijngaarden's Mayonaise zaanse,Van Wijngaarden's,3.89,EUR,,,71207,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/van-wijngaarden-s-mayonaise-zaanse/71207,2026-12-01T16:59:22+00:00
+dirk,Bio+ Biologische eieren s/m/l,Bio+,3.85,EUR,,,71706,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/eieren/bio-biologische-eieren-s-m-l/71706,2026-12-01T16:59:50+00:00
+dirk,Bio+ Biologische eieren s/m/l,Bio+,2.29,EUR,,,71707,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/eieren/bio-biologische-eieren-s-m-l/71707,2026-12-01T16:59:51+00:00
+dirk,Witte kool,,1.49,EUR,,,71717,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/witte-kool/71717,2026-12-01T16:59:53+00:00
+dirk,1 de Beste Waspeen,1 de Beste,0.99,EUR,,,71751,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-waspeen/71751,2026-12-01T16:59:55+00:00
+dirk,1 de Beste Tarwemeel volkoren,1 de Beste,0.82,EUR,,,71802,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/1-de-beste-tarwemeel-volkoren/71802,2026-12-01T16:59:57+00:00
+dirk,Bio+ Yoghurt halfvol,Bio+,1.59,EUR,,,71912,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/bio-yoghurt-halfvol/71912,2026-12-01T17:00:07+00:00
+dirk,Bio+ Biologische magere yoghurt,Bio+,1.39,EUR,,,71944,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/bio-biologische-magere-yoghurt/71944,2026-12-01T17:00:07+00:00
+dirk,Bio+ Volle yoghurt,Bio+,1.55,EUR,,,71969,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/bio-volle-yoghurt/71969,2026-12-01T17:00:08+00:00
+dirk,1 de Beste Volle yoghurt,1 de Beste,1.35,EUR,,,71988,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/1-de-beste-volle-yoghurt/71988,2026-12-01T17:00:10+00:00
+dirk,1 de Beste Magere yoghurt,1 de Beste,0.73,EUR,,,71999,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/1-de-beste-magere-yoghurt/71999,2026-12-01T17:00:10+00:00
+dirk,Santa Maria Tortilla whole wheat large 6 stuks,Santa Maria,1.49,EUR,,,72004,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-whole-wheat-large-6-stuks/72004,2026-12-01T17:00:12+00:00
+dirk,1 de Beste Magere melk,1 de Beste,0.95,EUR,,,72022,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/1-de-beste-magere-melk/72022,2026-12-01T17:00:15+00:00
+dirk,Vergeer Rasp cheddar 50+,Vergeer,2.49,EUR,,,72151,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/vergeer-rasp-cheddar-50/72151,2026-12-01T17:00:31+00:00
+dirk,Bio+ Zwarte olijven kalamata,Bio+,2.09,EUR,,,72393,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/tapas/bio-zwarte-olijven-kalamata/72393,2026-12-01T17:00:41+00:00
+dirk,Bonduelle Cannellinibonen,Bonduelle,2.19,EUR,,,72592,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-cannellinibonen/72592,2026-12-01T17:00:46+00:00
+dirk,Bio+ Houdbare melk halfvol 3 stuks,Bio+,1.28,EUR,,,72607,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/biologisch-zuivel-kaas/bio-houdbare-melk-halfvol-3-stuks/72607,2026-12-01T17:00:48+00:00
+dirk,Atlantic Noorse  zalm gerookt,Atlantic,5.95,EUR,,,73779,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vis/atlantic-noorse-zalm-gerookt/73779,2026-12-01T17:01:09+00:00
+dirk,Bio+ Tomatenblokjes,Bio+,0.58,EUR,,,74534,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bio-tomatenblokjes/74534,2026-12-01T17:01:57+00:00
+dirk,Bio+ Gepelde tomaten,Bio+,0.78,EUR,,,74535,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bio-gepelde-tomaten/74535,2026-12-01T17:01:58+00:00
+dirk,Melkan Slagroom 35% vet,Melkan,1.34,EUR,,,74586,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-slagroom-35-vet/74586,2026-12-01T17:01:59+00:00
+dirk,Bio+ Biologische goudse jonge kaas plakken 50+,Bio+,2.89,EUR,,,75009,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/bio-biologische-goudse-jonge-kaas-plakken-50+/75009,2026-12-01T17:02:08+00:00
+dirk,Princes Tonijnstukken in olijfolie,Princes,2.95,EUR,,,75056,InStock,https://www.dirk.nl/boodschappen/vlees-vis/visconserven/princes-tonijnstukken-in-olijfolie/75056,2026-12-01T17:02:10+00:00
+dirk,Melkan Creme fraiche 30% vet,Melkan,1.75,EUR,,,75179,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-creme-fraiche-30-vet/75179,2026-12-01T17:02:13+00:00
+dirk,Melkan Creme fraiche 30% vet,Melkan,1.15,EUR,,,75224,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-creme-fraiche-30-vet/75224,2026-12-01T17:02:19+00:00
+dirk,Princes Tonijnstukken in water,Princes,1.19,EUR,,,75279,InStock,https://www.dirk.nl/boodschappen/vlees-vis/visconserven/princes-tonijnstukken-in-water/75279,2026-12-01T17:02:22+00:00
+dirk,Princes Tonijnstukken in zonnebloemolie,Princes,1.19,EUR,,,75280,InStock,https://www.dirk.nl/boodschappen/vlees-vis/visconserven/princes-tonijnstukken-in-zonnebloemolie/75280,2026-12-01T17:02:22+00:00
+dirk,Vers afbak stokbrood rustiek wit,Vers afbak,1.59,EUR,,,75397,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers-afbak-stokbrood-rustiek-wit/75397,2026-12-01T17:02:27+00:00
+dirk,Bio+ Feta,Bio+,2.55,EUR,,,75444,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/bio-feta/75444,2026-12-01T17:02:30+00:00
+dirk,Bens Original Rijst naturel,Bens Original,2.49,EUR,,,75447,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/bens-original-rijst-naturel/75447,2026-12-01T17:02:31+00:00
+dirk,1 de Beste Bouillonblokjes groente 12 stuks,1 de Beste,0.53,EUR,,,75608,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-soepen/1-de-beste-bouillonblokjes-groente-12-stuks/75608,2026-12-01T17:02:38+00:00
+dirk,Bio+ Rasp jong belegen 50+,Bio+,3.39,EUR,,,75855,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/bio-rasp-jong-belegen-50+/75855,2026-12-01T17:02:49+00:00
+dirk,Bolletje Knackebrod vezelrijk volkoren,Bolletje,1.87,EUR,,,76073,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/beschuit-crackers/bolletje-knackebrod-vezelrijk-volkoren/76073,2026-12-01T17:03:02+00:00
+dirk,1 de Beste Limoenen,1 de Beste,0.99,EUR,,,76205,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-limoenen/76205,2026-12-01T17:03:14+00:00
+dirk,Carbonell Olijfolie traditioneel,Carbonell,12.75,EUR,,,76646,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/carbonell-olijfolie-traditioneel/76646,2026-12-01T17:03:35+00:00
+dirk,Victoria Gezeefde tomaten,Victoria,0.55,EUR,,,76720,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/victoria-gezeefde-tomaten/76720,2026-12-01T17:03:43+00:00
+dirk,Ambtman Zeezout grof,Ambtman,1.49,EUR,,,77007,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/ambtman-zeezout-grof/77007,2026-12-01T17:03:56+00:00
+dirk,Quino Boterhamkorrels melk,Quino,1.28,EUR,,,77136,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/broodbeleg/quino-boterhamkorrels-melk/77136,2026-12-01T17:04:26+00:00
+dirk,1 de Beste Pindas dry roasted,1 de Beste,1.18,EUR,,,77358,InStock,https://www.dirk.nl/boodschappen/snacks-snoep/noten-pinda-s/1-de-beste-pindas-dry-roasted/77358,2026-12-01T17:04:38+00:00
+dirk,Oliehoorn Mayonaise,Oliehoorn,3.99,EUR,,,77390,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/oliehoorn-mayonaise/77390,2026-12-01T17:04:39+00:00
+dirk,Van Wijngaarden's Mayonaise zaanse,Van Wijngaarden's,3.99,EUR,,,77498,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/van-wijngaarden-s-mayonaise-zaanse/77498,2026-12-01T17:04:42+00:00
+dirk,Van Wijngaarden's Mayonaise zaanse halfvol,Van Wijngaarden's,3.89,EUR,,,77761,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/van-wijngaarden-s-mayonaise-zaanse-halfvol/77761,2026-12-01T17:04:50+00:00
+dirk,Jozo Zout fijn zonder jodium,Jozo,0.99,EUR,,,78474,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/jozo-zout-fijn-zonder-jodium/78474,2026-12-01T17:05:37+00:00
+dirk,Yufka Oz durum tortillas 6 stuks,Yufka,2.59,EUR,,,78544,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/yufka-oz-durum-tortillas-6-stuks/78544,2026-12-01T17:05:45+00:00
+dirk,Basilicum,,0.74,EUR,,,78689,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/basilicum/78689,2026-12-01T17:05:48+00:00
+dirk,Peterselie krul,,0.74,EUR,,,78697,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/peterselie-krul/78697,2026-12-01T17:05:52+00:00
+dirk,SanMarco Mosterd frans,SanMarco,0.98,EUR,,,79152,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/sanmarco-mosterd-frans/79152,2026-12-01T17:06:15+00:00
+dirk,Eat Me Haricot verts,Eat Me,1.89,EUR,,,79207,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/eat-me-haricot-verts/79207,2026-12-01T17:06:22+00:00
+dirk,Rozijnen,,3.45,EUR,,,79292,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/rozijnen/79292,2026-12-01T17:06:31+00:00
+dirk,Grand'Italia Penne volkoren,Grand'Italia,1.87,EUR,,,79526,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-penne-volkoren/79526,2026-12-01T17:06:52+00:00
+dirk,Van Wijngaarden's Zaanse mayonaise,Van Wijngaarden's,1.59,EUR,,,79923,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/van-wijngaarden-s-zaanse-mayonaise/79923,2026-12-01T17:07:19+00:00
+dirk,Bio+ Roomboter ongezouten,Bio+,2.59,EUR,,,79957,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/bio-roomboter-ongezouten/79957,2026-12-01T17:07:24+00:00
+dirk,1 de Beste Fusilli,1 de Beste,1.09,EUR,,,80090,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-fusilli/80090,2026-12-01T17:07:27+00:00
+dirk,1 de Beste Houdbare halfvolle melk 6 stuks,1 de Beste,4.79,EUR,,,80260,InStock,https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/houdbare-zuivel/1-de-beste-houdbare-halfvolle-melk-6-stuks/80260,2026-12-01T17:07:56+00:00
+dirk,1 de Beste Houdbare magere melk 6 stuks,1 de Beste,4.55,EUR,,,80261,InStock,https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/houdbare-zuivel/1-de-beste-houdbare-magere-melk-6-stuks/80261,2026-12-01T17:07:57+00:00
+dirk,1 de Beste Houdbare volle melk 6 stuks,1 de Beste,5.79,EUR,,,80262,InStock,https://www.dirk.nl/boodschappen/dranken-sap-koffie-thee/houdbare-zuivel/1-de-beste-houdbare-volle-melk-6-stuks/80262,2026-12-01T17:07:58+00:00
+dirk,1 de Beste Penne rigate,1 de Beste,0.59,EUR,,,80668,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-penne-rigate/80668,2026-12-01T17:08:09+00:00
+dirk,Lassie Basmatirijst,Lassie,2.19,EUR,,,81100,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-basmatirijst/81100,2026-12-01T17:08:32+00:00
+dirk,Bertolli Olijfolie classico,Bertolli,6.99,EUR,,,81183,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/bertolli-olijfolie-classico/81183,2026-12-01T17:08:35+00:00
+dirk,Bertolli Olijfolie extra vergine classico,Bertolli,7.99,EUR,,,81234,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/bertolli-olijfolie-extra-vergine-classico/81234,2026-12-01T17:08:39+00:00
+dirk,1 de Beste Fusilli tricolore,1 de Beste,1.38,EUR,,,81603,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-fusilli-tricolore/81603,2026-12-01T17:09:03+00:00
+dirk,1 de Beste Macaroni,1 de Beste,0.33,EUR,,,81604,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-macaroni/81604,2026-12-01T17:09:04+00:00
+dirk,Silvo Paprikapoeder mild,Silvo,1.25,EUR,,,81693,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-paprikapoeder-mild/81693,2026-12-01T17:09:12+00:00
+dirk,Gouda's Glorie Volle pond,Gouda's Glorie,2.55,EUR,,,81930,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/gouda-s-glorie-volle-pond/81930,2026-12-01T17:09:18+00:00
+dirk,Gouda's Glorie Halvarine,Gouda's Glorie,1.99,EUR,,,81932,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/gouda-s-glorie-halvarine/81932,2026-12-01T17:09:19+00:00
+dirk,Kewpie Mayonaise,Kewpie,5.15,EUR,,,82316,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/kewpie-mayonaise/82316,2026-12-01T17:09:36+00:00
+dirk,Ankara Spaghetti klasik,Ankara,1.45,EUR,,,82455,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/ankara-spaghetti-klasik/82455,2026-12-01T17:09:42+00:00
+dirk,Oing Creme fraiche 30% vet,Oing,0.94,EUR,,,82649,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/oing-creme-fraiche-30-vet/82649,2026-12-01T17:10:07+00:00
+dirk,1 de Beste Citroenen verpakt,1 de Beste,1.49,EUR,,,82672,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/1-de-beste-citroenen-verpakt/82672,2026-12-01T17:10:08+00:00
+dirk,Lassie Pandanrijst,Lassie,1.89,EUR,,,82725,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-pandanrijst/82725,2026-12-01T17:10:11+00:00
+dirk,1 de Beste Pandan rijst,1 de Beste,1.48,EUR,,,82783,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/1-de-beste-pandan-rijst/82783,2026-12-01T17:10:12+00:00
+dirk,1 de Beste Culinaire kriel aardappelen,1 de Beste,2.19,EUR,,,82857,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/1-de-beste-culinaire-kriel-aardappelen/82857,2026-12-01T17:10:17+00:00
+dirk,1 de Beste Culinaire rode kriel,1 de Beste,2.19,EUR,,,82858,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/aardappelen/1-de-beste-culinaire-rode-kriel/82858,2026-12-01T17:10:18+00:00
+dirk,Arla Griekse yoghurt lactofree,Arla,1.99,EUR,,,83378,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/yoghurt-kwark-pap/arla-griekse-yoghurt-lactofree/83378,2026-12-01T17:10:59+00:00
+dirk,1 de Beste Bacon reepjes gerookt,1 de Beste,3.39,EUR,,,83696,InStock,https://www.dirk.nl/boodschappen/vlees-vis/varkensvlees/1-de-beste-bacon-reepjes-gerookt/83696,2026-12-01T17:11:23+00:00
+dirk,Stokbrood bruin tarwestokbrood,,0.99,EUR,,,83902,InStock,https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/stokbrood-bruin-tarwestokbrood/83902,2026-12-01T17:11:41+00:00
+dirk,Melkan Demi creme fraiche,Melkan,1.09,EUR,,,84137,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-demi-creme-fraiche/84137,2026-12-01T17:11:49+00:00
+dirk,Melkan Zure room,Melkan,0.59,EUR,,,84215,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/slagroom-kookroom/melkan-zure-room/84215,2026-12-01T17:11:59+00:00
+dirk,Koopmans Bakmeel zelfrijzend,Koopmans,0.93,EUR,,,84687,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/koopmans-bakmeel-zelfrijzend/84687,2026-12-01T17:12:43+00:00
+dirk,1 de Beste Veldsla,1 de Beste,1.15,EUR,,,84810,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-veldsla/84810,2026-12-01T17:12:56+00:00
+dirk,Walnoten,,2.89,EUR,,,84846,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/gedroogd-fruit-noten/walnoten/84846,2026-12-01T17:13:00+00:00
+dirk,1 de Beste Rucola,1 de Beste,0.98,EUR,,,84861,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/sla-verse-kruiden/1-de-beste-rucola/84861,2026-12-01T17:13:05+00:00
+dirk,Silvo Peper zwart gemalen,Silvo,1.25,EUR,,,84974,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/silvo-peper-zwart-gemalen/84974,2026-12-01T17:13:08+00:00
+dirk,1 de Beste Frambozen,1 de Beste,5.35,EUR,,,85801,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-fruit-deeg/1-de-beste-frambozen/85801,2026-12-01T17:14:22+00:00
+dirk,Bonduelle Doperwtjes,Bonduelle,0.99,EUR,,,86285,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/bonduelle-doperwtjes/86285,2026-12-01T17:14:40+00:00
+dirk,Melkan Zachte witte kaas 45+,Melkan,1.09,EUR,,,86455,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/melkan-zachte-witte-kaas-45/86455,2026-12-01T17:15:05+00:00
+dirk,1 de Beste Spitskool,1 de Beste,0.95,EUR,,,86613,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groente/1-de-beste-spitskool/86613,2026-12-01T17:15:25+00:00
+dirk,Cirio Tomatenpuree,Cirio,2.15,EUR,,,90953,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/cirio-tomatenpuree/90953,2026-12-01T17:16:47+00:00
+dirk,1 de Beste Lasagnebladen,1 de Beste,1.59,EUR,,,91130,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-lasagnebladen/91130,2026-12-01T17:16:55+00:00
+dirk,Marne Mosterd groninger,Marne,1.65,EUR,,,92301,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/marne-mosterd-groninger/92301,2026-12-01T17:17:38+00:00
+dirk,Naturbal Honing syrup met raat,Naturbal,3.79,EUR,,,92454,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/naturbal-honing-syrup-met-raat/92454,2026-12-01T17:17:45+00:00
+dirk,Oatly Haverdrink halfvol,Oatly,2.35,EUR,,,93101,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/lactosevrije-zuivel/oatly-haverdrink-halfvol/93101,2026-12-01T17:18:09+00:00
+dirk,1 de Beste Lasagnebladen volkoren,1 de Beste,1.25,EUR,,,93124,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/1-de-beste-lasagnebladen-volkoren/93124,2026-12-01T17:18:13+00:00
+dirk,Zuivelmeester Roomboter gezouten,Zuivelmeester,1.05,EUR,,,93179,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/zuivelmeester-roomboter-gezouten/93179,2026-12-01T17:18:20+00:00
+dirk,Vivera Tofu,Vivera,2.29,EUR,,,94125,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vegetarisch/vivera-tofu/94125,2026-12-01T17:18:41+00:00
+dirk,1 de Beste Spekreepjes gerookt duo,1 de Beste,2.99,EUR,,,94225,InStock,https://www.dirk.nl/boodschappen/vlees-vis/varkensvlees/1-de-beste-spekreepjes-gerookt-duo/94225,2026-12-01T17:18:49+00:00
+dirk,1 de Beste Vetspekblokjes duo gerookt,1 de Beste,1.89,EUR,,,94230,InStock,https://www.dirk.nl/boodschappen/vlees-vis/varkensvlees/1-de-beste-vetspekblokjes-duo-gerookt/94230,2026-12-01T17:18:50+00:00
+dirk,Klaas Puul Garnalen ebi fried,Klaas Puul,4.99,EUR,,,94388,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-vis/klaas-puul-garnalen-ebi-fried/94388,2026-12-01T17:18:54+00:00
+dirk,Klaas Puul Garnalen vanmei rauwe gepeld,Klaas Puul,11.99,EUR,,,94391,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-vis/klaas-puul-garnalen-vanmei-rauwe-gepeld/94391,2026-12-01T17:18:56+00:00
+dirk,Klaas Puul Garnalen vannamei hlso,Klaas Puul,12.99,EUR,,,94392,InStock,https://www.dirk.nl/boodschappen/diepvries/diepvries-vis/klaas-puul-garnalen-vannamei-hlso/94392,2026-12-01T17:18:57+00:00
+dirk,Hak Spinazie,Hak,2.35,EUR,,,95057,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/hak-spinazie/95057,2026-12-01T17:19:10+00:00
+dirk,1 de Beste Mienestjes volkoren,1 de Beste,1.38,EUR,,,95268,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/1-de-beste-mienestjes-volkoren/95268,2026-12-01T17:19:18+00:00
+dirk,Sushi rijst,,4.49,EUR,,,95291,InStock,https://www.dirk.nl/boodschappen/voorraadkast/internationale-keuken/sushi-rijst/95291,2026-12-01T17:19:23+00:00
+dirk,Lassie Basmatirijst builtjes,Lassie,2.39,EUR,,,95709,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/lassie-basmatirijst-builtjes/95709,2026-12-01T17:19:50+00:00
+dirk,1 de Beste Extra belegen kaas 48+ stuk,1 de Beste,4.79,EUR,,,95977,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-extra-belegen-kaas-48-stuk/95977,2026-12-01T17:19:57+00:00
+dirk,Melkan Mini mozzarella,Melkan,1.14,EUR,,,95982,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/melkan-mini-mozzarella/95982,2026-12-01T17:19:59+00:00
+dirk,Melkan Parmigiano reggiano 30+,Melkan,4.99,EUR,,,96303,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/melkan-parmigiano-reggiano-30/96303,2026-12-01T17:20:17+00:00
+dirk,Granarolo Parmigiano reggiano geraspt,Granarolo,3.15,EUR,,,96561,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/granarolo-parmigiano-reggiano-geraspt/96561,2026-12-01T17:20:38+00:00
+dirk,Parmigiano reggiano stuk,,4.95,EUR,,,96931,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/overige-kazen/parmigiano-reggiano-stuk/96931,2026-12-01T17:20:56+00:00
+dirk,1 de Beste Risotto rijst,1 de Beste,1.49,EUR,,,97093,InStock,https://www.dirk.nl/boodschappen/voorraadkast/rijst-couscous-quinoa/1-de-beste-risotto-rijst/97093,2026-12-01T17:21:04+00:00
+dirk,Marne Mosterd franse,Marne,1.65,EUR,,,97316,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/marne-mosterd-franse/97316,2026-12-01T17:21:25+00:00
+dirk,1 de Beste Jonge kaas 48+ stuk,1 de Beste,4.56,EUR,,,97751,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-jonge-kaas-48-stuk/97751,2026-12-01T17:21:46+00:00
+dirk,1 de Beste Jong belegen kaas 48+ stuk,1 de Beste,7.99,EUR,,,97752,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-jong-belegen-kaas-48-stuk/97752,2026-12-01T17:21:47+00:00
+dirk,1 de Beste Belegen kaas 48+ stuk,1 de Beste,8.45,EUR,,,97753,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-belegen-kaas-48-stuk/97753,2026-12-01T17:21:48+00:00
+dirk,1 de Beste Extra belegen kaas 48+ stuk,1 de Beste,8.49,EUR,,,97754,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-extra-belegen-kaas-48-stuk/97754,2026-12-01T17:21:49+00:00
+dirk,1 de Beste Jong belegen kaas 48+ stuk,1 de Beste,4.62,EUR,,,97756,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-jong-belegen-kaas-48-stuk/97756,2026-12-01T17:21:50+00:00
+dirk,1 de Beste Belegen kaas 48+ stuk,1 de Beste,4.89,EUR,,,97757,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/1-de-beste-belegen-kaas-48-stuk/97757,2026-12-01T17:21:51+00:00
+dirk,Unox Rookworst extra mager,Unox,3.99,EUR,,,98893,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/unox-rookworst-extra-mager/98893,2026-12-01T17:22:52+00:00
+dirk,Unox Gelderse rookworst,Unox,3.49,EUR,,,98894,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/unox-gelderse-rookworst/98894,2026-12-01T17:22:53+00:00
+dirk,Vleeschmeesters Rundergehakt extra mager 300 gram,Vleeschmeesters,4.42,EUR,,,99055,InStock,https://www.dirk.nl/boodschappen/vlees-vis/gehakt-worst/vleeschmeesters-rundergehakt-extra-mager-300-gram/99055,2026-12-01T17:23:32+00:00
+dirk,Vleeschmeesters Rundergehakt,Vleeschmeesters,10.39,EUR,,,99068,InStock,https://www.dirk.nl/boodschappen/vlees-vis/gehakt-worst/vleeschmeesters-rundergehakt/99068,2026-12-01T17:23:37+00:00
+dirk,Vleeschmeesters Rundergehakt 300 gram,Vleeschmeesters,4.09,EUR,,,99069,InStock,https://www.dirk.nl/boodschappen/vlees-vis/gehakt-worst/vleeschmeesters-rundergehakt-300-gram/99069,2026-12-01T17:23:38+00:00
+dirk,Vleeschmeesters Rundergehakt 500 gram,Vleeschmeesters,5.23,EUR,,,99070,InStock,https://www.dirk.nl/boodschappen/vlees-vis/gehakt-worst/vleeschmeesters-rundergehakt-500-gram/99070,2026-12-01T17:23:39+00:00
+dirk,1 de Beste Patentbloem,1 de Beste,0.8,EUR,,,99272,InStock,https://www.dirk.nl/boodschappen/voorraadkast/bakproducten-suiker/1-de-beste-patentbloem/99272,2026-12-01T17:23:57+00:00
+dirk,Sense Boter cholesterol verlagend,Sense,1.95,EUR,,,99285,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/boter-margarine/sense-boter-cholesterol-verlagend/99285,2026-12-01T17:23:58+00:00
+dirk,Santa Maria Tortilla organic original medium,Santa Maria,1.49,EUR,,,99893,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/santa-maria-tortilla-organic-original-medium/99893,2026-12-01T17:24:34+00:00
+dirk,1 de Beste Tomatenblokjes knoflook en ui,1 de Beste,0.99,EUR,,,100051,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/groenteconserven/1-de-beste-tomatenblokjes-knoflook-en-ui/100051,2026-12-01T17:24:45+00:00
+dirk,1 de Beste Rookworst extra magere,1 de Beste,1.69,EUR,,,100079,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/1-de-beste-rookworst-extra-magere/100079,2026-12-01T17:24:46+00:00
+dirk,1 de Beste Rookworst extra magere,1 de Beste,2.29,EUR,,,100080,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/1-de-beste-rookworst-extra-magere/100080,2026-12-01T17:24:47+00:00
+dirk,1 de Beste Rookworst runder,1 de Beste,3.49,EUR,,,100081,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/1-de-beste-rookworst-runder/100081,2026-12-01T17:24:48+00:00
+dirk,1 de Beste Paprikapoeder,1 de Beste,0.73,EUR,,,100299,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/1-de-beste-paprikapoeder/100299,2026-12-01T17:25:00+00:00
+dirk,1 de Beste Peper zwart,1 de Beste,0.88,EUR,,,100300,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/1-de-beste-peper-zwart/100300,2026-12-01T17:25:01+00:00
+dirk,Vleeschmeesters Actie rundergehakt extra mager,Vleeschmeesters,4.39,EUR,,,100420,InStock,https://www.dirk.nl/boodschappen/vlees-vis/gehakt-worst/vleeschmeesters-actie-rundergehakt-extra-mager/100420,2026-12-01T17:25:11+00:00
+dirk,1 de Beste Kerriepoeder,1 de Beste,0.57,EUR,,,100686,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/1-de-beste-kerriepoeder/100686,2026-12-01T17:25:19+00:00
+dirk,Banderos Tortilla wraps 6 stuks,Banderos,0.93,EUR,,,101028,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/banderos-tortilla-wraps-6-stuks/101028,2026-12-01T17:25:32+00:00
+dirk,Zuivelmeester Halfvolle melk,Zuivelmeester,1.44,EUR,,,101229,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/zuivelmeester-halfvolle-melk/101229,2026-12-01T17:25:43+00:00
+dirk,Unox Gelderse rookworst magnetron,Unox,1.85,EUR,,,101382,InStock,https://www.dirk.nl/boodschappen/vlees-vis/vleesconserven/unox-gelderse-rookworst-magnetron/101382,2026-12-01T17:25:44+00:00
+dirk,Banderos Tortilla wraps volkoren 8 stuks,Banderos,0.8,EUR,,,101486,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/banderos-tortilla-wraps-volkoren-8-stuks/101486,2026-12-01T17:25:53+00:00
+dirk,Grand'Italia Fusilli half volkoren,Grand'Italia,1.92,EUR,,,101579,InStock,https://www.dirk.nl/boodschappen/voorraadkast/pasta-pasta-sauzen/grand-italia-fusilli-half-volkoren/101579,2026-12-01T17:25:58+00:00
+dirk,Banderos Salsa dip mild,Banderos,1.14,EUR,,,101824,InStock,https://www.dirk.nl/boodschappen/voorraadkast/oliën-sauzen-mixen/banderos-salsa-dip-mild/101824,2026-12-01T17:26:07+00:00
+dirk,1 de Beste Zeezout grof,1 de Beste,1.19,EUR,,,101826,InStock,https://www.dirk.nl/boodschappen/voorraadkast/kruiden-specerijen/1-de-beste-zeezout-grof/101826,2026-12-01T17:26:09+00:00
+dirk,Biologische blauwe bessen,,3.99,EUR,,,101867,InStock,https://www.dirk.nl/boodschappen/aardappelen-groente-fruit/fruit/biologische-blauwe-bessen/101867,2026-12-01T17:26:11+00:00
+dirk,Kroon van Holland Jonge kaas 48+ stuk,Kroon van Holland,6.39,EUR,,,102305,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/kroon-van-holland-jonge-kaas-48-stuk/102305,2026-12-01T17:26:26+00:00
+dirk,Kroon van Holland Jong belegen kaas 48+ stuk,Kroon van Holland,6.85,EUR,,,102306,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/kroon-van-holland-jong-belegen-kaas-48-stuk/102306,2026-12-01T17:26:27+00:00
+dirk,Kroon van Holland Belegen kaas 48+ stuk,Kroon van Holland,7.29,EUR,,,102307,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/kroon-van-holland-belegen-kaas-48-stuk/102307,2026-12-01T17:26:28+00:00
+dirk,Kroon van Holland Extra belegen kaas 48+ stuk,Kroon van Holland,7.99,EUR,,,102308,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-stuk/kroon-van-holland-extra-belegen-kaas-48-stuk/102308,2026-12-01T17:26:29+00:00
+dirk,Banderos Wortel wraps 6 stuks,Banderos,1.59,EUR,,,102409,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/houdbare-maaltijden/banderos-wortel-wraps-6-stuks/102409,2026-12-01T17:26:39+00:00
+dirk,1 de Beste Hummus naturel,1 de Beste,1.27,EUR,,,102473,InStock,https://www.dirk.nl/boodschappen/maaltijden-salades-tapas/salades/1-de-beste-hummus-naturel/102473,2026-12-01T17:26:44+00:00
+dirk,Kroon van Holland Jonge kaas 48+ plakken,Kroon van Holland,1.99,EUR,,,102515,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/kroon-van-holland-jonge-kaas-48-plakken/102515,2026-12-01T17:26:51+00:00
+dirk,Kroon van Holland Jong belegen kaas 48+ plakken,Kroon van Holland,1.99,EUR,,,102516,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/kroon-van-holland-jong-belegen-kaas-48-plakken/102516,2026-12-01T17:26:52+00:00
+dirk,Kroon van Holland Belegen kaas 48+ plakken,Kroon van Holland,1.99,EUR,,,102517,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/kroon-van-holland-belegen-kaas-48-plakken/102517,2026-12-01T17:26:53+00:00
+dirk,Kroon van Holland Extra belegen kaas 48+ plakken,Kroon van Holland,1.99,EUR,,,102518,InStock,https://www.dirk.nl/boodschappen/zuivel-kaas/kaas-gesneden/kroon-van-holland-extra-belegen-kaas-48-plakken/102518,2026-12-01T17:26:54+00:00

@@ -24,13 +24,18 @@ export function SortSheet({ trigger, open, onOpenChange, value, onChange }: Prop
     <Sheet trigger={trigger} open={open} onOpenChange={onOpenChange} title="Sort recipes">
       <fieldset>
         <legend className="sr-only">Sort by</legend>
-        <p className="mb-2 text-secondary text-ink-muted">The three lists keep their order; this sorts the recipes inside each list.</p>
+        <p className="mb-3 text-secondary text-ink-muted">Sorts the recipes inside each list.</p>
         {SORT_OPTIONS.map((o) => (
-          <label key={o.id} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-control px-1 py-2 hover:bg-accent-soft">
+          <label
+            key={o.id}
+            className={`mb-2 flex min-h-14 cursor-pointer items-center gap-3 rounded-card px-4 py-3 transition-colors duration-150 ${
+              value === o.id ? "bg-accent-soft ring-1 ring-accent ring-inset" : "bg-surface hover:bg-accent-soft"
+            }`}
+          >
             <input
               type="radio"
               name="sort"
-              className="size-6 shrink-0 accent-accent"
+              className="size-5 shrink-0 accent-accent"
               checked={value === o.id}
               onKeyDown={() => (byKeyboard.current = true)}
               onChange={() => {

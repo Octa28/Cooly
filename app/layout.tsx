@@ -1,13 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { A11yApplier } from "@/components/ui/A11yApplier";
 import { TabBar } from "@/components/ui/TabBar";
 import { A11Y_INLINE_SCRIPT } from "@/lib/a11y-shared";
 import "./globals.css";
 
-// The palette's one typeface (decision D-27). Variable font, so every weight from 400 to 800 is available.
+// Inter (the palette's typeface) for reading; Plus Jakarta Sans, a warm rounded sans, for titles only.
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" });
 
 export const metadata: Metadata = {
   title: "Cooly",
@@ -26,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${inter.variable} antialiased`}
+      className={`${inter.variable} ${jakarta.variable} antialiased`}
     >
       <head>
         {/* Applies Settings → Accessibility before the first paint, like next-themes does for the theme. */}
@@ -37,11 +38,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <A11yApplier />
           <a
             href="#main"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-control focus:bg-surface focus:px-4 focus:py-3"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-control focus:bg-raised focus:px-4 focus:py-3"
           >
             Skip to content
           </a>
-          <div className="mx-auto min-h-dvh max-w-xl pb-24">{children}</div>
+          {/*
+            The app frame: full width on phones; on wider screens a 430 px column on the backdrop,
+            like a phone, with the tab bar, sheets and toasts kept inside it.
+          */}
+          <div className="relative mx-auto min-h-dvh w-full max-w-[430px] bg-bg pb-[calc(6rem+env(safe-area-inset-bottom))] min-[481px]:border-x min-[481px]:border-line min-[481px]:shadow-[0_0_48px_rgb(14_20_23/0.08)]">
+            {children}
+          </div>
           <TabBar />
         </ThemeProvider>
       </body>

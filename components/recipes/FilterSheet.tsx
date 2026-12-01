@@ -3,6 +3,7 @@
 import { type ReactElement, useState } from "react";
 import { PreferenceFields } from "@/components/recipes/PreferenceFields";
 import { Sheet } from "@/components/ui/Sheet";
+import { primaryButton, secondaryButton } from "@/components/ui/styles";
 import { plural } from "@/lib/format";
 import type { Constraints } from "@/lib/types";
 import { NO_CONSTRAINTS } from "@/lib/user-state";
@@ -36,11 +37,7 @@ export function FilterSheet({ trigger, open, onOpenChange, value, onApply, count
       title="Filters"
       footer={
         <>
-          <button
-            type="button"
-            onClick={() => setDraft(NO_CONSTRAINTS)}
-            className="min-h-12 rounded-control border-2 border-border px-4 font-semibold"
-          >
+          <button type="button" onClick={() => setDraft(NO_CONSTRAINTS)} className={secondaryButton}>
             Reset
           </button>
           <button
@@ -49,7 +46,7 @@ export function FilterSheet({ trigger, open, onOpenChange, value, onApply, count
               onApply(draft);
               onOpenChange(false);
             }}
-            className="min-h-12 flex-1 rounded-control bg-brand px-4 font-semibold text-on-brand"
+            className={`flex-1 ${primaryButton}`}
           >
             {count === 0 ? "No recipes match" : `Show ${plural(count, "recipe", "recipes")}`}
           </button>

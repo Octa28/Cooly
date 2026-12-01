@@ -39,16 +39,17 @@ export function UndoToast({ offer, onDone }: { offer: UndoOffer | null; onDone: 
   return (
     <div
       ref={ref}
-      className="fixed inset-x-0 bottom-20 z-40 mx-auto flex w-fit max-w-[calc(100%-40px)] items-center gap-4 rounded-card bg-ink py-2 pr-2 pl-4 text-bg motion-safe:animate-[toast-in_180ms_ease-out]"
+      // Floats just above the tab bar, inside the app frame, with the frame's 16 px side margins.
+      className="fixed bottom-[calc(4rem+env(safe-area-inset-bottom)+0.75rem)] left-1/2 z-40 flex w-[calc(min(100vw,430px)-2rem)] -translate-x-1/2 items-center justify-between gap-3 rounded-card border border-line bg-raised py-1.5 pr-1.5 pl-4 shadow-[0_8px_24px_rgb(14_20_23/0.12)] motion-safe:animate-[toast-in_180ms_ease-out]"
     >
-      <p>{offer.message}</p>
+      <p className="text-secondary font-medium">{offer.message}</p>
       <button
         type="button"
         onClick={() => {
           offer.undo();
           onDone();
         }}
-        className="min-h-11 rounded-control px-4 font-semibold underline underline-offset-4 focus-visible:outline-bg"
+        className="min-h-11 rounded-control px-4 font-semibold text-accent hover:bg-accent-soft"
       >
         Undo
       </button>

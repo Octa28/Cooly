@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useState } from "react";
 import { Minus, Plus, WarningCircle, X } from "@phosphor-icons/react";
+import { card, primaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { getIngredient, INGREDIENTS } from "@/lib/data";
 import { formatAmount, plural, spokenAmount } from "@/lib/format";
@@ -28,7 +29,10 @@ export function FridgeScreen() {
   const ids = Object.keys(fridge);
   const groups = CATEGORY_ORDER.map((category) => ({
     category,
-    items: ids.map(getIngredient).filter((i) => i.category === category).sort((a, b) => a.name.localeCompare(b.name)),
+    items: ids
+      .map(getIngredient)
+      .filter((i) => i.category === category)
+      .sort((a, b) => a.name.localeCompare(b.name)),
   })).filter((g) => g.items.length > 0);
 
   function setAmount(ingredient: Ingredient, quantity: number) {
@@ -38,7 +42,11 @@ export function FridgeScreen() {
       delete next[ingredient.id];
       fridgeStore.set(next);
       setAnnouncement(`Removed ${ingredient.name.toLowerCase()}.`);
-      setUndo({ id: nextUndoId(), message: `Removed ${ingredient.name.toLowerCase()}.`, undo: () => fridgeStore.set(previous) });
+      setUndo({
+        id: nextUndoId(),
+        message: `Removed ${ingredient.name.toLowerCase()}.`,
+        undo: () => fridgeStore.set(previous),
+      });
       return;
     }
     fridgeStore.set({ ...previous, [ingredient.id]: quantity });
@@ -47,17 +55,22 @@ export function FridgeScreen() {
 
   return (
     <>
-      <p className="mt-1 text-ink-muted">{ids.length === 0 ? "Nothing yet." : plural(ids.length, "item", "items")}</p>
+      <p className="mt-1 text-secondary text-ink-muted tabular-nums">
+        {ids.length === 0 ? "Nothing yet" : plural(ids.length, "item", "items")}
+      </p>
 
       {ids.length === 0 ? (
-        <p className="mt-8">Your fridge is empty. Add a few things you have, like pasta or eggs.</p>
+        <div className={`mt-8 p-5 ${card}`}>
+          <p className="font-medium">Your fridge is empty.</p>
+          <p className="mt-1 text-secondary text-ink-muted">Add a few things you have, like pasta or eggs.</p>
+        </div>
       ) : (
         groups.map((g) => (
-          <section key={g.category} aria-labelledby={`cat-${g.category}`} className="mt-8">
-            <h2 id={`cat-${g.category}`} className="text-label font-semibold tracking-wide text-ink-muted uppercase">
+          <section key={g.category} aria-labelledby={`cat-${g.category}`} className="mt-7">
+            <h2 id={`cat-${g.category}`} className="px-1 text-secondary font-semibold text-ink-muted">
               {g.category}
             </h2>
-            <ul className="mt-2">
+            <ul className={`mt-2 divide-y divide-line overflow-hidden ${card}`}>
               {g.items.map((i) => (
                 <FridgeRow key={i.id} ingredient={i} quantity={fridge[i.id]} onChange={(q) => setAmount(i, q)} />
               ))}
@@ -66,12 +79,10 @@ export function FridgeScreen() {
         ))
       )}
 
-      {/* Primary action in the thumb zone, above the tab bar (CLAUDE.md section 10). */}
-      <div className="sticky bottom-20 mt-10 bg-bg pt-3 pb-2">
-        <Link
-          href="/recipes#add"
-          className="flex min-h-12 w-full items-center justify-center rounded-control bg-brand px-4 font-semibold text-on-brand"
-        >
+      {/* Main action in the thumb zone, just above the tab bar. */}
+      <div className="sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] mt-8 bg-bg pt-3 pb-3">
+        <Link href="/recipes#add" className={`w-full ${primaryButton}`}>
+          <Plus size={18} weight="bold" aria-hidden="true" />
           Add ingredients
         </Link>
       </div>
@@ -84,7 +95,15 @@ export function FridgeScreen() {
   );
 }
 
-function FridgeRow({ ingredient, quantity, onChange }: { ingredient: Ingredient; quantity: number; onChange: (q: number) => void }) {
+function FridgeRow({
+  ingredient,
+  quantity,
+  onChange,
+}: {
+  ingredient: Ingredient;
+  quantity: number;
+  onChange: (q: number) => void;
+}) {
   const step = STEP[ingredient.unit];
   const name = ingredient.name.toLowerCase();
   const [text, setText] = useState<string | null>(null); // null while not editing
@@ -103,51 +122,64 @@ function FridgeRow({ ingredient, quantity, onChange }: { ingredient: Ingredient;
     onChange(n);
   }
 
-  const control = "grid size-11 shrink-0 place-items-center rounded-control border-2 border-border hover:border-ink";
+  const control = "grid size-11 shrink-0 place-items-center rounded-full text-ink hover:bg-accent-soft";
 
   return (
-    <li className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-line py-2">
-      <span className="min-w-0 flex-1 basis-28">{ingredient.name}</span>
-      <div className="flex items-center gap-2">
-        <button type="button" onClick={() => onChange(quantity - step)} aria-label={`Less ${name}`} className={control}>
-          <Minus size={18} aria-hidden="true" />
-        </button>
-        <label className="flex min-h-11 w-24 items-center gap-1 rounded-control border-2 border-border bg-surface px-2 focus-within:border-accent">
-          <span className="sr-only">
-            Amount of {name} in {UNIT_WORD[ingredient.unit]}
-          </span>
-          <input
-            type="text"
-            inputMode="decimal"
-            autoComplete="off"
-            value={text ?? String(quantity)}
-            aria-invalid={error}
-            aria-describedby={error ? errorId : undefined}
-            onFocus={(e) => {
-              setText(String(quantity));
-              e.target.select();
-            }}
-            onChange={(e) => setText(e.target.value)}
-            onBlur={commit}
-            onKeyDown={(e) => {
-              if (e.key === "Enter") commit();
-            }}
-            className="w-full min-w-0 bg-transparent text-right outline-none"
-          />
-          <span aria-hidden="true" className="text-secondary text-ink-muted">
-            {ingredient.unit === "pcs" ? "×" : ingredient.unit}
-          </span>
-        </label>
-        <button type="button" onClick={() => onChange(quantity + step)} aria-label={`More ${name}`} className={control}>
-          <Plus size={18} aria-hidden="true" />
-        </button>
+    <li className="flex flex-wrap items-center gap-x-2 gap-y-1 py-2 pr-2 pl-4">
+      <span className="min-w-0 flex-1 basis-24 font-medium">{ingredient.name}</span>
+      <div className="flex items-center gap-1">
+        {/* A pill stepper: − amount + */}
+        <div className="flex items-center rounded-full bg-raised">
+          <button
+            type="button"
+            onClick={() => onChange(quantity - step)}
+            aria-label={`Less ${name}`}
+            className={control}
+          >
+            <Minus size={18} aria-hidden="true" />
+          </button>
+          <label className="flex min-h-9 w-[4.5rem] items-center justify-center gap-0.5 rounded-full px-1 ring-accent focus-within:ring-2">
+            <span className="sr-only">
+              Amount of {name} in {UNIT_WORD[ingredient.unit]}
+            </span>
+            <input
+              type="text"
+              inputMode="decimal"
+              autoComplete="off"
+              value={text ?? String(quantity)}
+              aria-invalid={error}
+              aria-describedby={error ? errorId : undefined}
+              onFocus={(e) => {
+                setText(String(quantity));
+                e.target.select();
+              }}
+              onChange={(e) => setText(e.target.value)}
+              onBlur={commit}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") commit();
+              }}
+              className="w-full min-w-0 bg-transparent text-right font-medium tabular-nums outline-none"
+            />
+            <span aria-hidden="true" className="text-secondary text-ink-muted">
+              {ingredient.unit === "pcs" ? "×" : ingredient.unit}
+            </span>
+          </label>
+          <button
+            type="button"
+            onClick={() => onChange(quantity + step)}
+            aria-label={`More ${name}`}
+            className={control}
+          >
+            <Plus size={18} aria-hidden="true" />
+          </button>
+        </div>
         <button
           type="button"
           onClick={() => onChange(0)}
           aria-label={`Remove ${name}`}
-          className="grid size-11 shrink-0 place-items-center rounded-control text-ink-muted hover:bg-accent-soft hover:text-ink"
+          className="grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-accent-soft hover:text-ink"
         >
-          <X size={20} aria-hidden="true" />
+          <X size={18} aria-hidden="true" />
         </button>
       </div>
       {error && (

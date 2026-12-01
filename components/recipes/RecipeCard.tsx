@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { StatusMark, STATUS_TEXT_CLASS } from "@/components/ui/StatusMark";
+import { StatusPill } from "@/components/ui/StatusPill";
+import { card, primaryButton } from "@/components/ui/styles";
 import { getIngredient, storeName } from "@/lib/data";
 import { formatAmount, formatEUR } from "@/lib/format";
 import type { Completion } from "@/lib/recommender/pricing";
@@ -19,15 +20,18 @@ function missingText(match: RecipeMatch): string {
     .join(", ");
 }
 
-/** "€1.85 to finish at Jumbo" (section 11.9: numbers over adjectives). */
-function costText(completion: Completion, everything: boolean): string {
+/** "€1.85 to finish at Jumbo". */
+function Cost({ completion, everything }: { completion: Completion; everything: boolean }) {
   const shops = new Set(completion.items.map((i) => i.storeId)).size;
   const where = completion.storeId ? `at ${storeName(completion.storeId)}` : `across ${shops} shops`;
-  const what = everything ? "to buy everything" : "to finish";
-  const unpriced = completion.unpriced.length
-    ? ` · No price yet for ${completion.unpriced.map((id) => getIngredient(id).name.toLowerCase()).join(", ")}`
-    : "";
-  return `${formatEUR(completion.cents)} ${what} ${where}${unpriced}`;
+  const unpriced = completion.unpriced.map((id) => getIngredient(id).name.toLowerCase()).join(", ");
+  return (
+    <p className="text-secondary text-ink-muted">
+      <span className="text-body font-semibold text-ink tabular-nums">{formatEUR(completion.cents)}</span>{" "}
+      {everything ? "to buy everything" : "to finish"} {where}
+      {unpriced && ` · No price yet for ${unpriced}`}
+    </p>
+  );
 }
 
 interface Props {
@@ -37,49 +41,40 @@ interface Props {
   completion: Completion;
 }
 
-/** Text-first recipe card (section 11.7: no photo is better than a fake one). */
+/** Recipe card: soft surface, status pill, what's missing, the cost to finish and one solid action. */
 export function RecipeCard({ recipe, match, completion }: Props) {
   const diet = recipe.dietTags.includes("vegan") ? DIET_LABEL.vegan : recipe.dietTags.includes("vegetarian") ? DIET_LABEL.vegetarian : null;
   const titleId = `recipe-${recipe.id}`;
   const needsShopping = !match || match.missingCount > 0;
 
   return (
-    <article aria-labelledby={titleId} className="rounded-card border border-line bg-surface p-4">
-      {match && (
-        <p className="mb-1 flex items-center gap-2 text-secondary font-semibold">
-          <StatusMark status={match.status} />
-          {match.missingCount === 0 ? "Ready to cook" : `Missing ${match.missingCount}`}
-        </p>
-      )}
-      <h3 id={titleId} className="text-title-2 font-semibold">
-        {recipe.title}
-      </h3>
+    <article aria-labelledby={titleId} className={`${card} p-4`}>
+      <div className="flex items-start justify-between gap-3">
+        <h3 id={titleId} className="font-display text-[1.3125rem] leading-tight font-semibold">
+          {recipe.title}
+        </h3>
+        {match && <StatusPill status={match.status} missing={match.missingCount} />}
+      </div>
       <p className="mt-1 text-secondary text-ink-muted">
         {match ? `You have ${match.haveCount} of ${match.items.length}` : recipe.summary}
         {" · "}
-        <span className="whitespace-nowrap">{recipe.minutes} min</span>
+        <span className="whitespace-nowrap tabular-nums">{recipe.minutes} min</span>
         {diet && ` · ${diet}`}
       </p>
 
-      {match && (
-        // Thin coverage bar: how much of the recipe is already in the fridge. Status colour as a fill only; the text above says it in words.
-        <div aria-hidden="true" className="mt-3 h-1 overflow-hidden rounded-full bg-line">
-          <div
-            className={`h-full bg-current transition-[width] duration-200 ease-out ${STATUS_TEXT_CLASS[match.status]}`}
-            style={{ width: `${(match.haveCount / Math.max(1, match.items.length)) * 100}%` }}
-          />
-        </div>
+      {match && match.missingCount > 0 && (
+        <p className="mt-3 text-secondary">
+          <span className="font-semibold">Need </span>
+          {missingText(match)}
+        </p>
       )}
-      {match && match.missingCount > 0 && <p className="mt-2 text-secondary">Need: {missingText(match)}</p>}
-      {needsShopping && <p className="mt-1 text-secondary">{costText(completion, !match)}</p>}
 
-      <Link
-        href={`/recipes/${recipe.id}`}
-        aria-describedby={titleId}
-        className="mt-3 inline-flex min-h-11 items-center rounded-control border-2 border-accent px-4 font-semibold text-accent hover:bg-accent hover:text-on-accent"
-      >
-        Start prepping
-      </Link>
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+        {needsShopping ? <Cost completion={completion} everything={!match} /> : <p className="text-secondary text-ink-muted">Nothing to buy</p>}
+        <Link href={`/recipes/${recipe.id}`} aria-describedby={titleId} className={`w-full ${primaryButton}`}>
+          Start prepping
+        </Link>
+      </div>
     </article>
   );
 }

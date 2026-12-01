@@ -1,15 +1,16 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowsDownUp, List } from "@phosphor-icons/react";
+import { ArrowsDownUp, CaretDown, SlidersHorizontal, Wallet } from "@phosphor-icons/react";
+import { BudgetSheet } from "@/components/recipes/BudgetSheet";
 import { FilterSheet } from "@/components/recipes/FilterSheet";
 import { IngredientSearch } from "@/components/recipes/IngredientSearch";
-import { PriceRange } from "@/components/recipes/PriceRange";
 import { RecipeCard } from "@/components/recipes/RecipeCard";
 import { SortSheet } from "@/components/recipes/SortSheet";
 import { useFlip } from "@/components/recipes/useFlip";
 import { useReveal } from "@/components/recipes/useReveal";
-import { StatusMark, STATUS_LABEL } from "@/components/ui/StatusMark";
+import { STATUS_LABEL } from "@/components/ui/StatusPill";
+import { card as cardStyle, chip, chipActive, secondaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { fetchRecipes, PAGE_SIZE, type RecommendPage, type RecommendQuery } from "@/lib/api";
 import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, RECIPES, STORES } from "@/lib/data";
@@ -31,7 +32,7 @@ import {
 } from "@/lib/user-state";
 
 /**
- * "You can cook 3 recipes right now." (section 11.9: numbers over adjectives).
+ * "You can cook 3 recipes right now." Numbers over adjectives.
  * With a price range set, it says so, because a free-to-cook recipe can sit below a "From" price.
  */
 function summary(counts: Record<Status, number>, range: Range): string {
@@ -39,18 +40,29 @@ function summary(counts: Record<Status, number>, range: Range): string {
   const limited = range.minCents > 0 || range.maxCents !== null;
   const scope = limited ? " in this price range" : "";
   if (ready > 0) return `You can cook ${plural(ready, "recipe", "recipes")} right now${scope}.`;
-  if (few > 0) return `Nothing${scope} is ready yet, but ${plural(few, "recipe is", "recipes are")} missing only a few things.`;
-  return limited ? "Nothing in this price range is close yet." : "Nothing is close yet. Add a few more things you have.";
+  if (few > 0)
+    return `Nothing${scope} is ready yet, but ${plural(few, "recipe is", "recipes are")} missing only a few things.`;
+  return limited
+    ? "Nothing in this price range is close yet."
+    : "Nothing is close yet. Add a few more things you have.";
 }
 
 /** Rounds the slider's top end up to the next 50 cents, so it reads as a round number. */
 const sliderLimit = (maxCents: number) => Math.max(50, Math.ceil(maxCents / 50) * 50);
 
+/** Short label for the budget chip: "Any price", "Up to €4.50", "From €1.00" or "€1.00 – €4.50". */
+function budgetLabel(range: Range): string {
+  if (range.minCents === 0 && range.maxCents === null) return "Any price";
+  if (range.minCents === 0) return `Up to ${formatEUR(range.maxCents!)}`;
+  if (range.maxCents === null) return `From ${formatEUR(range.minCents)}`;
+  return `${formatEUR(range.minCents)} – ${formatEUR(range.maxCents)}`;
+}
+
 /**
- * The start page and the results in one screen (decision D-17). At first it shows only the brand,
- * the question and the search controls. Results appear below once a search is committed: Enter or
- * leaving the ingredient field, releasing the price slider, typing a price, applying filters or a sort.
- * Each commit goes through fetchRecipes(), which simulates the server round trip.
+ * The start page and the results in one screen. At first it shows the question and the search
+ * controls. Results appear below once a search is committed: Enter, the arrow button or leaving the
+ * ingredient field, or applying a budget, filters or a sort. Each commit goes through fetchRecipes(),
+ * which simulates the server round trip.
  */
 export function RecipesScreen() {
   const storedFridge = fridgeStore.useValue();
@@ -68,6 +80,7 @@ export function RecipesScreen() {
   const [announcement, setAnnouncement] = useState("");
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortOpen, setSortOpen] = useState(false);
+  const [budgetOpen, setBudgetOpen] = useState(false);
   const [showOutside, setShowOutside] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
   const request = useRef(0);
@@ -146,8 +159,16 @@ export function RecipesScreen() {
   const preview = useCallback(
     (c: Constraints, r: Range = ANY_PRICE) =>
       rank({
-        recipes: RECIPES, fridge, staples: new Set(staples ?? []), byId: INGREDIENTS_BY_ID, constraints: c,
-        offers: OFFERS, stores: STORES, today: today ?? "", sort, range: r,
+        recipes: RECIPES,
+        fridge,
+        staples: new Set(staples ?? []),
+        byId: INGREDIENTS_BY_ID,
+        constraints: c,
+        offers: OFFERS,
+        stores: STORES,
+        today: today ?? "",
+        sort,
+        range: r,
       }),
     [fridge, staples, today, sort],
   );
@@ -201,97 +222,109 @@ export function RecipesScreen() {
     </li>
   );
 
-  const toolbarButton =
-    "flex min-h-11 min-w-0 flex-1 items-center justify-center gap-2 rounded-control border-2 border-border bg-bg px-2 font-semibold hover:border-ink";
   const remaining = result ? result.total - result.items.length : 0;
+  const budgetSet = range.minCents > 0 || range.maxCents !== null;
 
   return (
     <>
-      {/* Scrolls away with a fade and slight shrink, Apple-style (hero-fx in globals.css, decision D-23). */}
-      <header className={`hero-fx transition-[padding] duration-200 ease-out ${committed ? "pt-6" : "pt-[10vh]"}`}>
-        <p className="text-label font-semibold tracking-[0.2em] text-accent uppercase">Cooly</p>
-        <h1 className={`mt-2 ${committed ? "text-title font-bold" : "text-display font-extrabold tracking-tight"}`}>What are we cooking?</h1>
-        {!committed && (
-          <p className="mt-3 max-w-[30ch] text-ink-muted">
-            Tell us what&apos;s in your fridge. We&apos;ll show what you can cook now and what the rest costs.
-          </p>
-        )}
-      </header>
-
       {/*
-        While a search is on its way the controls are inactive (Nielsen #1: the system is busy).
-        Not `disabled`: that would throw keyboard focus out of the field the user is in.
+        Start screen: just the question and the search bar, centred in the space above the tab bar.
+        After the first search this block shrinks to its content, so everything glides up to the top.
       */}
       <div
-        aria-disabled={loading}
-        onKeyDownCapture={(e) => {
-          if (loading && e.key !== "Tab") {
-            e.preventDefault(); // no typing
-            e.stopPropagation(); // and no Enter or arrow handling further down
-          }
-        }}
-        className={`scroll-fx mt-6 rounded-card border border-line bg-surface px-4 pt-1 pb-4 transition-opacity duration-150 ${loading ? "pointer-events-none opacity-60" : ""}`}
+        className={`flex flex-col justify-center transition-[min-height] duration-300 ease-out ${
+          committed ? "min-h-0" : "min-h-[calc(100dvh-8rem-env(safe-area-inset-bottom))]"
+        }`}
       >
-        {hydrated && (
-          <PriceRange
-            limitCents={limitCents}
-            mostExpensiveCents={maxCents}
-            value={range}
-            onCommit={(next) => {
-              priceRangeStore.set(next);
-              search();
-            }}
-            examplePrices={PRICES_ARE_EXAMPLES}
-          />
-        )}
+        {/* Scrolls away with a fade and slight shrink as you scroll down (hero-fx in globals.css). */}
+        <header className={`hero-fx transition-[padding] duration-200 ease-out ${committed ? "pt-8" : "text-center"}`}>
+          <h1 className={`font-display font-extrabold ${committed ? "text-title" : "text-display"}`}>
+            What are we cooking?
+          </h1>
+        </header>
 
-        <div className="mt-5">
-          <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} onCommit={() => search()} />
-        </div>
-
-        <div className="mt-3 flex gap-2">
-          <FilterSheet
-            trigger={
-              <button type="button" className={toolbarButton}>
-                <List size={20} aria-hidden="true" className="shrink-0" />
-                Filters
-                {filterCount > 0 && <span className="text-accent">· {filterCount}</span>}
-              </button>
+        {/*
+        While a search is on its way the controls are inactive, so the busy state is visible.
+        Not `disabled`: that would throw keyboard focus out of the field the user is in.
+      */}
+        <div
+          aria-disabled={loading}
+          onKeyDownCapture={(e) => {
+            if (loading && e.key !== "Tab") {
+              e.preventDefault(); // no typing
+              e.stopPropagation(); // and no Enter or arrow handling further down
             }
-            open={filtersOpen}
-            onOpenChange={setFiltersOpen}
-            value={constraints}
-            onApply={(next) => {
-              constraintsStore.set(next);
-              search((r) => `Filters applied. ${plural(r.total, "recipe matches", "recipes match")}.`);
-            }}
-            countFor={(draft) => preview(draft, range).ranked.length}
-          />
-          <SortSheet
-            trigger={
-              <button type="button" className={toolbarButton}>
-                <ArrowsDownUp size={20} aria-hidden="true" className="shrink-0" />
-                <span className="truncate">
+          }}
+          className={`scroll-fx mt-6 transition-opacity duration-150 ${loading ? "pointer-events-none opacity-60" : ""}`}
+        >
+          <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} onCommit={() => search()} />
+
+          {/* Budget, filters and sort as one row of small chips; it scrolls sideways if the text is large. */}
+          <div className="no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5 pb-1 motion-safe:animate-[fade-in_200ms_ease-out]">
+            {hydrated && (
+              <BudgetSheet
+                trigger={
+                  <button type="button" className={`${chip} ${budgetSet ? chipActive : ""}`}>
+                    <Wallet size={18} aria-hidden="true" />
+                    <span className="sr-only">Budget: </span>
+                    <span className="tabular-nums">{budgetLabel(range)}</span>
+                    <CaretDown size={14} aria-hidden="true" className="text-ink-muted" />
+                  </button>
+                }
+                open={budgetOpen}
+                onOpenChange={setBudgetOpen}
+                value={range}
+                onApply={(next) => {
+                  priceRangeStore.set(next);
+                  search();
+                }}
+                limitCents={limitCents}
+                mostExpensiveCents={maxCents}
+                examplePrices={PRICES_ARE_EXAMPLES}
+                countFor={(draft) => preview(constraints, draft).ranked.length}
+              />
+            )}
+            <FilterSheet
+              trigger={
+                <button type="button" className={`${chip} ${filterCount > 0 ? chipActive : ""}`}>
+                  <SlidersHorizontal size={18} aria-hidden="true" />
+                  Filters
+                  {filterCount > 0 && <span className="tabular-nums">· {filterCount}</span>}
+                </button>
+              }
+              open={filtersOpen}
+              onOpenChange={setFiltersOpen}
+              value={constraints}
+              onApply={(next) => {
+                constraintsStore.set(next);
+                search((r) => `Filters applied. ${plural(r.total, "recipe matches", "recipes match")}.`);
+              }}
+              countFor={(draft) => preview(draft, range).ranked.length}
+            />
+            <SortSheet
+              trigger={
+                <button type="button" className={chip}>
+                  <ArrowsDownUp size={18} aria-hidden="true" />
                   <span className="sr-only">Sort: </span>
                   {sortOption.short}
-                </span>
-              </button>
-            }
-            open={sortOpen}
-            onOpenChange={setSortOpen}
-            value={sort}
-            onChange={(next) => {
-              sortStore.set(next);
-              search(() => `Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`);
-            }}
-          />
+                  <CaretDown size={14} aria-hidden="true" className="text-ink-muted" />
+                </button>
+              }
+              open={sortOpen}
+              onOpenChange={setSortOpen}
+              value={sort}
+              onChange={(next) => {
+                sortStore.set(next);
+                search(() => `Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`);
+              }}
+            />
+          </div>
         </div>
       </div>
 
       {committed && (
-        <div ref={listRef} aria-busy={loading || !result} className="mt-10">
+        <div ref={listRef} aria-busy={loading || !result} className="mt-8">
           {loading && (
-            // Visible status for the 0.5 s wait (Nielsen #1); the skeleton only when there's nothing to show yet.
             <p role="status" className="mb-4 text-secondary text-ink-muted">
               Finding recipes…
             </p>
@@ -311,31 +344,34 @@ export function RecipesScreen() {
                 />
               ) : !hasItems ? (
                 <section aria-labelledby="popular-title">
-                  <h2 id="popular-title" className="scroll-fx text-title-2 font-bold">
+                  <h2 id="popular-title" className="scroll-fx font-display text-title-2 font-semibold">
                     {sort === "recommended" ? "Popular recipes" : "All recipes"}
                   </h2>
-                  <p className="mt-1 text-secondary text-ink-muted">Add what you have, and these turn into recipes you can cook now.</p>
+                  <p className="mt-1 text-secondary text-ink-muted">
+                    Add what you have, and these turn into recipes you can cook now.
+                  </p>
                   <ul className="mt-4 flex flex-col gap-3">{result.items.map((r) => card(r, false))}</ul>
                 </section>
               ) : (
                 <>
-                  <p className="scroll-fx text-title-2 font-semibold">{summary(result.counts, range)}</p>
+                  <p className="scroll-fx font-display text-title-2 font-semibold">{summary(result.counts, range)}</p>
                   {STATUS_ORDER.map((status) => {
                     const list = result.items.filter((r) => r.match.status === status);
-                    // A list whose recipes are all on later pages appears once "Show more" reaches it.
-                    if (list.length === 0 && result.counts[status] > 0) return null;
+                    // Empty lists are never shown, and a list whose recipes are all on later pages
+                    // appears once "Show more" reaches it.
+                    if (list.length === 0) return null;
                     return (
                       <section key={status} aria-labelledby={`list-${status}`} className="mt-8">
-                        <h2 id={`list-${status}`} className="scroll-fx flex items-center gap-2 text-lg font-bold">
-                          <StatusMark status={status} size={18} decorative />
+                        <h2
+                          id={`list-${status}`}
+                          className="scroll-fx flex items-baseline gap-2 text-body font-semibold"
+                        >
                           {STATUS_LABEL[status]}{" "}
-                          <span className="font-normal text-ink-muted">({result.counts[status]})</span>
+                          <span className="text-secondary font-medium text-ink-muted tabular-nums">
+                            {result.counts[status]}
+                          </span>
                         </h2>
-                        {list.length === 0 ? (
-                          <p className="mt-2 text-secondary text-ink-muted">None right now.</p>
-                        ) : (
-                          <ul className="mt-3 flex flex-col gap-3">{list.map((r) => card(r, true))}</ul>
-                        )}
+                        <ul className="mt-3 flex flex-col gap-3">{list.map((r) => card(r, true))}</ul>
                       </section>
                     );
                   })}
@@ -343,8 +379,8 @@ export function RecipesScreen() {
               )}
 
               {result.total > 0 && (
-                <div className="mt-6">
-                  <p className="text-secondary text-ink-muted">
+                <div className="mt-6 text-center">
+                  <p className="text-secondary text-ink-muted tabular-nums">
                     Showing {result.items.length} of {plural(result.total, "recipe", "recipes")}
                   </p>
                   {remaining > 0 && (
@@ -352,9 +388,7 @@ export function RecipesScreen() {
                       type="button"
                       onClick={showMore}
                       aria-disabled={loadingMore}
-                      className={`mt-2 min-h-12 w-full rounded-control border-2 border-accent px-4 font-semibold text-accent hover:bg-accent hover:text-on-accent ${
-                        loadingMore ? "opacity-60" : ""
-                      }`}
+                      className={`mt-3 w-full ${secondaryButton} ${loadingMore ? "opacity-60" : ""}`}
                     >
                       {loadingMore ? "Loading more recipes…" : `Show ${Math.min(PAGE_SIZE, remaining)} more`}
                     </button>
@@ -363,23 +397,26 @@ export function RecipesScreen() {
               )}
 
               {result.outside.length > 0 && (
-                // Nothing is hidden silently (Nielsen #1, CLAUDE.md 9.5).
-                <section aria-label="Outside your price range" className="mt-8 border-t border-line pt-4">
+                // Nothing is hidden silently.
+                <section aria-label="Outside your budget" className="mt-8">
                   <button
                     type="button"
                     aria-expanded={showOutside}
                     onClick={() => setShowOutside(!showOutside)}
-                    className="min-h-11 rounded-control text-left font-semibold text-accent underline underline-offset-4"
+                    className="min-h-11 text-left text-secondary font-semibold text-accent"
                   >
-                    {showOutside ? "Hide" : "Show"} {plural(result.outside.length, "recipe", "recipes")} outside{" "}
-                    {formatEUR(range.minCents)} – {formatEUR(range.maxCents ?? limitCents)}
+                    {showOutside ? "Hide" : "Show"} {plural(result.outside.length, "recipe", "recipes")} outside your
+                    budget
                   </button>
-                  {showOutside && <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, hasItems))}</ul>}
+                  {showOutside && (
+                    <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, hasItems))}</ul>
+                  )}
                 </section>
               )}
 
-              <p className="mt-10 text-secondary text-ink-muted">
-                Basics you always have (set in Settings) aren&apos;t counted. Recipes, amounts and prices are example data for now.
+              <p className="mt-10 text-label text-ink-muted">
+                Basics you always have (set in Settings) aren&apos;t counted. Recipes, amounts and prices are example
+                data for now.
               </p>
             </div>
           )}
@@ -394,16 +431,15 @@ export function RecipesScreen() {
   );
 }
 
-/** Placeholder cards while the first page loads (CLAUDE.md section 10: skeletons for waits over 300 ms). */
+/** Placeholder cards while the first page loads. */
 function Skeleton() {
   return (
     <ul aria-hidden="true" className="flex flex-col gap-3">
       {[0, 1, 2].map((i) => (
-        <li key={i} className="rounded-card border border-line bg-surface p-4">
-          <div className="h-4 w-24 rounded bg-line" />
-          <div className="mt-3 h-6 w-3/4 rounded bg-line" />
-          <div className="mt-2 h-4 w-1/2 rounded bg-line" />
-          <div className="mt-4 h-11 w-36 rounded-control bg-line" />
+        <li key={i} className={`${cardStyle} p-4`}>
+          <div className="h-6 w-3/4 rounded-full bg-line" />
+          <div className="mt-3 h-4 w-1/2 rounded-full bg-line" />
+          <div className="mt-5 h-12 rounded-control bg-line" />
         </li>
       ))}
     </ul>
@@ -412,9 +448,9 @@ function Skeleton() {
 
 function NoResults({ text, action, onAction }: { text: string; action: string; onAction: () => void }) {
   return (
-    <div className="rounded-card border border-line p-4">
-      <p>{text}</p>
-      <button type="button" onClick={onAction} className="mt-3 min-h-11 rounded-control border-2 border-accent px-4 font-semibold text-accent">
+    <div className={`${cardStyle} p-5`}>
+      <p className="font-medium">{text}</p>
+      <button type="button" onClick={onAction} className={`mt-4 w-full ${secondaryButton} bg-raised`}>
         {action}
       </button>
     </div>

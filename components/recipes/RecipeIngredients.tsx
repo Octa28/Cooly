@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { StatusMark } from "@/components/ui/StatusMark";
+import { StatusPill } from "@/components/ui/StatusPill";
+import { card, primaryButton } from "@/components/ui/styles";
 import { getIngredient, INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, storeName, STORES } from "@/lib/data";
 import { formatAmount, formatEUR, plural, spokenAmount } from "@/lib/format";
 import { visibleIngredients } from "@/lib/recommender/filters";
@@ -38,13 +39,13 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
   const row = (id: string, amount: number, note?: string, price?: string) => {
     const ingredient = getIngredient(id);
     return (
-      <li key={id} className="flex min-h-11 items-center justify-between gap-4 border-b border-line py-2">
+      <li key={id} className="flex min-h-12 items-center justify-between gap-4 px-4 py-2.5">
         <span>
           {ingredient.name}
           {note && <span className="text-secondary text-ink-muted"> {note}</span>}
         </span>
-        <span className="text-right text-secondary">
-          <span aria-label={spokenAmount(amount, ingredient)}>
+        <span className="text-right text-secondary tabular-nums">
+          <span aria-label={spokenAmount(amount, ingredient)} className="font-medium">
             {ingredient.unit === "pcs" ? `×${amount}` : formatAmount(amount, ingredient)}
           </span>
           {price && <span className="block text-ink-muted">{price}</span>}
@@ -53,26 +54,28 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
     );
   };
 
+  const list = "mt-3 divide-y divide-line overflow-hidden " + card;
+  const heading = "text-body font-semibold";
+
   return (
     <>
-      <p className="mt-6 flex items-center gap-2 font-semibold">
-        <StatusMark status={match.status} />
-        {match.missingCount === 0 ? "Ready to cook" : `Missing ${match.missingCount}`}
-        <span className="font-normal text-ink-muted">
-          · You have {match.haveCount} of {match.items.length}
-        </span>
+      <p className="mt-5 flex flex-wrap items-center gap-2 text-secondary text-ink-muted">
+        <StatusPill status={match.status} missing={match.missingCount} />
+        You have {match.haveCount} of {match.items.length}
       </p>
 
       {need.length > 0 && (
-        <section aria-labelledby="need-title" className="mt-6">
-          <h2 id="need-title" className="text-lg font-bold">
-            You need
-          </h2>
-          <p>
-            {formatEUR(completion.cents)} {completion.storeId ? `at ${storeName(completion.storeId)}` : "across shops"}
-          </p>
-          {PRICES_ARE_EXAMPLES && <p className="text-secondary text-ink-muted">Example prices, not checked in a store yet.</p>}
-          <ul className="mt-2">
+        <section aria-labelledby="need-title" className="mt-8">
+          <div className="flex items-baseline justify-between gap-3">
+            <h2 id="need-title" className={heading}>
+              You need
+            </h2>
+            <p className="text-secondary text-ink-muted">
+              <span className="text-body font-semibold text-ink tabular-nums">{formatEUR(completion.cents)}</span>{" "}
+              {completion.storeId ? `at ${storeName(completion.storeId)}` : "across shops"}
+            </p>
+          </div>
+          <ul className={list}>
             {need.map((i) => {
               const priced = completion.items.find((p) => p.ingredientId === i.id);
               const price = priced
@@ -82,7 +85,8 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
               return row(i.id, i.missingAmount, note, price);
             })}
           </ul>
-          {/* The screen's primary action (CLAUDE.md screen 07). Only the user adds to the list (Taylor level 3). */}
+          {PRICES_ARE_EXAMPLES && <p className="mt-2 text-label text-ink-muted">Example prices, not checked in a store yet.</p>}
+          {/* The screen's main action. Only the user adds things to the list. */}
           {completion.items.length > 0 && (
             <button
               type="button"
@@ -100,7 +104,7 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
                   ),
                 )
               }
-              className="mt-4 min-h-12 w-full rounded-control bg-brand px-4 font-semibold text-on-brand"
+              className={`mt-4 w-full ${primaryButton}`}
             >
               Add missing to shopping list
             </button>
@@ -109,7 +113,7 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
             {added !== null && (
               <>
                 Added {plural(added, "item", "items")} to your shopping list.{" "}
-                <Link href="/shopping-list" className="font-semibold text-accent underline underline-offset-4">
+                <Link href="/shopping-list" className="font-semibold text-accent">
                   Open shopping list
                 </Link>
               </>
@@ -119,20 +123,20 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
       )}
 
       {have.length > 0 && (
-        <section aria-labelledby="have-title" className="mt-6">
-          <h2 id="have-title" className="text-lg font-bold">
+        <section aria-labelledby="have-title" className="mt-8">
+          <h2 id="have-title" className={heading}>
             You have
           </h2>
-          <ul className="mt-2">{have.map((i) => row(i.id, i.needed))}</ul>
+          <ul className={list}>{have.map((i) => row(i.id, i.needed))}</ul>
         </section>
       )}
 
       {(basics.length > 0 || optional.length > 0) && (
-        <section aria-labelledby="extra-title" className="mt-6">
-          <h2 id="extra-title" className="text-lg font-bold">
+        <section aria-labelledby="extra-title" className="mt-8">
+          <h2 id="extra-title" className={heading}>
             Also used
           </h2>
-          <ul className="mt-2">
+          <ul className={list}>
             {basics.map((i) => row(i.id, i.quantity, "(basic)"))}
             {optional.map((i) => row(i.id, i.quantity, "(optional)"))}
           </ul>

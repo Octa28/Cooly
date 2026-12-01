@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { WarningCircle } from "@phosphor-icons/react";
+import { field } from "@/components/ui/styles";
 import { formatEUR, parseEuroInput } from "@/lib/format";
 import type { PriceRange as Range } from "@/lib/recommender/ranking";
 
@@ -69,20 +70,18 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onCommit, ex
   };
 
   return (
-    <section aria-labelledby={`${id}-title`} className="mt-5">
-      <div className="flex items-baseline justify-between gap-3">
-        <h2 id={`${id}-title`} className="font-semibold">
-          Cost to finish
-        </h2>
-        <p className="font-semibold">
-          {formatEUR(lo)} – {formatEUR(hi)}
-          {shown.maxCents === null && <span className="sr-only"> (no upper limit)</span>}
-        </p>
-      </div>
+    <section aria-labelledby={`${id}-title`}>
+      <h3 id={`${id}-title`} className="text-secondary text-ink-muted">
+        Cost to finish a recipe
+      </h3>
+      <p className="mt-0.5 text-title font-bold tabular-nums">
+        {formatEUR(lo)} – {formatEUR(hi)}
+        {shown.maxCents === null && <span className="sr-only"> (no upper limit)</span>}
+      </p>
 
-      <div className="relative mt-1 h-11">
-        <div aria-hidden="true" className="absolute inset-x-[22px] top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-border" />
-        <div aria-hidden="true" className="absolute top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-brand" style={fillStyle} />
+      <div className="relative mt-3 h-11">
+        <div aria-hidden="true" className="absolute inset-x-[22px] top-1/2 h-1 -translate-y-1/2 rounded-full bg-line" />
+        <div aria-hidden="true" className="absolute top-1/2 h-1 -translate-y-1/2 rounded-full bg-primary" style={fillStyle} />
         <input
           ref={loRef}
           type="range"
@@ -111,7 +110,7 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onCommit, ex
         />
       </div>
 
-      <div className="mt-2 grid grid-cols-2 gap-3">
+      <div className="mt-4 grid grid-cols-2 gap-3">
         <EuroField
           label="From"
           cents={lo}
@@ -129,7 +128,7 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onCommit, ex
           }}
         />
       </div>
-      <p className="mt-2 text-label text-ink-muted">
+      <p className="mt-3 text-label text-ink-muted">
         The most expensive recipe needs {formatEUR(mostExpensiveCents)} more.
         {examplePrices && " Example prices, not checked in a store yet."}
       </p>
@@ -159,10 +158,10 @@ function EuroField({ label, cents, onCommit }: { label: string; cents: number; o
 
   return (
     <div>
-      <label htmlFor={id} className="block text-secondary font-semibold">
+      <label htmlFor={id} className="block text-label font-semibold text-ink-muted">
         {label}
       </label>
-      <div className="mt-1 flex min-h-12 items-center rounded-control border-2 border-border bg-surface px-3 focus-within:border-accent">
+      <div className={`mt-1 flex min-h-12 items-center px-3 ${field}`}>
         <span aria-hidden="true" className="text-ink-muted">
           €
         </span>
@@ -184,7 +183,7 @@ function EuroField({ label, cents, onCommit }: { label: string; cents: number; o
           onKeyDown={(e) => {
             if (e.key === "Enter") commit();
           }}
-          className="min-w-0 flex-1 bg-transparent pl-1 outline-none"
+          className="min-w-0 flex-1 bg-transparent pl-1 font-medium tabular-nums outline-none"
         />
       </div>
       {error && (

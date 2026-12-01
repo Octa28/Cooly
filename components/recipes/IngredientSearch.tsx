@@ -4,6 +4,7 @@ import { useId, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
 import { INGREDIENTS, RECIPES } from "@/lib/data";
+import { field } from "@/components/ui/styles";
 import { formatAmount, normalise, plural } from "@/lib/format";
 import type { Fridge, Ingredient } from "@/lib/types";
 
@@ -163,7 +164,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       onClick={() => choose(index)}
       onPointerMove={() => setActive(index)}
       className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-3 ${
-        index === active ? "bg-accent-soft outline-2 -outline-offset-2 outline-ink" : ""
+        index === active ? "bg-accent-soft ring-1 ring-accent ring-inset" : ""
       }`}
     >
       {o.kind === "ingredient" ? (
@@ -203,37 +204,12 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       {/* Mouse convenience only: tapping empty space in the bar focuses the field, which keyboard users reach directly. */}
       {/* eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions */}
       <div
-        className="flex min-h-16 flex-wrap items-center gap-2 rounded-card border-2 border-border bg-bg py-2 pr-2 pl-4 transition-colors duration-150 focus-within:border-accent"
+        className={`flex min-h-14 items-center gap-2 pr-1.5 pl-4 ${field}`}
         onClick={(e) => {
           if (e.target === e.currentTarget) inputRef.current?.focus();
         }}
       >
-        <MagnifyingGlass size={24} aria-hidden="true" className="shrink-0 text-accent" />
-        {items.length > 0 && (
-          <ul aria-label="In your fridge" className="contents">
-            {items.map((i) => (
-              <li key={i.id} className="flex min-h-11 items-center rounded-full bg-sunken pl-3">
-                <span>
-                  {i.name}{" "}
-                  <span className="text-secondary text-ink-muted">
-                    {i.unit === "pcs" ? `×${fridge[i.id]}` : formatAmount(fridge[i.id], i)}
-                  </span>
-                </span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    onRemove(i);
-                    inputRef.current?.focus();
-                  }}
-                  aria-label={`Remove ${i.name.toLowerCase()}`}
-                  className="grid size-11 place-items-center rounded-full hover:bg-line"
-                >
-                  <X size={18} aria-hidden="true" />
-                </button>
-              </li>
-            ))}
-          </ul>
-        )}
+        <MagnifyingGlass size={22} aria-hidden="true" className="shrink-0 text-ink-muted" />
         <input
           ref={inputRef}
           id="ingredient-search"
@@ -247,51 +223,78 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
-          enterKeyHint="done"
-          placeholder={items.length ? "Add more" : "Add an ingredient, e.g. eggs"}
+          enterKeyHint="search"
+          placeholder={items.length ? "Add more ingredients" : "What's in your fridge?"}
           value={query}
           onChange={(e) => changeQuery(e.target.value)}
           onFocus={() => setOpen(true)}
           onBlur={() => setOpen(false)}
           onKeyDown={onKeyDown}
-          className="min-h-11 min-w-0 flex-1 basis-40 bg-transparent text-lg outline-none placeholder:text-ink-muted"
+          className="min-h-12 min-w-0 flex-1 bg-transparent text-[1.0625rem] outline-none placeholder:text-ink-muted"
         />
-        {items.length > 0 && (
+        {/* An explicit way to run the search; Enter and leaving the field do the same. */}
+        <button
+          type="button"
+          aria-label="Find recipes"
+          title="Find recipes"
+          onClick={() => {
+            setOpen(false);
+            onCommit();
+          }}
+          className="grid size-11 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-[filter] duration-150 hover:brightness-110"
+        >
+          <ArrowRight size={20} weight="bold" aria-hidden="true" />
+        </button>
+      </div>
+
+      {items.length > 0 && (
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <ul aria-label="In your fridge" className="contents">
+            {items.map((i) => (
+              <li key={i.id} className="flex h-9 items-center rounded-full bg-accent-soft pl-3 text-secondary">
+                <span className="font-medium">
+                  {i.name}{" "}
+                  <span className="font-normal text-ink-muted tabular-nums">
+                    {i.unit === "pcs" ? `×${fridge[i.id]}` : formatAmount(fridge[i.id], i)}
+                  </span>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onRemove(i);
+                    inputRef.current?.focus();
+                  }}
+                  aria-label={`Remove ${i.name.toLowerCase()}`}
+                  className="grid size-9 place-items-center rounded-full text-ink-muted hover:text-ink"
+                >
+                  <X size={14} weight="bold" aria-hidden="true" />
+                </button>
+              </li>
+            ))}
+          </ul>
           <button
             type="button"
             onClick={() => {
               onClear();
               inputRef.current?.focus();
             }}
-            className="min-h-11 rounded-control px-3 text-secondary font-semibold text-ink-muted hover:text-ink"
+            className="h-9 rounded-full px-2 text-secondary font-semibold text-accent hover:underline"
           >
             Clear all
           </button>
-        )}
-        {/* An explicit way to run the search; Enter and leaving the field do the same (decision D-19). */}
-        <button
-          type="button"
-          onClick={() => {
-            setOpen(false);
-            onCommit();
-          }}
-          className="ml-auto flex min-h-12 items-center gap-2 rounded-control bg-brand px-4 font-semibold text-on-brand"
-        >
-          Find recipes
-          <ArrowRight size={18} aria-hidden="true" />
-        </button>
-      </div>
+        </div>
+      )}
 
       <div
         id={listId}
         role="listbox"
         aria-label="Suggestions"
         hidden={!showList}
-        className="absolute inset-x-0 top-full z-20 mt-2 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-surface p-2 shadow-[0_8px_24px_rgb(0_0_0/0.12)]"
+        className="absolute inset-x-0 top-[3.75rem] z-20 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]"
       >
         {ingredientOptions.length > 0 && (
           <ul role="group" aria-label={label}>
-            <li role="presentation" className="px-3 pt-2 pb-1 text-label font-semibold tracking-wide text-ink-muted uppercase">
+            <li role="presentation" className="px-3 pt-2 pb-1 text-label font-semibold text-ink-muted">
               {label}
             </li>
             {ingredientOptions.map((o) => option(o, options.indexOf(o)))}
@@ -299,7 +302,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         )}
         {recipeOptions.length > 0 && (
           <ul role="group" aria-label="Recipes">
-            <li role="presentation" className="px-3 pt-3 pb-1 text-label font-semibold tracking-wide text-ink-muted uppercase">
+            <li role="presentation" className="px-3 pt-3 pb-1 text-label font-semibold text-ink-muted">
               Recipes
             </li>
             {recipeOptions.map((o) => option(o, options.indexOf(o)))}

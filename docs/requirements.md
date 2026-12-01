@@ -9,9 +9,10 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 - **System requirements:**
   - The system shall suggest up to 6 matching ingredients after each typed character, including matches on Dutch and alternative names (e.g. "paprika" → Bell pepper).
   - When the field is empty and focused, the system shall show common ingredients.
-  - The system shall add the highlighted ingredient on Enter, comma or tap, with a default amount, and keep the field focused for the next one.
+  - Picking the highlighted ingredient (Enter, comma or tap) shall first ask "How much … do you have?", pre-filled with a typical pack amount, with − and + buttons and a typed amount. Enter or "Add" adds it, Escape or "Cancel" goes back to the field, and nothing is added without confirming (D-28).
+  - After adding, the field shall be focused and empty for the next one. Removing an ingredient shall not move focus to the field (D-30).
 - **MoSCoW:** Must
-- **Acceptance:** typing "papr" and pressing Enter adds "Bell pepper ×2"; the field stays focused and empty.
+- **Acceptance:** typing "papr", pressing Enter, typing 3 and pressing Enter adds "Bell pepper ×3"; the field is then focused and empty.
 - **Status:** done (on `feature/search-home`), not tested with users
 
 ### FR-02 Results grouped by readiness
@@ -80,7 +81,8 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 ### FR-10 Committed searches
 - **User story:** As a student, I want the results to stay still while I'm still typing or dragging, so that the page doesn't jump around.
 - **System requirements:**
-  - Results shall update only when a search is committed: Enter or leaving the ingredient field, releasing a price handle, entering a typed price, applying filters or choosing a sort.
+  - Results shall update only when a search is committed: Enter or leaving the ingredient field, confirming an ingredient's amount, releasing a price handle, entering a typed price, applying filters or choosing a sort.
+  - Applying a price range, filters or a sort shall search even with an empty fridge (D-29).
   - A "Find recipes" button shall also commit the search.
   - While the answer is on its way (simulated 500 ms), the search controls shall be inactive and keep keyboard focus. "Finding recipes…" shall be shown, plus skeleton cards when there are no results yet.
 - **MoSCoW:** Must

@@ -1,4 +1,18 @@
-import type { Ingredient } from "@/lib/types";
+import type { Ingredient, Unit } from "@/lib/types";
+
+/** How much one tap on − or + changes an amount, per unit. */
+export const QUANTITY_STEP: Record<Unit, number> = { g: 50, ml: 100, pcs: 1 };
+
+/** Unit names for screen-reader labels: "Amount of pasta in grams". */
+export const UNIT_WORD: Record<Unit, string> = { g: "grams", ml: "millilitres", pcs: "pieces" };
+
+/** Reads a typed amount: "200", "1.5", "1,5". Null unless it is a number above 0. */
+export function parseAmount(text: string): number | null {
+  const t = text.trim();
+  if (!/^\d+([.,]\d+)?$/.test(t)) return null;
+  const n = Number(t.replace(",", "."));
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
 
 /** "200 g", "1.5 L", "2". Pieces have no unit; the ingredient name says what they are. */
 export function formatAmount(quantity: number, ingredient: Pick<Ingredient, "unit">): string {

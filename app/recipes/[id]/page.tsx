@@ -1,0 +1,75 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Suspense } from "react";
+import { notFound } from "next/navigation";
+import { CaretLeft } from "@phosphor-icons/react/dist/ssr";
+import { card } from "@/components/ui/styles";
+import { RecipeIngredients } from "@/components/recipes/RecipeIngredients";
+import { getRecipe, RECIPES } from "@/lib/data";
+
+export function generateStaticParams() {
+  return RECIPES.map((r) => ({ id: r.id }));
+}
+
+export async function generateMetadata(props: PageProps<"/recipes/[id]">): Promise<Metadata> {
+  const { id } = await props.params;
+  return { title: `${getRecipe(id)?.title ?? "Recipe"} · Cooly` };
+}
+
+export default function RecipePage(props: PageProps<"/recipes/[id]">) {
+  return (
+    <main id="main" className="px-5 pt-3 pb-8">
+      <Link href="/recipes" className="-ml-2 inline-flex min-h-11 items-center gap-1 rounded-control px-2 font-medium text-accent">
+        <CaretLeft size={20} weight="bold" aria-hidden="true" />
+        Recipes
+      </Link>
+      {/* The back link shows at once; the recipe streams in behind this boundary (Next.js instant navigation). */}
+      <Suspense fallback={<div aria-busy="true" className="min-h-screen" />}>
+        <Recipe params={props.params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"] }) {
+  const { id } = await params;
+  const recipe = getRecipe(id);
+  if (!recipe) notFound();
+
+  return (
+    <>
+      <h1 className="mt-2 font-display text-title font-extrabold">{recipe.title}</h1>
+      <p className="mt-2 text-secondary text-ink-muted">
+        <span className="tabular-nums">{recipe.minutes} min</span> · <span className="tabular-nums">{recipe.servings}</span> servings ·{" "}
+        {recipe.cuisine}
+      </p>
+      <p className="mt-3">{recipe.summary}</p>
+
+      <RecipeIngredients recipe={recipe} />
+
+      <section aria-labelledby="steps-title" className="mt-10">
+        <h2 id="steps-title" className="text-body font-semibold">
+          Steps
+        </h2>
+        <ol className="mt-3 flex flex-col gap-3">
+          {recipe.steps.map((step, i) => (
+            <li key={i} className={`flex gap-3 p-4 ${card}`}>
+              <span
+                aria-hidden="true"
+                className="grid size-7 shrink-0 place-items-center rounded-full bg-raised text-label font-semibold tabular-nums"
+              >
+                {i + 1}
+              </span>
+              <span>{step}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <p className="mt-10 text-label text-ink-muted">
+        Cooly is a helper, not a safety tool. Always check food labels; recipe matches are not a medical guarantee for
+        allergies.
+      </p>
+    </>
+  );
+}

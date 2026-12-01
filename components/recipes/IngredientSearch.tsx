@@ -1,7 +1,7 @@
 "use client";
 
-import { useId, useMemo, useRef, useState } from "react";
-import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { ArrowRight, Check, MagnifyingGlass, X } from "@phosphor-icons/react";
 import { INGREDIENTS, RECIPES } from "@/lib/data";
 import { field } from "@/components/ui/styles";
 import { formatAmount, normalise, plural } from "@/lib/format";
@@ -57,14 +57,19 @@ function Highlight({ text, query }: { text: string; query: string }) {
 interface Props {
   fridge: Fridge;
   onAdd: (ingredient: Ingredient) => void;
-  onRemove: (ingredient: Ingredient) => void;
-  onClear: () => void;
-  /** The search is final: Enter was pressed, or focus left the search (CLAUDE.md: results update then). */
+  /** Recipes screen: the search is final (Enter, the arrow button, or focus leaving the search).
+   *  Fridge screen: adding is done (the Done button, Enter on an empty field, or focus leaving). */
   onCommit: () => void;
+  /** Recipes: tags for what's in the fridge under the field, the list below, the arrow button.
+   *  Fridge: just the field (the fridge list is the page), the list above it, a Done button, focused at once. */
+  variant?: "recipes" | "fridge";
+  onRemove?: (ingredient: Ingredient) => void;
+  onClear?: () => void;
 }
 
 /** Search field that adds ingredients as chips. ARIA 1.2 combobox with a listbox popup. */
-export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }: Props) {
+export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, variant = "recipes" }: Props) {
+  const inFridge = variant === "fridge";
   const inputRef = useRef<HTMLInputElement>(null);
   const listId = useId();
   const [query, setQuery] = useState("");
@@ -75,6 +80,11 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
   const items = Object.keys(fridge).map((id) => INGREDIENTS.find((i) => i.id === id)!);
   // Suggestions only while something is typed.
   const showList = open && query.trim() !== "";
+
+  // On the Fridge screen the field appears because "Add ingredients" was pressed: type straight away.
+  useEffect(() => {
+    if (inFridge) inputRef.current?.focus();
+  }, [inFridge]);
 
   function changeQuery(value: string) {
     setQuery(value);
@@ -110,6 +120,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         if (showList && active >= 0) {
           e.preventDefault();
           choose(active);
+          if (inFridge) break; // on the Fridge, Enter adds and the field stays open for the next one
         } else setOpen(false);
         onCommit();
         break;
@@ -121,10 +132,11 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         break;
       case "Escape":
         if (showList) setOpen(false);
+        else if (inFridge && !query) onCommit(); // a second Escape closes the Fridge's search bar
         else changeQuery("");
         break;
       case "Backspace":
-        if (!query && items.length) onRemove(items[items.length - 1]);
+        if (!query && items.length && onRemove && !inFridge) onRemove(items[items.length - 1]);
         break;
     }
   }
@@ -190,8 +202,8 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
-          enterKeyHint="search"
-          placeholder={items.length ? "Add more ingredients" : "What's in your fridge?"}
+          enterKeyHint={inFridge ? "enter" : "search"}
+          placeholder={inFridge ? "Type an ingredient, e.g. rice" : items.length ? "Add more ingredients" : "What's in your fridge?"}
           value={query}
           onChange={(e) => changeQuery(e.target.value)}
           onFocus={() => setOpen(true)}
@@ -199,22 +211,22 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           onKeyDown={onKeyDown}
           className="min-h-11 min-w-0 flex-1 bg-transparent outline-none placeholder:text-ink-muted"
         />
-        {/* An explicit way to run the search; Enter and leaving the field do the same. */}
+        {/* An explicit way to finish: run the search (Recipes) or stop adding (Fridge). */}
         <button
           type="button"
-          aria-label="Find recipes"
-          title="Find recipes"
+          aria-label={inFridge ? "Done adding" : "Find recipes"}
+          title={inFridge ? "Done adding" : "Find recipes"}
           onClick={() => {
             setOpen(false);
             onCommit();
           }}
           className="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-[filter] duration-150 hover:brightness-110"
         >
-          <ArrowRight size={20} weight="bold" aria-hidden="true" />
+          {inFridge ? <Check size={20} weight="bold" aria-hidden="true" /> : <ArrowRight size={20} weight="bold" aria-hidden="true" />}
         </button>
       </div>
 
-      {items.length > 0 && (
+      {!inFridge && items.length > 0 && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <ul aria-label="In your fridge" className="contents">
             {items.map((i) => (
@@ -228,7 +240,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
                 <button
                   type="button"
                   onClick={() => {
-                    onRemove(i);
+                    onRemove?.(i);
                     inputRef.current?.focus();
                   }}
                   aria-label={`Remove ${i.name.toLowerCase()}`}
@@ -242,7 +254,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           <button
             type="button"
             onClick={() => {
-              onClear();
+              onClear?.();
               inputRef.current?.focus();
             }}
             className="h-9 rounded-full px-2 text-secondary font-semibold text-accent hover:underline"
@@ -257,7 +269,8 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         role="listbox"
         aria-label="Suggestions"
         hidden={!showList}
-        className="absolute inset-x-0 top-[3.5rem] z-20 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]"
+        // On the Fridge the field sits low on the screen, so suggestions open upwards.
+        className={`absolute inset-x-0 z-20 ${inFridge ? "bottom-full mb-2" : "top-[3.5rem]"} max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]`}
       >
         {options.length > 0 && (
           <ul role="group" aria-label="Ingredients">

@@ -192,6 +192,14 @@ body {
   }
 }
 
+/* The Fridge's "Add ingredients" button widening into the search bar. */
+@keyframes bar-in {
+  from {
+    opacity: 0;
+    transform: scaleX(0.94);
+  }
+}
+
 @keyframes sheet-in {
   from {
     transform: translateY(100%);

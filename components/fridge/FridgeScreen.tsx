@@ -1,14 +1,14 @@
 "use client";
 
-import Link from "next/link";
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { Minus, Plus, WarningCircle, X } from "@phosphor-icons/react";
 import { card, primaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
+import { IngredientSearch } from "@/components/recipes/IngredientSearch";
 import { getIngredient, INGREDIENTS } from "@/lib/data";
 import { formatAmount, plural, spokenAmount } from "@/lib/format";
 import type { Fridge, Ingredient, Unit } from "@/lib/types";
-import { fridgeStore } from "@/lib/user-state";
+import { addToFridge, fridgeStore } from "@/lib/user-state";
 
 /** How much one tap on − or + changes, per unit. */
 const STEP: Record<Unit, number> = { g: 50, ml: 100, pcs: 1 };
@@ -23,6 +23,10 @@ export function FridgeScreen() {
   const [undo, setUndo] = useState<UndoOffer | null>(null);
   const [announcement, setAnnouncement] = useState("");
   const clearUndo = useCallback(() => setUndo(null), []);
+  // "Add ingredients" turns into a search bar in the same spot, so adding never leaves this screen.
+  const [adding, setAdding] = useState(false);
+  const actionRef = useRef<HTMLDivElement>(null);
+  const addButtonRef = useRef<HTMLButtonElement>(null);
 
   if (fridge === null) return <div aria-busy="true" className="mt-8 min-h-40" />;
 
@@ -53,6 +57,18 @@ export function FridgeScreen() {
     setAnnouncement(spokenAmount(quantity, ingredient));
   }
 
+  function add(ingredient: Ingredient) {
+    addToFridge(ingredient.id, ingredient.defaultQuantity);
+    setAnnouncement(`Added ${spokenAmount(ingredient.defaultQuantity, ingredient)}.`);
+  }
+
+  function stopAdding() {
+    // Done, Enter or Escape keep focus here, so it goes back to the button; tapping elsewhere leaves focus where it went.
+    const focusWasHere = actionRef.current?.contains(document.activeElement) ?? false;
+    setAdding(false);
+    if (focusWasHere) requestAnimationFrame(() => addButtonRef.current?.focus());
+  }
+
   return (
     <>
       <p className="mt-1 text-secondary text-ink-muted tabular-nums">
@@ -79,12 +95,18 @@ export function FridgeScreen() {
         ))
       )}
 
-      {/* Main action in the thumb zone, just above the tab bar. */}
-      <div className="sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] mt-8 bg-bg pt-3 pb-3">
-        <Link href="/recipes#add" className={`w-full ${primaryButton}`}>
-          <Plus size={18} weight="bold" aria-hidden="true" />
-          Add ingredients
-        </Link>
+      {/* Main action in the thumb zone, just above the tab bar. Pressed, it becomes the search bar. */}
+      <div ref={actionRef} className="sticky bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 mt-8 bg-bg pt-3 pb-3">
+        {adding ? (
+          <div className="origin-center motion-safe:animate-[bar-in_180ms_ease-out]">
+            <IngredientSearch fridge={fridge} onAdd={add} onCommit={stopAdding} variant="fridge" />
+          </div>
+        ) : (
+          <button ref={addButtonRef} type="button" onClick={() => setAdding(true)} className={`w-full ${primaryButton}`}>
+            <Plus size={18} weight="bold" aria-hidden="true" />
+            Add ingredients
+          </button>
+        )}
       </div>
 
       <p aria-live="polite" className="sr-only">

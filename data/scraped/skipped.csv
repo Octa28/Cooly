@@ -1,0 +1,59 @@
+store,sku,name,ingredient_id,reason
+dirk,100299,1 de Beste Paprikapoeder,paprika,unit price 0.2x the median
+dirk,101486,Banderos Tortilla wraps volkoren 8 stuks,tortilla,unit price 0.2x the median
+jumbo,134865ZK,Carbonell Groene olijven zonder pit,olives,no pack size in the name
+jumbo,143936ZK,Aviko Zoete Aardappel Blokjes,sweet-potato,no pack size in the name
+jumbo,164604PAK,Heinz Tomaten blokjes naturel,chopped-tomatoes,no pack size in the name
+jumbo,167228TRL,Jumbo Biologisch Houdbare Halfvolle Melk 1 L,milk,unit price 10.5x the median
+jumbo,187202STK,Arla Apetina witte kaasblokjes in brine light,feta,no pack size in the name
+jumbo,197641STK,Bertolli Bio Originale extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,197642STK,Bertolli Classico olijfolie,olive-oil,no pack size in the name
+jumbo,197643STK,Bertolli Originale extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,197645STK,Bertolli Bakolijfolie mild,olive-oil,no pack size in the name
+jumbo,203679DSL,Jumbo Biologische Magere Melk 1 L,milk,unit price 10.5x the median
+jumbo,221138STK,Jumbo IJsbergsla 1 Stuk,lettuce,unit price 0.2x the median
+jumbo,237964STK,Verstegen Peterselie 8 g,parsley,unit price 4.3x the median
+jumbo,248270ZK,Parrano Geraspte Kaas Snippers Robusto,gouda,no pack size in the name
+jumbo,257162DS,Oerei 10 Scharreleieren,egg,no pack size in the name
+jumbo,283182FLS,Carapelli Oro verde extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,283183FLS,Carapelli Bio extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,285592STK,Jumbo Bospeen 2-3 Personen,carrot,no pack size in the name
+jumbo,302247STK,Jumbo Kropsla,lettuce,no pack size in the name
+jumbo,302262STK,Jumbo Spitskool 2-3 Personen,cabbage,no pack size in the name
+jumbo,305996DS,Jumbo Spices Kaneel 20 Stuks,cinnamon,"pack in pcs, ingredient in g"
+jumbo,308005BLK,Mona Frambozen,frozen-berries,no pack size in the name
+jumbo,35294ZK,Parrano Geraspte Kaas Originale,gouda,no pack size in the name
+jumbo,357162FLS,Bertolli Originale extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,358029FLS,Bertolli Classico olijfolie,olive-oil,no pack size in the name
+jumbo,358207STK,Arla Apetina witte kaas plak 40% minder vet,feta,no pack size in the name
+jumbo,375023STK,Jumbo Komkommer en Snacktomaatjes,cherry-tomatoes,no pack size in the name
+jumbo,429692STK,Jumbo Biologisch Spitskool,cabbage,no pack size in the name
+jumbo,434829ZK,Itsu Miso Easy Traditional,miso-paste,no pack size in the name
+jumbo,460981DS,Lassie Witte Snelkook Tover rijst,long-grain-rice,no pack size in the name
+jumbo,470257TRA,Pink Lady Pinkids Appels,apple,no pack size in the name
+jumbo,47719STK,Parrano Geraspte Kaas Snippers Originale,gouda,no pack size in the name
+jumbo,478262DS,Liga Vitalu Volkoren Tarwemeel Tarwebloem doos 200 g,flour,unit price 10.3x the median
+jumbo,485371BAK,Jumbo Biologische Verse Gember,ginger,no pack size in the name
+jumbo,495033STK,Parrano  Geraspte Mozzarella,mozzarella,no pack size in the name
+jumbo,535580POT,Jumbo Mayonaise Romig 650 ml,mayonnaise,unit price 0.1x the median
+jumbo,535581POT,Jumbo Mayonaise Romig 350 ML,mayonnaise,unit price 0.1x the median
+jumbo,564262POT,Kleinste Soep Fabriek Vloeibaar Bouillonblokje Groente 150 ml,vegetable-stock,stock without a cube count
+jumbo,577036STK,Jumbo Goudse Kaas 48+ Jong Portieverpakking 3 Plakken,gouda,no pack size in the name
+jumbo,585602FLS,Carapelli Bio extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,605387FLS,Bertolli Originale extra vierge olijfolie,olive-oil,no pack size in the name
+jumbo,605522FLS,Bertolli Classico olijfolie,olive-oil,no pack size in the name
+jumbo,613998ZK,Jumbo Pinda's Ongezouten Voordeelverpakking 500 g,peanuts,unit price 0.2x the median
+jumbo,616781DS,La Baleine Grof Zeezout 1 kg,salt,unit price 0.2x the median
+jumbo,617007BLK,Euroma Garam Masala by Jonnie Boer,garam-masala,no pack size in the name
+jumbo,617479STK,Milner Jong 35+ Kaas Plakken,gouda,no pack size in the name
+jumbo,619357STK,Milner Jong Belegen 35+ Kaas Voordeelpak,gouda,no pack size in the name
+jumbo,619358STK,Milner Jong Belegen 20+ Kaas Plakken,gouda,no pack size in the name
+jumbo,619948BLK,Euroma Essential N°02. Komijn,cumin,no pack size in the name
+jumbo,619975BLK,Euroma Essential N°08 Kaneel,cinnamon,no pack size in the name
+jumbo,714719ZK,Jumbo Spaghetti Vlugkokend 500 g,spaghetti,unit price 0.2x the median
+jumbo,718903STK,Jumbo Biologische Broccoli,broccoli,no pack size in the name
+jumbo,718906STK,Jumbo Biologisch Baby Romaine Sla 2 Stuks,lettuce,unit price 0.2x the median
+jumbo,734517FLS,Foreway Sesame Seeds White Roasted,sesame-seeds,no pack size in the name
+jumbo,778140ZK,Jumbo Gesnipperde Uien 175 g,onion,unit price 4.3x the median
+jumbo,779641STK,Jumbo Mango,frozen-mango,no pack size in the name
+jumbo,790927ZK,Jumbo Gesneden Rode Uien 150 g,red-onion,unit price 5.2x the median

@@ -42,12 +42,12 @@ describe("allergen exclusion (safety-relevant)", () => {
     }
   });
 
-  it("hides optional peanut butter but keeps overnight oats for a peanut allergy", () => {
-    const oats = RECIPES.find((r) => r.id === "overnight-oats")!;
-    const c: Constraints = { ...NONE, allergens: ["peanuts"] };
-    expect(passesHardFilters(oats, INGREDIENTS_BY_ID, c)).toBe(true);
-    const { shown, hiddenCount } = visibleIngredients(oats, INGREDIENTS_BY_ID, c);
-    expect(shown.map((i) => i.id)).not.toContain("peanut-butter");
+  it("hides optional walnuts but keeps apple porridge for a tree-nut allergy", () => {
+    const porridge = RECIPES.find((r) => r.id === "apple-cinnamon-porridge")!;
+    const c: Constraints = { ...NONE, allergens: ["nuts"] };
+    expect(passesHardFilters(porridge, INGREDIENTS_BY_ID, c)).toBe(true);
+    const { shown, hiddenCount } = visibleIngredients(porridge, INGREDIENTS_BY_ID, c);
+    expect(shown.map((i) => i.id)).not.toContain("walnuts");
     expect(hiddenCount).toBe(1);
   });
 });

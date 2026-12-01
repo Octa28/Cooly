@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_STAPLES, INGREDIENTS, INGREDIENTS_BY_ID, RECIPES } from "@/lib/data";
+import { DEFAULT_STAPLES, INGREDIENTS, INGREDIENTS_BY_ID, OFFERS, RECIPES, STORES } from "@/lib/data";
 import type { Diet } from "@/lib/types";
 
 // Guards hand edits to data/*.json.
@@ -27,6 +27,24 @@ describe("data files", () => {
       // Conservative halal rule: no pork and no meat, because certification is unknown. See docs/decisions.md.
       if (noMeat) expected.push("halal");
       expect([...r.dietTags].sort(), r.id).toEqual(expected.sort());
+    }
+  });
+
+  it("every offer points to a known store and ingredient, with a plausible pack and price", () => {
+    const stores = new Set(STORES.map((s) => s.id));
+    for (const o of OFFERS) {
+      const label = `${o.storeId}: ${o.productName}`;
+      expect(stores.has(o.storeId), label).toBe(true);
+      expect(INGREDIENTS_BY_ID.has(o.ingredientId), label).toBe(true);
+      expect(o.packQuantity, label).toBeGreaterThan(0);
+      expect(Number.isInteger(o.priceCents) && o.priceCents > 0, label).toBe(true);
+    }
+  });
+
+  it("real prices say where and when they were collected", () => {
+    for (const o of OFFERS.filter((o) => !o.example)) {
+      expect(o.sourceUrl, o.productName).toMatch(/^https:\/\//);
+      expect(o.collectedOn, o.productName).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
   });
 

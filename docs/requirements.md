@@ -133,6 +133,15 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 - **MoSCoW:** Should
 - **Status:** done, not tested with users; nutrition is not printed yet because the recipes have no nutrition data
 
+### FR-16 Recipe photos
+- **User story:** As a student, I want to see what a dish looks like, so that I can pick something I feel like eating.
+- **System requirements:**
+  - A recipe with a photo shall show it across the top of its card (with everything the card showed before still below it) and large on the recipe page, with the photo's credit and licence (D-34).
+  - A recipe without a photo shall keep the text-only card.
+  - Every photo shall have an alt text, a credit and a licence; tests shall fail otherwise.
+- **MoSCoW:** Could
+- **Status:** done: 93 of 107 recipes have a Wikimedia Commons photo (D-35); not tested with users
+
 ## Non-functional
 
 | ID | Requirement | MoSCoW | Status |

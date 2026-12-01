@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Octa28/Cooly/data/recipe.schema.json",
+  "title": "Cooly recipes",
+  "description": "Shape of data/recipes.json. Cost, nutrition and allergens are NOT stored: they are calculated from the ingredients and the offers. dietTags is generated from the ingredients by the build script.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/recipe"
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "kebab-case, unique across the file"
+    },
+    "equipment": {
+      "enum": [
+        "stove",
+        "oven",
+        "microwave",
+        "air-fryer",
+        "blender",
+        "kettle"
+      ]
+    },
+    "recipeIngredient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "quantity",
+        "optional"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id",
+          "description": "An id from data/ingredients.json: a family (\"pasta\" = any pasta) or a specific kind (\"spaghetti\")"
+        },
+        "quantity": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "In the ingredient's canonical unit (g, ml or pcs), for the food as you buy it (dry rice, raw chicken), for all servings"
+        },
+        "optional": {
+          "type": "boolean",
+          "description": "Optional ingredients aren't counted in \"You have 5 of 7\" and are hidden when they contain one of the user's allergens"
+        },
+        "prep": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 40,
+          "description": "How to prepare it before cooking, e.g. \"chopped\", \"diced\", \"grated\""
+        },
+        "substitutes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "default": [],
+          "description": "Ingredient ids that work instead in THIS recipe, same unit. Never offered when they contain one of the user's allergens"
+        }
+      }
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "cuisine",
+        "summary",
+        "mealTypes",
+        "servings",
+        "minutes",
+        "difficulty",
+        "mainEquipment",
+        "equipment",
+        "ingredients",
+        "steps",
+        "featuredRank",
+        "source",
+        "checkedBy",
+        "tips",
+        "dietTags"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 60
+        },
+        "cuisine": {
+          "type": "string",
+          "description": "Country or region, e.g. \"Dutch\", \"Ethiopian\", \"Korean\". Used for the coverage (bias) check in docs/data-notes.md"
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "One plain sentence"
+        },
+        "mealTypes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "breakfast",
+              "lunch",
+              "dinner",
+              "snack"
+            ]
+          }
+        },
+        "servings": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Total time, including waiting"
+        },
+        "difficulty": {
+          "enum": [
+            "easy",
+            "medium"
+          ],
+          "description": "No \"hard\": the target group is students who are new to cooking"
+        },
+        "keepsDays": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 5,
+          "default": null,
+          "description": "Days the leftovers keep in the fridge, for meal prep. null = eat fresh"
+        },
+        "mainEquipment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/equipment"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "The appliance the recipe is built around; must also be in `equipment`. null = no appliance at all (then `equipment` is empty)"
+        },
+        "equipment": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/equipment"
+          },
+          "description": "Every appliance needed, main appliance included. Empty = no appliance. Keep a second appliance only where it's really needed, so people with one appliance still get recipes"
+        },
+        "dietTags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "vegan",
+              "vegetarian",
+              "pescatarian",
+              "halal"
+            ]
+          },
+          "description": "GENERATED by the build script from every ingredient's animal source and alcohol flag (optional ones included). Never edit by hand. A recipe gets every diet it fits, e.g. vegan recipes are also vegetarian, pescatarian and halal"
+        },
+        "ingredients": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/recipeIngredient"
+          },
+          "description": "Every ingredient used in the steps, staples (salt, pepper, oil) included. No ingredient id twice"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 500
+          },
+          "description": "Full, explicit instructions for someone new to cooking, ready to print: prep, heat level, times, how to tell it's done, food-safety notes. No vague amounts"
+        },
+        "tips": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "default": [],
+          "description": "Optional extras for the recipe page and PDF: swaps, storage, background"
+        },
+        "featuredRank": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Placeholder order for \"Popular recipes\" until there is real usage data"
+        },
+        "source": {
+          "type": "string",
+          "description": "Where it came from, e.g. \"AI-generated, not yet checked by the team\""
+        },
+        "checkedBy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "First name of the teammate who checked quantities, steps and allergens; null until then"
+        }
+      }
+    }
+  }
+}

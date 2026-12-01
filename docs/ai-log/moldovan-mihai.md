@@ -57,3 +57,63 @@ Append-only. Format: CLAUDE.md section 14.1.
   - Checked by rendering the static build to PDF in light and dark theme (both black on white, one A4 page for Shakshuka) and by checking that Enter and the arrow button search while tapping away doesn't.
 - **Requirements:** FR-10, FR-15
 - **Commit / PR:** see `git log` on feature/enter-and-pdf
+
+### 2026-12-01 19:10 · fix/blur-keeps-results
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** debugging
+- **Core prompt for slides:** no
+- **Prompt (verbatim):**
+  > ownerul a inchis site ul, de acum voi lucra doar local. deschide o versiune a siteului local
+  >
+  > (English: the owner closed the site, from now on I'll only work locally. Open a local version of the site.)
+- **AI output:** opened the teammate's local dev server in the desktop app's browser and walked through the main flow. Found and fixed a bug in `components/recipes/RecipesScreen.tsx`: after Enter on an empty fridge (D-32), tapping "Start prepping" sent the screen back to the start page instead of opening the recipe. "Reset filters" now always searches.
+- **Human in the loop:** the teammate started the dev server; the AI tested in the browser and found the bug itself. Pending review.
+- **AI issues found:** the bug came from the AI's own D-32 change. Tapping a link moves focus out of the search field; that commit ran a search with an empty fridge, which reset to the start screen and removed the link mid-click. Leaving the field now never resets the screen; removing the last ingredient and Clear all still do. The earlier automated check had tested Enter and tapping away, but not tapping a recipe afterwards.
+- **Requirements:** FR-09, FR-10
+- **Commit / PR:** see `git log` on fix/blur-keeps-results
+
+### 2026-12-01 19:15 · feature/recipe-photos
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** UI scaffolding
+- **Core prompt for slides:** yes (the AI proposed a thumbnail, the team chose the large photo)
+- **Prompt (verbatim):**
+  > vreau sa adaug si niste imagini pentru preparate, cum ai propune sa le afisez?
+  >
+  > B dar vrem si informatiile de need
+  >
+  > (English: I also want to add some photos of the dishes, how would you suggest showing them? / B, but we also want the "need" information.)
+- **AI output:**
+  - A mock-up of two card layouts (A: thumbnail beside the title, recommended; B: large photo across the top) and the recipe page.
+  - Option B built: `components/recipes/RecipeCard.tsx` (photo on top, the full card below), `app/recipes/[id]/page.tsx` (large photo with credit, smaller in print, tighter printed steps).
+  - `data/recipe-photos.json` (empty) and `lib/photos.ts`; `lib/photos.test.ts` checks every entry has its file, a real recipe, alt text, credit and licence; `public/recipes/README.md`; `NEXT_PUBLIC_BASE_PATH` in `next.config.ts` so photo paths work on GitHub Pages too.
+  - Decision D-34 (replaces D-08), FR-16, "Recipe photos" in `docs/data-notes.md`.
+- **Human in the loop:** the AI recommended the thumbnail (more recipes per screen); the teammate chose the large photo and asked to keep the "Need" line. No photos were added: CLAUDE.md 11.7 allows only the team's own or properly licensed photos, so the team supplies them.
+- **AI issues found:**
+  - Plain `<img>` tags don't get the `/Cooly` prefix on GitHub Pages, so photo paths would have broken there; the prefix is now passed in by `next.config.ts`.
+  - With a photo, the Shakshuka PDF went to two pages; the printed photo and the step spacing were reduced, and it fits on one page again.
+  - Checked with temporary grey "TEST PHOTO" images (removed before committing), at 390 × 844 in light and dark, in the static build.
+- **Requirements:** FR-16, FR-15
+- **Commit / PR:** see `git log` on feature/recipe-photos
+
+### 2026-12-01 19:58 · feature/recipe-photos
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** data, UI scaffolding
+- **Core prompt for slides:** yes (AI-sourced photos with licence checks, and what the AI rejected)
+- **Prompt (verbatim):**
+  > astea sunt retetele, vreau sa adaugi pozele, ai grija sa aiba sizeul bun pentru aplicatie, asigura te ca arata bine cu pozele adaugate si ca totul e functional, verifica aspectul dupa
+  >
+  > (English: these are the recipes, I want you to add the photos, make sure they're the right size for the app, make sure it looks good with the photos and that everything works, check the look afterwards.) The teammate attached the list of 107 recipes from `feature/backend`.
+- **AI output:**
+  - Merged `feature/backend` (107 recipes, 150 ingredients, Jumbo and Dirk prices) into the app; no conflicts, all tests pass.
+  - Searched Wikimedia Commons for every recipe (free licences, at least 1000 px wide, landscape), reviewed the candidates on contact sheets and picked one per recipe.
+  - Cropped and saved 93 photos as 1200 × 800 WebP (38–187 KB, 9.4 MB in total) in `public/recipes/`, with author, licence and source in `data/recipe-photos.json`; the photo caption links to the source.
+  - Decision D-35; `docs/third-party.md` and `docs/data-notes.md` updated.
+- **Human in the loop:** the teammate supplied the recipe list and asked for the photos. The AI chose Commons over AI-generated images because CLAUDE.md 11.7 allows only own or licensed photos. The team should look through the photos and replace any with their own.
+- **AI issues found:**
+  - Search results were often wrong (a hot-air balloon for misir wat, a town square for menemen, packaging for roti); every pick was checked by eye.
+  - After picking, the Commons file titles showed 8 photos that misrepresent the recipe, 5 of them meat on vegan or vegetarian recipes (lamb noodle soup, lamb ciorbă, beef stroganoff, Sichuan beans). They were removed; those recipes keep the text-only card.
+  - Two picks were left out of the first save by mistake (minestrone, sesame green beans) and caught by a count check.
+  - CC BY and BY-SA require naming the change; the caption says "cropped" and links to the source.
+  - Checked in the static build at 390 × 844 in light and dark: 0 failed requests, photos lazy-load, "Show 5 more" works, recipe pages without a photo keep the text layout, the PDF prints the photo small.
+- **Requirements:** FR-16, FR-15
+- **Commit / PR:** see `git log` on feature/recipe-photos

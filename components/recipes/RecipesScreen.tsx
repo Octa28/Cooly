@@ -13,7 +13,7 @@ import { STATUS_LABEL } from "@/components/ui/StatusPill";
 import { card as cardStyle, chip, chipActive, secondaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { fetchRecipes, PAGE_SIZE, type RecommendPage, type RecommendQuery } from "@/lib/api";
-import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, RECIPES, STORES } from "@/lib/data";
+import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, PRICES_CHECKED_ON, RECIPES, STORES } from "@/lib/data";
 import { formatEUR, plural, spokenAmount } from "@/lib/format";
 import { STATUS_ORDER } from "@/lib/recommender/matching";
 import { ANY_PRICE, type PriceRange as Range, rank, type Ranked, SORT_OPTIONS } from "@/lib/recommender/ranking";
@@ -159,8 +159,10 @@ export function RecipesScreen() {
   const search = useCallback(
     (announce?: (r: RecommendPage) => string, force = false) => {
       if (Object.keys(fridgeStore.get()).length === 0 && !force && !hasCriteria()) {
-        // Nothing to search with: stay on (or go back to) the start screen.
-        reset();
+        // Nothing to search with, e.g. focus just left the empty field: leave the screen as it is.
+        // Not a reset: after Enter on an empty fridge (D-32), tapping a recipe link moves focus out of the
+        // field, and going back to the start screen here would pull the link away mid-click. Removing the
+        // last ingredient or Clear all go back to the start screen themselves (remove, clear).
         return;
       }
       setCommitted(true);
@@ -169,7 +171,7 @@ export function RecipesScreen() {
       setShowOutside(false);
       send(announce);
     },
-    [send, reset],
+    [send],
   );
 
   /*
@@ -405,7 +407,7 @@ export function RecipesScreen() {
                   action="Reset filters"
                   onAction={() => {
                     constraintsStore.set(NO_CONSTRAINTS);
-                    search();
+                    search(undefined, true); // an explicit action: show everything again, even with an empty fridge
                   }}
                 />
               ) : (
@@ -471,8 +473,10 @@ export function RecipesScreen() {
               )}
 
               <p className="mt-10 text-label text-ink-muted">
-                Basics you always have (set in Settings) aren&apos;t counted. Recipes, amounts and prices are example
-                data for now.
+                Basics you always have (set in Settings) aren&apos;t counted.{" "}
+                {PRICES_ARE_EXAMPLES || !PRICES_CHECKED_ON
+                  ? "Prices are example data for now."
+                  : `Prices from ${STORES.map((st) => st.name).join(" and ")}, checked on ${PRICES_CHECKED_ON}.`}
               </p>
             </div>
           )}

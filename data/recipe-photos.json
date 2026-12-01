@@ -1,0 +1,746 @@
+[
+  {
+    "recipeId": "pasta-pomodoro",
+    "file": "pasta-pomodoro.webp",
+    "alt": "A serving of pasta al pomodoro, similar to this recipe",
+    "credit": "10Rosso",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_pomodoro_6.jpg"
+  },
+  {
+    "recipeId": "carbonara",
+    "file": "carbonara.webp",
+    "alt": "A serving of carbonara, similar to this recipe",
+    "credit": "Javier Somoza",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+  },
+  {
+    "recipeId": "nasi-goreng",
+    "file": "nasi-goreng.webp",
+    "alt": "A serving of nasi goreng with fried egg, similar to this recipe",
+    "credit": "Lord Mountbatten",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng-Lombok.JPG"
+  },
+  {
+    "recipeId": "jollof-rice",
+    "file": "jollof-rice.webp",
+    "alt": "A serving of jollof rice, similar to this recipe",
+    "credit": "Segun Famisa",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jollof_rice_with_vegetable.jpg"
+  },
+  {
+    "recipeId": "chili-sin-carne",
+    "file": "chili-sin-carne.webp",
+    "alt": "A serving of chili sin carne, similar to this recipe",
+    "credit": "Benreis",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg"
+  },
+  {
+    "recipeId": "banana-pancakes",
+    "file": "banana-pancakes.webp",
+    "alt": "A serving of banana pancakes, similar to this recipe",
+    "credit": "Brandon Martin-Anderson",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_on_pancake.jpg"
+  },
+  {
+    "recipeId": "kimchi-fried-rice",
+    "file": "kimchi-fried-rice.webp",
+    "alt": "A serving of kimchi fried rice, similar to this recipe",
+    "credit": "Sharon Ang",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg"
+  },
+  {
+    "recipeId": "kale-stamppot",
+    "file": "kale-stamppot.webp",
+    "alt": "A serving of kale stamppot with smoked sausage, similar to this recipe",
+    "credit": "Amin",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boerenkool_met_worst.jpg"
+  },
+  {
+    "recipeId": "roti-chicken-curry",
+    "file": "roti-chicken-curry.webp",
+    "alt": "A serving of roti with chicken curry, similar to this recipe",
+    "credit": "Laig",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roti_Masala_Trafasie.JPG"
+  },
+  {
+    "recipeId": "peanut-banana-smoothie",
+    "file": "peanut-banana-smoothie.webp",
+    "alt": "A serving of peanut butter banana smoothie, similar to this recipe",
+    "credit": "Deepak Official Id",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_Milkshake.jpg"
+  },
+  {
+    "recipeId": "mango-lassi",
+    "file": "mango-lassi.webp",
+    "alt": "A serving of mango lassi, similar to this recipe",
+    "credit": "Vivekpat30",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh-mango-smoothie_01.jpg"
+  },
+  {
+    "recipeId": "gazpacho",
+    "file": "gazpacho.webp",
+    "alt": "A serving of gazpacho, similar to this recipe",
+    "credit": "Bocadorada",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gazpacho_Cazuela_Barro.jpg"
+  },
+  {
+    "recipeId": "tarator",
+    "file": "tarator.webp",
+    "alt": "A serving of tarator (cold cucumber soup), similar to this recipe",
+    "credit": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulgarian_dish_01.jpg"
+  },
+  {
+    "recipeId": "hummus-veg-pita",
+    "file": "hummus-veg-pita.webp",
+    "alt": "A serving of hummus with vegetables and pita, similar to this recipe",
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_hummus_and_pita_03.jpg"
+  },
+  {
+    "recipeId": "muhammara",
+    "file": "muhammara.webp",
+    "alt": "A serving of muhammara (red pepper and walnut dip), similar to this recipe",
+    "credit": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muhumarra_w_foccacia_(3967177145).jpg"
+  },
+  {
+    "recipeId": "pesto-pasta-green-beans",
+    "file": "pesto-pasta-green-beans.webp",
+    "alt": "A serving of pesto pasta with green beans, similar to this recipe",
+    "credit": "Pastalovers",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trofie_al_pesto_.jpg"
+  },
+  {
+    "recipeId": "lentil-soup",
+    "file": "lentil-soup.webp",
+    "alt": "A serving of creamy red lentil soup, similar to this recipe",
+    "credit": "E4024",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara.jpg"
+  },
+  {
+    "recipeId": "carrot-ginger-soup",
+    "file": "carrot-ginger-soup.webp",
+    "alt": "A serving of carrot and ginger soup, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soup_of_the_day_(carrot_and_potato)_-_Vios_2024-01-09.jpg"
+  },
+  {
+    "recipeId": "chocolate-tofu-mousse",
+    "file": "chocolate-tofu-mousse.webp",
+    "alt": "A serving of chocolate silken tofu mousse, similar to this recipe",
+    "credit": "Ginny",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_pudding_in_glasses.jpg"
+  },
+  {
+    "recipeId": "tabbouleh",
+    "file": "tabbouleh.webp",
+    "alt": "A serving of tabbouleh, similar to this recipe",
+    "credit": "cyclonebill",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg"
+  },
+  {
+    "recipeId": "tofu-summer-rolls",
+    "file": "tofu-summer-rolls.webp",
+    "alt": "A serving of summer rolls with tofu, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_Summer_rolls_-_Xin_Chao,_Eastbourne_2026-08-14.jpg"
+  },
+  {
+    "recipeId": "peanut-noodles",
+    "file": "peanut-noodles.webp",
+    "alt": "A serving of peanut rice noodles, similar to this recipe",
+    "credit": "USDA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noodles_with_Peanut_Butter_Sauce.jpg"
+  },
+  {
+    "recipeId": "miso-soup-tofu",
+    "file": "miso-soup-tofu.webp",
+    "alt": "A serving of miso soup with tofu, similar to this recipe",
+    "credit": "Ocdp",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg"
+  },
+  {
+    "recipeId": "feta-couscous-spinach",
+    "file": "feta-couscous-spinach.webp",
+    "alt": "A serving of feta couscous with spinach and lemon, similar to this recipe",
+    "credit": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous_and_lentil_salad_(3658113458).jpg"
+  },
+  {
+    "recipeId": "apple-cinnamon-porridge",
+    "file": "apple-cinnamon-porridge.webp",
+    "alt": "A serving of oat porridge with apple and cinnamon, similar to this recipe",
+    "credit": "Shisma",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_cinnamon_oatmeal.jpg"
+  },
+  {
+    "recipeId": "thai-glass-noodle-salad",
+    "file": "thai-glass-noodle-salad.webp",
+    "alt": "A serving of glass noodle salad, similar to this recipe",
+    "credit": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yam_wunsen.jpg"
+  },
+  {
+    "recipeId": "moroccan-couscous",
+    "file": "moroccan-couscous.webp",
+    "alt": "A serving of moroccan couscous with chickpeas, similar to this recipe",
+    "credit": "Stacy Spensley",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous_with_curried_chickpeas.jpg"
+  },
+  {
+    "recipeId": "mug-omelette",
+    "file": "mug-omelette.webp",
+    "alt": "A serving of mug omelette, similar to this recipe",
+    "credit": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omelette-Plate.jpg"
+  },
+  {
+    "recipeId": "jacket-potato-beans",
+    "file": "jacket-potato-beans.webp",
+    "alt": "A serving of jacket potato with beans and cheese, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_Beans_%26_Mature_Cheddar_Jacket_-_Jonny%27s_2026-06-12.jpg"
+  },
+  {
+    "recipeId": "microwave-mac-cheese",
+    "file": "microwave-mac-cheese.webp",
+    "alt": "A serving of mac and cheese, similar to this recipe",
+    "credit": "Sumeet Jain",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_(2)_(cropped).jpg"
+  },
+  {
+    "recipeId": "chickpea-curry",
+    "file": "chickpea-curry.webp",
+    "alt": "A serving of chickpea curry, similar to this recipe",
+    "credit": "Johan Bichel Lindegaard",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg"
+  },
+  {
+    "recipeId": "bean-tacos",
+    "file": "bean-tacos.webp",
+    "alt": "A serving of bean tacos, similar to this recipe",
+    "credit": "Jennifer (Vancouver, Canada)",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg"
+  },
+  {
+    "recipeId": "onigiri-tuna-mayo",
+    "file": "onigiri-tuna-mayo.webp",
+    "alt": "A serving of onigiri with tuna mayo, similar to this recipe",
+    "credit": "Ocdp",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onigiri_002.jpg"
+  },
+  {
+    "recipeId": "baked-apple-oats",
+    "file": "baked-apple-oats.webp",
+    "alt": "A serving of baked apple with oats, similar to this recipe",
+    "credit": "Andrey Korzun",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_apple_02.JPG"
+  },
+  {
+    "recipeId": "falafel-wrap",
+    "file": "falafel-wrap.webp",
+    "alt": "A serving of falafel wrap, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falafel_%26Tzatziki_Wrap_-_Lavash.jpg"
+  },
+  {
+    "recipeId": "jerk-chicken-rice-peas",
+    "file": "jerk-chicken-rice-peas.webp",
+    "alt": "A serving of jerk-spiced chicken with rice and peas, similar to this recipe",
+    "credit": "simon thomas",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerk_Chicken,_Rice.jpg"
+  },
+  {
+    "recipeId": "airfryer-salmon-broccoli",
+    "file": "airfryer-salmon-broccoli.webp",
+    "alt": "A serving of salmon with rice and broccoli, similar to this recipe",
+    "credit": "Prayitno",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healthy_Entree_(8514368701).jpg"
+  },
+  {
+    "recipeId": "chicken-quesadilla",
+    "file": "chicken-quesadilla.webp",
+    "alt": "A serving of chicken quesadilla, similar to this recipe",
+    "credit": "Jon Sullivan",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_quesadilla.jpg"
+  },
+  {
+    "recipeId": "crispy-tofu-rice",
+    "file": "crispy-tofu-rice.webp",
+    "alt": "A serving of crispy tofu with rice and soy glaze, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_%26_Pepper_Tofu_Rice_Bowl_-_Tiger_Bites_Pig_2025-11-20.jpg"
+  },
+  {
+    "recipeId": "chicken-teriyaki-bowl",
+    "file": "chicken-teriyaki-bowl.webp",
+    "alt": "A serving of chicken teriyaki rice bowl, similar to this recipe",
+    "credit": "CNEcija12345",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teriyaki_chicken_and_beef_Yakiniku_with_eggCNE.jpg"
+  },
+  {
+    "recipeId": "greek-salad-pita-chips",
+    "file": "greek-salad-pita-chips.webp",
+    "alt": "A serving of greek salad with pita chips, similar to this recipe",
+    "credit": "cyclonebill",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg"
+  },
+  {
+    "recipeId": "potato-wedges-garlic-dip",
+    "file": "potato-wedges-garlic-dip.webp",
+    "alt": "A serving of potato wedges with garlic yogurt dip, similar to this recipe",
+    "credit": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_wedges,_Bengaluru_(2026).jpg"
+  },
+  {
+    "recipeId": "arepas-black-beans",
+    "file": "arepas-black-beans.webp",
+    "alt": "A serving of arepas with black beans and cheese, similar to this recipe",
+    "credit": "Steven Depolo",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg"
+  },
+  {
+    "recipeId": "banana-oat-cookies",
+    "file": "banana-oat-cookies.webp",
+    "alt": "A serving of banana oat cookies, similar to this recipe",
+    "credit": "Paul Martin",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oatmeal_Cookies_with_orange_zest,_golden_raisins,_and_chocolate_chips.jpg"
+  },
+  {
+    "recipeId": "homemade-granola",
+    "file": "homemade-granola.webp",
+    "alt": "A serving of granola, similar to this recipe",
+    "credit": "Miskatonic",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granola03242006.JPG"
+  },
+  {
+    "recipeId": "baked-feta-pasta",
+    "file": "baked-feta-pasta.webp",
+    "alt": "A serving of baked feta pasta, similar to this recipe",
+    "credit": "Delicious Adventures",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_feta_pasta.jpg"
+  },
+  {
+    "recipeId": "lentil-lasagne",
+    "file": "lentil-lasagne.webp",
+    "alt": "A serving of lentil lasagne, similar to this recipe",
+    "credit": "jules / stonesoup",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
+  },
+  {
+    "recipeId": "shakshuka",
+    "file": "shakshuka.webp",
+    "alt": "A serving of oven-baked shakshuka, similar to this recipe",
+    "credit": "Calliopejen1",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg"
+  },
+  {
+    "recipeId": "sheet-pan-chicken-veg",
+    "file": "sheet-pan-chicken-veg.webp",
+    "alt": "A serving of sheet-pan chicken and vegetables, similar to this recipe",
+    "credit": "Daderot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_and_vegetables,_roasted_-_Massachusetts.jpg"
+  },
+  {
+    "recipeId": "baked-cod-tomatoes",
+    "file": "baked-cod-tomatoes.webp",
+    "alt": "A serving of baked cod with tomatoes and potatoes, similar to this recipe",
+    "credit": "Missvain",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paso_Terra_-_July_2019_-_Stierch_03.jpg"
+  },
+  {
+    "recipeId": "ardei-umpluti",
+    "file": "ardei-umpluti.webp",
+    "alt": "A serving of ardei umpluți (stuffed peppers), similar to this recipe",
+    "credit": "Mark Bonica",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quinoa_stuffed_peppers.jpg"
+  },
+  {
+    "recipeId": "egg-fried-rice",
+    "file": "egg-fried-rice.webp",
+    "alt": "A serving of egg fried rice, similar to this recipe",
+    "credit": "ProjectManhattan",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_egg.jpg"
+  },
+  {
+    "recipeId": "spanish-omelette",
+    "file": "spanish-omelette.webp",
+    "alt": "A serving of spanish omelette, similar to this recipe",
+    "credit": "Kent Wang",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg"
+  },
+  {
+    "recipeId": "mushroom-risotto",
+    "file": "mushroom-risotto.webp",
+    "alt": "A serving of mushroom risotto, similar to this recipe",
+    "credit": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mushroom_risotto_(3990739885).jpg"
+  },
+  {
+    "recipeId": "thai-green-curry-veg",
+    "file": "thai-green-curry-veg.webp",
+    "alt": "A serving of thai-style coconut vegetable curry, similar to this recipe",
+    "credit": "Daderot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_curry_with_cauliflowers,_seasonal_vegetables,_bamboo_shoots,_and_chili_crisp_-_San_Francisco,_CA.jpg"
+  },
+  {
+    "recipeId": "dal-tadka",
+    "file": "dal-tadka.webp",
+    "alt": "A serving of dal tadka, similar to this recipe",
+    "credit": "AugustineKajur",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg"
+  },
+  {
+    "recipeId": "vegan-erwtensoep",
+    "file": "vegan-erwtensoep.webp",
+    "alt": "A serving of vegan split pea soup (erwtensoep), similar to this recipe",
+    "credit": "Eric Polk",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andersens_Pea_Soup.jpg"
+  },
+  {
+    "recipeId": "peanut-stew-sweet-potato",
+    "file": "peanut-stew-sweet-potato.webp",
+    "alt": "A serving of peanut stew with sweet potato, similar to this recipe",
+    "credit": "Wesley Fryer",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_Peanut_Soup_-_50909484748.jpg"
+  },
+  {
+    "recipeId": "mujaddara",
+    "file": "mujaddara.webp",
+    "alt": "A serving of mujaddara (lentils, rice and crispy onion), similar to this recipe",
+    "credit": "Bazel",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg"
+  },
+  {
+    "recipeId": "rice-congee-ginger",
+    "file": "rice-congee-ginger.webp",
+    "alt": "A serving of savoury rice congee with ginger, similar to this recipe",
+    "credit": "DFW FAA Brianvators",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_Porridge_in_Texas.jpg"
+  },
+  {
+    "recipeId": "tomato-egg-stir-fry",
+    "file": "tomato-egg-stir-fry.webp",
+    "alt": "A serving of tomato and egg stir-fry with rice, similar to this recipe",
+    "credit": "Huangdan2060",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg"
+  },
+  {
+    "recipeId": "miso-ramen-egg",
+    "file": "miso-ramen-egg.webp",
+    "alt": "A serving of miso noodle soup with soft egg, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_miso_butter_ramen_-_Goemon_Ramen_Bar.jpg"
+  },
+  {
+    "recipeId": "menemen",
+    "file": "menemen.webp",
+    "alt": "A serving of menemen, similar to this recipe",
+    "credit": "E4024",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg"
+  },
+  {
+    "recipeId": "rijstebrij",
+    "file": "rijstebrij.webp",
+    "alt": "A serving of rice pudding (rijstebrij), similar to this recipe",
+    "credit": "Shivangisj",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG"
+  },
+  {
+    "recipeId": "chicken-paprikash",
+    "file": "chicken-paprikash.webp",
+    "alt": "A serving of chicken paprikash, similar to this recipe",
+    "credit": "Sumit Surai",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paprik%C3%A1s_Csirke_Galusk%C3%A1val.jpg"
+  },
+  {
+    "recipeId": "spaghetti-bolognese",
+    "file": "spaghetti-bolognese.webp",
+    "alt": "A serving of spaghetti bolognese, similar to this recipe",
+    "credit": "Superbass",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg"
+  },
+  {
+    "recipeId": "beef-broccoli-stir-fry",
+    "file": "beef-broccoli-stir-fry.webp",
+    "alt": "A serving of beef and broccoli stir-fry, similar to this recipe",
+    "credit": "Joy",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_and_broccoli_stir_fry.jpg"
+  },
+  {
+    "recipeId": "garlic-prawn-pasta",
+    "file": "garlic-prawn-pasta.webp",
+    "alt": "A serving of garlic prawn pasta, similar to this recipe",
+    "credit": "FranHogan",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_pasta.jpg"
+  },
+  {
+    "recipeId": "overnight-oats",
+    "file": "overnight-oats.webp",
+    "alt": "A serving of overnight oats, similar to this recipe",
+    "credit": "VirtualSteve",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muesli.jpg"
+  },
+  {
+    "recipeId": "avocado-crispbread",
+    "file": "avocado-crispbread.webp",
+    "alt": "A serving of smashed avocado on rye crispbread, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_on_Sourdough_Toast_with_Chai_Latte_-_M%26S_cafe_2023-08-08.jpg"
+  },
+  {
+    "recipeId": "greek-yogurt-bowl",
+    "file": "greek-yogurt-bowl.webp",
+    "alt": "A serving of greek yogurt bowl with honey, oats and fruit, similar to this recipe",
+    "credit": "T.Tseng",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg"
+  },
+  {
+    "recipeId": "chia-pudding-coconut",
+    "file": "chia-pudding-coconut.webp",
+    "alt": "A serving of chia pudding with coconut milk, similar to this recipe",
+    "credit": "ParentingPatch",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cup_of_Chia_Seed_Pudding.jpg"
+  },
+  {
+    "recipeId": "tuna-white-bean-salad",
+    "file": "tuna-white-bean-salad.webp",
+    "alt": "A serving of tuna and white bean salad, similar to this recipe",
+    "credit": "Katrin Gilger",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insalata_di_Fagioli_e_Tonno_%E2%80%93_Bohnensalat_mit_Thunfisch_(7327273414).jpg"
+  },
+  {
+    "recipeId": "caprese-salad",
+    "file": "caprese-salad.webp",
+    "alt": "A serving of caprese salad, similar to this recipe",
+    "credit": "MOs810",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insalata_Caprese_(from_Poznan).JPG"
+  },
+  {
+    "recipeId": "hummus-veg-wrap",
+    "file": "hummus-veg-wrap.webp",
+    "alt": "A serving of hummus and vegetable wrap, similar to this recipe",
+    "credit": "Andy Li",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falafel_%26_Hummus_Wrap_-_Lavash_2024-08-19.jpg"
+  },
+  {
+    "recipeId": "smashed-chickpea-sandwich",
+    "file": "smashed-chickpea-sandwich.webp",
+    "alt": "A serving of smashed chickpea sandwich, similar to this recipe",
+    "credit": "Jennifer (Vancouver, Canada)",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toasted_tomato,_avocado,_cucumber_and_hummus_sandwich_(4815088397).jpg"
+  },
+  {
+    "recipeId": "black-bean-corn-salad",
+    "file": "black-bean-corn-salad.webp",
+    "alt": "A serving of black bean and corn salad, similar to this recipe",
+    "credit": "Daniel Sone",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corn_and_black_bean_salad.jpg"
+  },
+  {
+    "recipeId": "panzanella",
+    "file": "panzanella.webp",
+    "alt": "A serving of panzanella, similar to this recipe",
+    "credit": "Missvain",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunday_Supper_Aug_2019_-_Stierch_04.jpg"
+  },
+  {
+    "recipeId": "asian-slaw-peanut",
+    "file": "asian-slaw-peanut.webp",
+    "alt": "A serving of asian slaw with peanut dressing, similar to this recipe",
+    "credit": "T.Tseng",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_herb_slaw,_rau_ram,_shiso,_holy_basil,_peanuts,_sesame.jpg"
+  },
+  {
+    "recipeId": "smoked-salmon-bagel",
+    "file": "smoked-salmon-bagel.webp",
+    "alt": "A serving of smoked salmon and cream cheese bagel, similar to this recipe",
+    "credit": "Kristina D.C. Hoeppner",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lox-and-bagel-02.jpg"
+  },
+  {
+    "recipeId": "broodje-haring",
+    "file": "broodje-haring.webp",
+    "alt": "A serving of broodje haring, similar to this recipe",
+    "credit": "Frank C. Müller",
+    "license": "CC BY-SA 2.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fischbroetchen_01_(fcm).jpg"
+  },
+  {
+    "recipeId": "peanut-banana-wrap",
+    "file": "peanut-banana-wrap.webp",
+    "alt": "A serving of peanut butter and banana wrap, similar to this recipe",
+    "credit": "Personal Creations",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_on_a_wheat_tortilla_wrap_with_fruit_and_nut_mix_and_peanut_butter_(15093563857).jpg"
+  },
+  {
+    "recipeId": "roast-chicken-wrap",
+    "file": "roast-chicken-wrap.webp",
+    "alt": "A serving of chicken wrap with ready-roasted chicken, similar to this recipe",
+    "credit": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smoked_chicken_and_avocado_wrap.jpg"
+  },
+  {
+    "recipeId": "hutspot",
+    "file": "hutspot.webp",
+    "alt": "A serving of hutspot, similar to this recipe",
+    "credit": "Unknown (Wikimedia Commons)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutspot_in_pan.JPG"
+  },
+  {
+    "recipeId": "spitskool-sausage",
+    "file": "spitskool-sausage.webp",
+    "alt": "A serving of pointed cabbage with smoked sausage, similar to this recipe",
+    "credit": "Video13",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_and_cabbage01.jpg"
+  },
+  {
+    "recipeId": "aloo-gobi",
+    "file": "aloo-gobi.webp",
+    "alt": "A serving of aloo gobi (cauliflower and potato curry), similar to this recipe",
+    "credit": "Unknown (Wikimedia Commons)",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_gobi.jpg"
+  },
+  {
+    "recipeId": "sweet-potato-curry",
+    "file": "sweet-potato-curry.webp",
+    "alt": "A serving of sweet potato and spinach curry, similar to this recipe",
+    "credit": "pelican (Tokyo, Japan)",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet_potato_curry_(10362720945).jpg"
+  },
+  {
+    "recipeId": "minestrone",
+    "file": "minestrone.webp",
+    "alt": "A serving of minestrone, similar to this recipe",
+    "credit": "Katrin Morenz",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minestrone_soup_(1).jpg"
+  },
+  {
+    "recipeId": "pasta-alla-norma",
+    "file": "pasta-alla-norma.webp",
+    "alt": "A serving of pasta alla Norma, similar to this recipe",
+    "credit": "Muesse",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasta_Norma_Villa_Principe_di_Belmonte_Ispica_2017.jpg"
+  },
+  {
+    "recipeId": "beef-tacos",
+    "file": "beef-tacos.webp",
+    "alt": "A serving of beef tacos, similar to this recipe",
+    "credit": "Larry Miller",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg"
+  },
+  {
+    "recipeId": "leek-potato-soup",
+    "file": "leek-potato-soup.webp",
+    "alt": "A serving of leek and potato soup, similar to this recipe",
+    "credit": "Vegan Feast Catering",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_Leek_Soup_(4258747258).jpg"
+  },
+  {
+    "recipeId": "apple-crumble",
+    "file": "apple-crumble.webp",
+    "alt": "A serving of apple crumble, similar to this recipe",
+    "credit": "Jonathan Harker",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_apple_crumble_02.jpg"
+  },
+  {
+    "recipeId": "sweet-potato-fries",
+    "file": "sweet-potato-fries.webp",
+    "alt": "A serving of air-fryer sweet potato fries, similar to this recipe",
+    "credit": "Thriving Vegetarian",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_Sweet_Potato_Fries_With_Rosemary_and_Parmesan_-_8420845814.jpg"
+  }
+]

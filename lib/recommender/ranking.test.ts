@@ -57,7 +57,7 @@ describe("rank", () => {
     expect(limited.maxCents).toBe(all.maxCents);
   });
 
-  it("the example prices cover every non-staple ingredient", () => {
+  it("the store prices cover every non-staple ingredient", () => {
     for (const r of rank(base).ranked) expect(r.completion.unpriced, r.match.recipe.id).toEqual([]);
   });
 });

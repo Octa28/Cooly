@@ -15,6 +15,12 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "pasta",
@@ -62,10 +68,18 @@
       }
     ],
     "steps": [
-      "Boil the pasta in salted water for the time on the pack.",
-      "Meanwhile fry the onion in the oil over medium heat for 5 minutes, then add the garlic for 1 minute.",
-      "Add the tomatoes and a pinch of salt and simmer for 10 minutes.",
-      "Drain the pasta, stir it into the sauce and top with basil if you have it."
+      "Get ready: peel and finely chop the onion, peel and thinly slice the garlic, and open the can of tomatoes. Fill a large pan with about 2 litres of water, add 1 teaspoon of the salt, put a lid on and bring it to the boil over high heat.",
+      "Start the sauce: heat the olive oil in a frying pan or wide saucepan over medium heat. Add the onion and cook for 5 minutes, stirring now and then, until soft and see-through but not brown.",
+      "Add the garlic and stir for 1 minute, until it smells fragrant. Don't let it turn dark brown, or it tastes bitter.",
+      "Pour in the tomatoes and the rest of the salt. Rinse the can with 3 tablespoons of water and add that too. Let it bubble gently for 10–12 minutes, stirring now and then, until it is thicker and no longer watery.",
+      "While the sauce cooks, add the pasta to the boiling water. Stir once so it doesn't stick and cook for the time on the pack (usually 9–11 minutes), until soft but still a little firm in the middle.",
+      "Before draining, scoop out a cup of the pasta water. Drain the pasta in a colander.",
+      "Tip the pasta into the sauce and stir over low heat for 1 minute. If it looks dry, add a few spoons of the pasta water until the sauce coats the pasta.",
+      "Taste and add more salt if needed. Serve straight away, with torn basil on top if you have it."
+    ],
+    "tips": [
+      "Add a pinch of chili flakes with the garlic for a spicy arrabbiata.",
+      "The sauce keeps 3 days in the fridge; make a double batch."
     ],
     "featuredRank": 1,
     "source": "Cooly team",
@@ -87,6 +101,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "spaghetti",
@@ -128,11 +143,18 @@
       }
     ],
     "steps": [
-      "Boil the spaghetti in salted water for the time on the pack. Keep a cup of the water.",
-      "Fry the pancetta in a dry pan over medium heat for 5 minutes until crisp.",
-      "Beat the eggs with the parmesan and plenty of pepper.",
-      "Take the pan off the heat, add the drained pasta, then the egg mix and a splash of pasta water.",
-      "Stir quickly for 1 minute until creamy; the heat of the pasta cooks the egg."
+      "Get ready: grate the parmesan, cut the pancetta into small cubes if it isn't already, and crack the eggs into a bowl. Bring a large pan of water with 1 teaspoon of the salt to the boil.",
+      "Make the sauce base: beat the eggs with the parmesan and a generous amount of black pepper (about 1/2 teaspoon) until smooth. Leave it next to the stove.",
+      "Add the spaghetti to the boiling water and cook for the time on the pack, stirring once at the start.",
+      "Meanwhile put the pancetta in a large, cold frying pan without oil. Turn the heat to medium and fry for 5–6 minutes, stirring now and then, until golden and crisp. Turn off the heat and leave the pancetta and its fat in the pan.",
+      "Before draining, scoop out a cup of the pasta water. Drain the spaghetti and add it straight to the pan with the pancetta. Toss it in the fat.",
+      "Make sure the heat is off and wait 1 minute so the pan is warm, not sizzling. Pour in the egg mixture and 3 tablespoons of pasta water.",
+      "Stir and toss quickly for 1–2 minutes. The heat of the pasta cooks the egg into a glossy, creamy sauce. If it is too thick, add a little more pasta water; if it looks runny, keep tossing.",
+      "Serve straight away with extra pepper and parmesan. Don't put the pan back on the heat, or the eggs scramble."
+    ],
+    "tips": [
+      "Real carbonara has no cream; the creaminess comes from egg, cheese and pasta water.",
+      "Bacon lardons work instead of pancetta."
     ],
     "featuredRank": 2,
     "source": "Cooly team",
@@ -153,6 +175,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -206,11 +233,18 @@
       }
     ],
     "steps": [
-      "Cook the rice for 12 minutes and spread it out to cool (day-old rice works best).",
-      "Fry the onion, garlic and carrot in half the oil for 4 minutes over high heat.",
-      "Add the cabbage and rice and stir-fry for 4 minutes.",
-      "Stir in the ketjap and sambal.",
-      "Fry the eggs in the rest of the oil and put one on each plate of rice."
+      "Cook the rice: rinse it in a sieve, then put it in a pan with twice its volume of water and a pinch of salt. Bring to the boil, cover and cook on low heat for 12 minutes. Spread it on a plate to cool for at least 15 minutes. Cold, day-old rice fries best.",
+      "Prepare the vegetables: peel and chop the onion and garlic, peel and dice the carrot into small cubes, and cut the cabbage into thin strips.",
+      "Heat half the oil in a wok or large frying pan over high heat. Add the onion, garlic and carrot and stir-fry for 4 minutes, until the onion is soft and starts to brown at the edges.",
+      "Add the cabbage and stir-fry for 2 minutes until it softens a little.",
+      "Add the rice and break up any clumps with a spoon. Stir-fry for 4 minutes so every grain is hot and slightly toasted.",
+      "Pour the ketjap manis over the rice and add the sambal if you like it spicy. Stir well until all the rice is brown and glossy. Taste and add more ketjap or sambal.",
+      "In a second pan, heat the rest of the oil over medium-high heat and fry the eggs for 2–3 minutes, until the white is set and the edges are crisp.",
+      "Divide the rice between two plates and put a fried egg on each one."
+    ],
+    "tips": [
+      "Cooked rice should go into the fridge within an hour of cooking; eat leftovers within a day.",
+      "Add cucumber slices on the side to cool down the sambal."
     ],
     "featuredRank": 3,
     "source": "Cooly team",
@@ -231,6 +265,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -291,11 +331,18 @@
       }
     ],
     "steps": [
-      "Blend or finely chop the pepper, half the onion and the chili.",
-      "Fry the rest of the onion in the oil for 5 minutes, add the tomato paste and fry 2 minutes more.",
-      "Add the pepper mix, passata and curry powder and simmer for 10 minutes.",
-      "Stir in the rinsed rice and the stock, cover and cook on low heat for 20 minutes without stirring.",
-      "Turn off the heat and leave it covered for 5 minutes before serving."
+      "Prepare: rinse the rice in a sieve until the water runs clear. Peel the onion and cut it in half. Remove the seeds from the bell pepper and the chili (if using).",
+      "Make the pepper base: finely chop half the onion, the bell pepper and the chili, or blitz them in a blender with a splash of water if you have one. Chop the other half of the onion separately.",
+      "Heat the oil in a heavy pan over medium heat. Fry the separate chopped onion for 5 minutes until soft.",
+      "Add the tomato paste and fry it for 2 minutes, stirring all the time, until it turns a darker red. This takes away its raw taste.",
+      "Add the pepper base, the passata and the curry powder. Simmer for 10 minutes, stirring now and then, until thick and the oil starts to show at the edges.",
+      "Stir in the rice, the stock and the salt. Bring to the boil, then turn the heat as low as it goes and cover tightly with a lid.",
+      "Cook for 20 minutes without lifting the lid or stirring. The rice cooks in the steam; a slightly toasted layer at the bottom is normal and tasty.",
+      "Turn off the heat and leave it covered for 5 more minutes. Fluff the rice with a fork and serve."
+    ],
+    "tips": [
+      "If the rice is still hard after 20 minutes, add 3 tablespoons of water, cover and cook 5 minutes more.",
+      "Keeps 3 days in the fridge; reheat until steaming hot."
     ],
     "featuredRank": 4,
     "source": "Cooly team",
@@ -316,6 +363,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -388,11 +441,17 @@
       }
     ],
     "steps": [
-      "Start the rice: simmer it in twice its volume of water for 12 minutes.",
-      "Fry the onion, garlic and pepper in the oil for 5 minutes.",
-      "Add the spices and fry for 1 minute.",
-      "Add the tomatoes, beans and corn and simmer for 15 minutes, stirring now and then.",
-      "Season with salt and serve with the rice."
+      "Start the rice: rinse it, put it in a pan with twice its volume of water and a pinch of salt, bring to the boil, then cover and cook on low heat for 12 minutes. Leave it covered off the heat until the chili is ready.",
+      "Prepare: peel and chop the onion and garlic, dice the bell pepper, and drain and rinse the beans and the corn.",
+      "Heat the oil in a large pan over medium heat. Add the onion, garlic and pepper and cook for 5 minutes, stirring, until soft.",
+      "Add the cumin, paprika and chili flakes (if using) and stir for 1 minute until fragrant.",
+      "Add the tomatoes, beans and corn, plus 100 ml of water. Stir and bring to a gentle bubble.",
+      "Simmer for 15 minutes with the lid off, stirring every few minutes, until thick. Mash a few of the beans against the side of the pan to make it creamier.",
+      "Taste and season with salt. Serve the chili over the rice."
+    ],
+    "tips": [
+      "Great with grated cheese, yogurt or avocado on top.",
+      "Freezes well for up to 3 months in portions."
     ],
     "featuredRank": 5,
     "source": "Cooly team",
@@ -413,6 +472,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -456,11 +520,18 @@
       }
     ],
     "steps": [
-      "Mash the bananas with a fork and beat in the eggs.",
-      "Stir in the flour, baking powder and milk until just smooth.",
-      "Melt a little butter in a pan over medium heat and add 2 tablespoons of batter per pancake.",
-      "Cook for 2 minutes until bubbles appear, flip and cook 1 minute more.",
-      "Serve with honey if you like."
+      "Peel the bananas and mash them in a large bowl with a fork until mostly smooth; a few lumps are fine.",
+      "Crack in the eggs and beat them into the banana.",
+      "Add the flour and baking powder, then pour in the milk. Stir just until there are no dry patches. Don't over-mix, or the pancakes get tough.",
+      "Heat a frying pan over medium heat and melt a small piece of the butter in it.",
+      "Pour in 2 tablespoons of batter per pancake, leaving space between them. Cook for about 2 minutes, until bubbles appear on top and the edges look set.",
+      "Flip them with a spatula and cook 1 minute more, until golden on both sides. Keep the cooked pancakes warm on a plate under a clean towel.",
+      "Add a little butter to the pan for each new batch and repeat until the batter is used up.",
+      "Serve warm, with honey drizzled on top if you like."
+    ],
+    "tips": [
+      "Very ripe bananas with brown spots make the sweetest pancakes.",
+      "If the first pancake burns, turn the heat down a little."
     ],
     "featuredRank": 6,
     "source": "Cooly team",
@@ -481,6 +552,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -543,11 +620,17 @@
       }
     ],
     "steps": [
-      "Fry the onion in the oil over low heat for 10 minutes until soft and golden.",
-      "Add the garlic, ginger, tomato paste and spices and fry for 2 minutes.",
-      "Add the rinsed lentils and 600 ml of water.",
-      "Simmer for 20 minutes, stirring often, until thick; add water if it sticks.",
-      "Season with salt. Eat with flatbread or rice."
+      "Prepare: peel and finely chop the onions and garlic, peel and grate the ginger, and rinse the lentils in a sieve until the water runs clear.",
+      "Heat the oil in a pan over low-medium heat. Add the onions and cook slowly for 10 minutes, stirring often, until very soft and golden. This is the base of the flavour, so take your time.",
+      "Add the garlic, ginger, tomato paste, paprika, cumin and turmeric. Stir for 2 minutes until the spices smell toasty and the paste darkens.",
+      "Add the lentils and 600 ml of water. Stir well and bring to the boil.",
+      "Turn down the heat and simmer for 20 minutes, stirring every few minutes so it doesn't stick. The lentils break down into a thick stew. If it gets too thick before the lentils are soft, add a splash of water.",
+      "Season with the salt and taste. It should be rich, warm and gently spicy.",
+      "Warm the pita in a dry pan or toaster and serve it with the stew, or serve the stew with rice."
+    ],
+    "tips": [
+      "In Ethiopia it's eaten with injera, a sour flatbread; pita or rice are easier to find.",
+      "Keeps 4 days in the fridge and tastes better the next day."
     ],
     "featuredRank": 7,
     "source": "Cooly team",
@@ -568,6 +651,10 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -612,11 +699,16 @@
       }
     ],
     "steps": [
-      "Cook the rice for 12 minutes and let it cool (day-old rice works best).",
-      "Fry the kimchi in half the oil over high heat for 3 minutes.",
-      "Add the rice and soy sauce and stir-fry for 4 minutes.",
-      "Fry the eggs in the rest of the oil.",
-      "Top the rice with the eggs, spring onion and sesame seeds."
+      "Cook the rice: rinse it, cook it in twice its volume of water for 12 minutes, then spread it on a plate to cool. Leftover rice from the day before works best.",
+      "Chop the kimchi into small pieces and keep any juice. Slice the spring onions.",
+      "Heat half the oil in a wok or large frying pan over high heat. Fry the kimchi for 3 minutes until it starts to caramelise at the edges.",
+      "Add the rice, the kimchi juice and the soy sauce. Stir-fry for 4 minutes, breaking up any clumps, until the rice is hot and evenly red.",
+      "In another pan, fry the eggs in the rest of the oil over medium-high heat for 2–3 minutes, until the whites are set but the yolks are still runny.",
+      "Divide the rice between two bowls, put an egg on each and scatter over the spring onions and sesame seeds."
+    ],
+    "tips": [
+      "Older, sourer kimchi gives the best flavour.",
+      "Classic kimchi contains fish sauce; use vegan kimchi if you don't eat fish."
     ],
     "featuredRank": 8,
     "source": "Cooly team",
@@ -638,6 +730,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "potato",
@@ -678,11 +771,17 @@
       }
     ],
     "steps": [
-      "Boil the potatoes in salted water for 15 minutes.",
-      "Put the kale on top of the potatoes for the last 5 minutes, with the lid on.",
-      "Heat the sausage in a small pan of hot (not boiling) water for 10 minutes.",
-      "Drain the potatoes and kale and mash them with the milk, butter, salt and pepper.",
-      "Slice the sausage and serve it on the stamppot."
+      "Peel the potatoes and cut them into even chunks of about 4 cm. Wash the kale and remove any thick stalks.",
+      "Put the potatoes in a large pan, just cover them with water, add 1 teaspoon of the salt and bring to the boil. Cook for 15 minutes.",
+      "Put the kale on top of the potatoes for the last 5 minutes, put the lid on and let it steam.",
+      "Meanwhile heat the smoked sausage: put it in a pan of hot water that is just below boiling and leave it for 10 minutes. Don't let it boil, or the skin bursts.",
+      "Check the potatoes with a knife: it should slide in easily. Drain the potatoes and kale well in a colander.",
+      "Put them back in the pan and mash them with a potato masher or a fork. Add the butter and the milk a little at a time, and keep mashing until smooth but still with bits of kale.",
+      "Season with the rest of the salt and the pepper. Slice the sausage and serve it on top of the stamppot."
+    ],
+    "tips": [
+      "Make a well in the middle of the stamppot and fill it with gravy, the Dutch way.",
+      "A vegetarian smoked sausage works just as well."
     ],
     "featuredRank": 9,
     "source": "Cooly team",
@@ -704,6 +803,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-thigh",
@@ -768,11 +868,18 @@
       }
     ],
     "steps": [
-      "Fry the onion and garlic in the oil for 4 minutes, then add the spices for 1 minute.",
-      "Add the chicken and brown it for 5 minutes.",
-      "Add the potatoes and 400 ml of water and simmer for 20 minutes.",
-      "Add the beans and cook 8 minutes more, until the potatoes are soft and the sauce is thick.",
-      "Warm the wraps in a dry pan and fill them with the curry. Shop-bought roti works too."
+      "Prepare: peel and chop the onion and garlic. Peel the potatoes and cut them into 3 cm chunks. Cut the chicken into bite-size pieces. Trim the green beans and cut them into 3 cm lengths.",
+      "Heat the oil in a large pan over medium heat. Fry the onion and garlic for 4 minutes until soft.",
+      "Add the curry powder and cumin and stir for 1 minute until fragrant.",
+      "Add the chicken and fry for 5 minutes, turning the pieces, until they are coloured on all sides.",
+      "Add the potatoes, the salt and 400 ml of water. Bring to the boil, then cover and simmer for 20 minutes, stirring now and then.",
+      "Add the green beans and cook 8 minutes more with the lid off, until the potatoes are soft, the beans are tender and the sauce is thick. Cut a piece of chicken in half to check there is no pink inside.",
+      "Warm the wraps one by one in a dry frying pan for 20 seconds per side.",
+      "Spoon the curry into the middle of each wrap, fold in the sides and roll up, or tear pieces of wrap and scoop up the curry."
+    ],
+    "tips": [
+      "Many Surinamese takeaways in the Netherlands sell fresh roti pancakes; they're even better than wraps.",
+      "Add a hard-boiled egg to the curry for a classic roti kip."
     ],
     "featuredRank": 10,
     "source": "Cooly team",
@@ -793,6 +900,12 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -825,8 +938,14 @@
       }
     ],
     "steps": [
-      "Put everything in the blender.",
-      "Blend for 1 minute until smooth and pour into two glasses."
+      "Peel the bananas and break them into pieces. For a cold, thick smoothie, use bananas you froze in pieces the day before.",
+      "Put the banana, peanut butter, oats and cinnamon in the blender.",
+      "Pour in the oat drink. Put the lid on firmly.",
+      "Blend on high for about 1 minute until completely smooth, with no bits of oats left.",
+      "Taste and blend again with a splash more oat drink if it's too thick. Pour into two glasses and drink straight away."
+    ],
+    "tips": [
+      "Add a spoon of cocoa powder for a chocolate version."
     ],
     "featuredRank": 11,
     "source": "Cooly team",
@@ -848,6 +967,11 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -877,8 +1001,14 @@
       }
     ],
     "steps": [
-      "Put the mango, yogurt, milk and honey in the blender.",
-      "Blend for 1 minute until smooth. Add a little milk if it's too thick."
+      "Take the mango out of the freezer 5 minutes before you start so it blends more easily.",
+      "Put the mango, yogurt, milk and honey in the blender, with a pinch of cinnamon if you like.",
+      "Blend on high for about 1 minute until smooth and frothy.",
+      "Taste: add more honey if your mango is sour, or a splash of milk if it's too thick to pour.",
+      "Pour into two glasses and drink straight away."
+    ],
+    "tips": [
+      "A pinch of ground cardamom makes it taste like the lassi in Indian restaurants."
     ],
     "featuredRank": 12,
     "source": "Cooly team",
@@ -899,6 +1029,12 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -947,9 +1083,16 @@
       }
     ],
     "steps": [
-      "Put the vegetables, garlic and bread in the blender.",
-      "Add the oil, vinegar, salt and 100 ml of cold water and blend for 2 minutes until smooth.",
-      "Chill for at least 30 minutes if you have time, then serve cold."
+      "Wash the tomatoes, cucumber and bell pepper. Cut out the tomato stalks, peel the cucumber if the skin is thick, and remove the seeds from the pepper. Cut everything into rough chunks.",
+      "Peel the garlic clove. If using bread, tear off the crust and soak the bread in a little water for 1 minute, then squeeze it out.",
+      "Put the vegetables, garlic and bread in the blender. Add the olive oil, vinegar, salt and 100 ml of cold water.",
+      "Blend on high for 2 minutes until very smooth. Blend in two batches if your blender is small.",
+      "Taste and add more salt or vinegar if needed. It should taste fresh and slightly tangy.",
+      "Chill in the fridge for at least 30 minutes. Stir before serving in bowls or glasses."
+    ],
+    "tips": [
+      "Drizzle with a little olive oil and add diced cucumber on top.",
+      "Keeps 2 days in a closed jar in the fridge."
     ],
     "featuredRank": 13,
     "source": "Cooly team",
@@ -970,6 +1113,11 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1011,8 +1159,15 @@
       }
     ],
     "steps": [
-      "Blend the cucumber, yogurt, garlic, parsley, salt and 150 ml of cold water for 30 seconds.",
-      "Pour into bowls, drizzle with the oil and sprinkle the walnuts on top."
+      "Wash the cucumber and cut it into chunks. Peel the garlic. Pick the parsley leaves from the stalks.",
+      "Put the cucumber, yogurt, garlic, parsley and salt in the blender. Add 150 ml of cold water.",
+      "Blend for about 30 seconds. Traditional tarator still has small bits of cucumber, so don't blend it completely smooth.",
+      "Taste and add more salt or water: it should be like a thin, cold soup.",
+      "Chop the walnuts roughly, if using.",
+      "Pour into bowls, drizzle with the olive oil and sprinkle the walnuts on top. Serve cold, best on a warm day."
+    ],
+    "tips": [
+      "Fresh dill is traditional in Bulgaria; use it instead of parsley if you find it."
     ],
     "featuredRank": 14,
     "source": "Cooly team",
@@ -1034,6 +1189,12 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1092,9 +1253,16 @@
       }
     ],
     "steps": [
-      "Blend the chickpeas, tahini, lemon juice, garlic, cumin, salt and 3 tablespoons of the chickpea liquid for 2 minutes.",
-      "Spoon it into a bowl and drizzle with the oil.",
-      "Serve with the vegetable sticks and pita."
+      "Open the can of chickpeas and drain them over a cup so you keep the liquid.",
+      "Squeeze the lemon. Peel the garlic clove.",
+      "Put the chickpeas, tahini, lemon juice, garlic, cumin and salt in the blender. Add 3 tablespoons of the chickpea liquid.",
+      "Blend for 2 minutes, stopping once or twice to scrape down the sides, until very smooth. Add another spoon of liquid if it's too thick.",
+      "Taste and adjust with more salt or lemon. Spoon into a bowl, make a swirl with the back of the spoon and drizzle with the olive oil.",
+      "Peel the carrots and cut the carrots and cucumber into sticks. Warm the pita in a dry pan or toaster and cut it into strips.",
+      "Serve the hummus with the vegetable sticks and pita for dipping."
+    ],
+    "tips": [
+      "Keeps 4 days in a closed box in the fridge: good for lunches all week."
     ],
     "featuredRank": 15,
     "source": "Cooly team",
@@ -1115,6 +1283,12 @@
     "mainEquipment": "blender",
     "equipment": [
       "blender"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1165,9 +1339,15 @@
       }
     ],
     "steps": [
-      "Put everything except the pita in the blender.",
-      "Blend in short bursts for about 1 minute; it should stay a little rough.",
-      "Serve with pita or vegetables."
+      "Wash the peppers, remove the seeds and cut them into chunks. For a smokier taste, roast them first in a hot oven or under the grill until charred, then peel.",
+      "Peel the garlic clove.",
+      "Put the peppers, walnuts, tomato paste, garlic, lemon juice, paprika, olive oil and salt in the blender.",
+      "Blend in short bursts for about 1 minute, scraping down the sides once. It should be thick and a little rough, not completely smooth.",
+      "Taste and add more salt or lemon. Spoon into a bowl.",
+      "Serve with pita, warmed in a dry pan, or with vegetable sticks."
+    ],
+    "tips": [
+      "A jar of roasted red peppers (drained) makes it even quicker and smokier."
     ],
     "featuredRank": 16,
     "source": "Cooly team",
@@ -1189,6 +1369,11 @@
     "equipment": [
       "blender",
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1235,9 +1420,17 @@
       }
     ],
     "steps": [
-      "Boil the pasta in salted water; add the beans for the last 5 minutes.",
-      "Blend the basil, parmesan, walnuts, garlic, oil and a pinch of salt with 2 tablespoons of pasta water for 30 seconds.",
-      "Drain the pasta and beans and stir in the pesto."
+      "Bring a large pan of water with 1 teaspoon of the salt to the boil. Trim the green beans and cut them in half.",
+      "Add the pasta to the boiling water and cook for the time on the pack. Add the green beans for the last 5 minutes.",
+      "While the pasta cooks, make the pesto: put the basil (leaves and soft stalks), grated parmesan, walnuts, peeled garlic, olive oil and a pinch of salt in the blender.",
+      "Add 2 tablespoons of the hot pasta water and blend for 30 seconds until you have a rough green paste. Scrape down the sides and blend again if needed.",
+      "Scoop out a cup of pasta water, then drain the pasta and beans.",
+      "Put them back in the pan off the heat, add the pesto and stir well. Add a little pasta water to make it glossy.",
+      "Taste, add salt if needed and serve straight away."
+    ],
+    "tips": [
+      "Pine nuts are traditional, but walnuts are cheaper and taste great.",
+      "Leftover pesto keeps 3 days in the fridge, covered with a thin layer of oil."
     ],
     "featuredRank": 17,
     "source": "Cooly team",
@@ -1260,6 +1453,12 @@
     "equipment": [
       "blender",
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1317,11 +1516,18 @@
       }
     ],
     "steps": [
-      "Fry the onion and carrot in the oil for 5 minutes.",
-      "Add the tomato paste and spices and fry for 1 minute.",
-      "Add the rinsed lentils and the stock and simmer for 20 minutes.",
-      "Let it cool for 5 minutes, then blend until smooth. Season with salt.",
-      "Serve with a squeeze of lemon."
+      "Prepare: peel and chop the onion, peel and chop the carrot, and rinse the lentils in a sieve.",
+      "Heat the oil in a large pan over medium heat. Cook the onion and carrot for 5 minutes until soft.",
+      "Add the tomato paste, cumin and paprika and stir for 1 minute.",
+      "Add the lentils and the stock. Bring to the boil, then lower the heat and simmer for 20 minutes, stirring now and then, until the lentils are completely soft.",
+      "Turn off the heat and let the soup cool for 5 minutes. Hot liquid expands in a blender, so this matters.",
+      "Pour the soup into the blender, filling it no more than halfway. Hold the lid down with a towel and blend until smooth. Do it in batches if needed.",
+      "Pour it back into the pan, reheat gently and season with the salt.",
+      "Serve with lemon wedges to squeeze over: the lemon makes the flavours pop."
+    ],
+    "tips": [
+      "In Turkey this soup (mercimek çorbası) is served with chili flakes fried in butter on top.",
+      "Keeps 4 days in the fridge and freezes well."
     ],
     "featuredRank": 18,
     "source": "Cooly team",
@@ -1343,6 +1549,12 @@
     "equipment": [
       "blender",
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1385,9 +1597,15 @@
       }
     ],
     "steps": [
-      "Fry the onion in the oil for 5 minutes, then add the ginger for 1 minute.",
-      "Add the carrots and stock and simmer for 15 minutes until soft.",
-      "Let it cool for 5 minutes, add the coconut milk and blend until smooth. Season with salt."
+      "Prepare: peel and chop the onion, peel the carrots and slice them into rounds, and peel and grate the ginger.",
+      "Heat the oil in a large pan over medium heat. Cook the onion for 5 minutes until soft, then add the ginger and stir for 1 minute.",
+      "Add the carrots and the stock. Bring to the boil, then simmer with the lid on for 15 minutes, until the carrots are soft enough to crush with a spoon.",
+      "Turn off the heat and let the soup cool for 5 minutes. Stir in the coconut milk.",
+      "Blend the soup until completely smooth, filling the blender no more than halfway and holding the lid down with a towel.",
+      "Pour back into the pan, reheat gently and season with the salt. Serve hot."
+    ],
+    "tips": [
+      "Keep a spoon of coconut milk aside to swirl on top before serving."
     ],
     "featuredRank": 19,
     "source": "Cooly team",
@@ -1409,6 +1627,11 @@
     "equipment": [
       "blender",
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1437,9 +1660,16 @@
       }
     ],
     "steps": [
-      "Melt the chocolate in the microwave in 20-second bursts, stirring in between.",
-      "Blend the tofu, melted chocolate and honey for 1 minute until smooth.",
-      "Spoon into 4 glasses and chill for 1 hour. Dust with cocoa powder."
+      "Break the chocolate into pieces and put it in a microwave-safe bowl.",
+      "Microwave the chocolate in 20-second bursts, stirring after each one, until just melted and smooth (usually 1–1.5 minutes). Don't overheat it, or it turns grainy.",
+      "Drain any liquid from the silken tofu.",
+      "Put the tofu, melted chocolate and honey in the blender. Blend for 1 minute until completely smooth and glossy, scraping down the sides once.",
+      "Spoon the mousse into 4 small glasses or cups.",
+      "Chill in the fridge for at least 1 hour until set. Dust with cocoa powder just before serving."
+    ],
+    "tips": [
+      "Use sugar or another sweetener instead of honey to make it vegan.",
+      "Nobody will guess it's tofu."
     ],
     "featuredRank": 20,
     "source": "Cooly team",
@@ -1460,6 +1690,10 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1512,9 +1746,16 @@
       }
     ],
     "steps": [
-      "Put the couscous and frozen peas in a bowl and pour over 200 ml of boiling stock (stock cube and kettle water).",
-      "Cover with a plate and wait 5 minutes.",
-      "Fluff it with a fork and stir in the tuna, lemon, oil, parsley, salt and pepper."
+      "Boil the kettle. Make 200 ml of stock by dissolving a stock cube (or part of one) in 200 ml of the boiling water in a jug.",
+      "Put the couscous and the frozen peas in a large heatproof bowl.",
+      "Pour the hot stock over them, stir once and cover the bowl tightly with a plate or a lid.",
+      "Leave it for 5 minutes. The couscous soaks up all the liquid and the peas thaw and warm through.",
+      "Meanwhile drain the tuna, grate the zest of the lemon (only the yellow part) and squeeze its juice. Chop the parsley if using.",
+      "Fluff the couscous with a fork to separate the grains.",
+      "Stir in the tuna, lemon zest and juice, olive oil, parsley, salt and pepper. Taste and add more lemon or salt. Eat warm or cold."
+    ],
+    "tips": [
+      "Keeps 2 days in the fridge: good as a packed lunch."
     ],
     "featuredRank": 21,
     "source": "Cooly team",
@@ -1535,6 +1776,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1590,9 +1837,17 @@
       }
     ],
     "steps": [
-      "Pour 150 ml of boiling water over the bulgur, cover and wait 10 minutes.",
-      "Drain off any water that's left and let it cool a little.",
-      "Mix in the herbs, vegetables, lemon juice, oil and salt."
+      "Boil the kettle. Put the bulgur in a heatproof bowl and pour over 150 ml of boiling water. Cover with a plate and leave for 10 minutes.",
+      "Meanwhile wash the herbs and dry them well with a clean towel. Pick the leaves and chop the parsley and mint very finely.",
+      "Dice the tomatoes and cucumber into small cubes and slice the spring onions thinly.",
+      "Squeeze the lemon juice into a small bowl and whisk it with the olive oil and salt.",
+      "Check the bulgur: it should be soft and the water absorbed. Drain off any water that's left and let it cool for a few minutes.",
+      "Mix the bulgur, herbs, vegetables and dressing together. Taste and add more lemon or salt.",
+      "Serve straight away, or chill for 30 minutes so the flavours mix."
+    ],
+    "tips": [
+      "In Lebanon tabbouleh is mostly parsley with a little bulgur, not the other way round.",
+      "Eat it within 2 days; the herbs go soft after that."
     ],
     "featuredRank": 22,
     "source": "Cooly team",
@@ -1613,6 +1868,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1671,10 +1932,18 @@
       }
     ],
     "steps": [
-      "Pour boiling water over the noodles, wait 4 minutes and drain them under cold water.",
-      "Dip one rice paper in warm water for 10 seconds and lay it flat.",
-      "Put lettuce, noodles, tofu, vegetables and mint on it, fold in the sides and roll it up tight. Repeat.",
-      "Stir the peanut butter, soy sauce, lime juice and 2 tablespoons of hot water into a dip."
+      "Boil the kettle. Put the rice noodles in a bowl, cover them with boiling water and leave for 4 minutes. Drain and rinse them under cold water so they don't stick.",
+      "Prepare the fillings: cut the tofu into thin strips, peel the carrot, cut the carrot and cucumber into thin sticks, and wash the lettuce and mint. Put everything in separate piles.",
+      "Make the dip: stir the peanut butter, soy sauce, lime juice and 2 tablespoons of hot water until smooth. Set aside.",
+      "Fill a wide bowl or plate with warm water. Dip one rice paper in it for about 10 seconds, until just soft, and lay it flat on a damp clean towel or a plate.",
+      "On the lower third of the sheet, place a lettuce leaf, a small bunch of noodles, a few tofu strips, some carrot and cucumber sticks and a couple of mint leaves.",
+      "Fold the bottom edge over the filling, fold in both sides, then roll it up tightly away from you. The paper sticks to itself.",
+      "Repeat with the rest of the rice paper. Keep the finished rolls under a damp towel so they don't dry out.",
+      "Serve with the peanut dip."
+    ],
+    "tips": [
+      "Don't soak the rice paper too long; it keeps softening while you fill it.",
+      "Brown the tofu in a pan first for extra flavour, if you have a stove."
     ],
     "featuredRank": 23,
     "source": "Cooly team",
@@ -1695,6 +1964,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1755,10 +2030,16 @@
       }
     ],
     "steps": [
-      "Pour boiling water over the noodles and wait 5 minutes.",
-      "Stir the peanut butter, soy sauce, lime juice, garlic and 4 tablespoons of hot water into a smooth sauce.",
-      "Drain the noodles and toss them with the sauce and vegetables.",
-      "Top with peanuts and chili flakes."
+      "Boil the kettle. Put the rice noodles in a large bowl, cover them with boiling water and leave for 5 minutes, stirring once to separate them.",
+      "Meanwhile make the sauce: in a small bowl, stir the peanut butter, soy sauce, lime juice and grated garlic with 4 tablespoons of hot water from the kettle until smooth and creamy.",
+      "Peel and grate the carrot, cut the cucumber into thin sticks and slice the spring onions.",
+      "Drain the noodles well in a colander.",
+      "Put the noodles back in the bowl, pour over the sauce and toss until every noodle is coated. Add a splash more hot water if it's too thick.",
+      "Add the carrot, cucumber and spring onion and toss again.",
+      "Divide between two bowls and top with chopped peanuts and chili flakes if you like."
+    ],
+    "tips": [
+      "Eat it warm or as a cold noodle salad the next day."
     ],
     "featuredRank": 24,
     "source": "Cooly team",
@@ -1779,6 +2060,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1815,9 +2102,15 @@
       }
     ],
     "steps": [
-      "Put the noodles, tofu and spinach in a large bowl.",
-      "Pour over 400 ml of boiling water, add the seasoning from the pack and cover with a plate for 4 minutes.",
-      "Stir in the soy sauce and top with spring onion and chili."
+      "Boil the kettle with at least 500 ml of water.",
+      "Cut the tofu into small cubes and slice the spring onion.",
+      "Put the noodle block, the tofu and the spinach in a large heatproof bowl. Sprinkle over the seasoning from the pack.",
+      "Pour over 400 ml of boiling water so everything is covered. Cover the bowl with a plate.",
+      "Wait 4 minutes, until the noodles are soft and the spinach has wilted.",
+      "Stir well to break up the noodles, then add the soy sauce. Top with the spring onion and chili flakes if you like."
+    ],
+    "tips": [
+      "Use half the seasoning sachet to cut the salt; the soy sauce adds flavour."
     ],
     "featuredRank": 25,
     "source": "Cooly team",
@@ -1838,6 +2131,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1869,9 +2168,15 @@
       }
     ],
     "steps": [
-      "Stir the miso into 100 ml of hot (not boiling) water in each bowl until it dissolves.",
-      "Add the tofu and spinach and top up each bowl with 300 ml of hot water.",
-      "Wait 2 minutes and sprinkle with spring onion. Eat with rice if you have some."
+      "Boil the kettle, then let it stand for 2 minutes. Miso tastes best and keeps its goodness in water that is hot but not boiling.",
+      "Cut the tofu into small cubes and slice the spring onions.",
+      "Put half the miso paste in each bowl. Add about 100 ml of the hot water to each and stir until the miso has dissolved with no lumps.",
+      "Add the tofu and spinach to the bowls.",
+      "Top up each bowl with 300 ml of hot water and stir.",
+      "Wait 2 minutes so the spinach softens and the tofu warms through. Sprinkle with spring onion and serve, with rice on the side if you have some."
+    ],
+    "tips": [
+      "Add a pinch of dried seaweed (wakame) for a more traditional soup."
     ],
     "featuredRank": 26,
     "source": "Cooly team",
@@ -1894,6 +2199,11 @@
     "equipment": [
       "kettle"
     ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "instant-polenta",
@@ -1901,10 +2211,13 @@
         "optional": false
       },
       {
-        "id": "cheese",
+        "id": "feta",
         "quantity": 100,
         "optional": false,
-        "prep": "crumbled"
+        "prep": "crumbled",
+        "substitutes": [
+          "cheese"
+        ]
       },
       {
         "id": "sour-cream",
@@ -1928,9 +2241,17 @@
       }
     ],
     "steps": [
-      "Pour 600 ml of boiling water into a bowl and whisk in the polenta and salt little by little.",
-      "Cover and wait 3 minutes, then stir in the butter.",
-      "Serve with the cheese and sour cream on top."
+      "Boil 600 ml of water in the kettle.",
+      "Pour the boiling water into a large heatproof bowl and add the salt.",
+      "Pour in the polenta in a thin stream while whisking or stirring fast with a fork, so it doesn't form lumps.",
+      "Cover the bowl with a plate and leave it for 3 minutes. It thickens into a soft porridge.",
+      "Stir in the butter until it melts.",
+      "Crumble the cheese. Spoon the mămăligă onto plates and top with the cheese and a big spoon of sour cream.",
+      "If you like, add a fried or boiled egg on top for a more filling meal."
+    ],
+    "tips": [
+      "Traditional Romanian mămăligă is cooked from cornmeal for 20 minutes; instant polenta needs only boiling water.",
+      "Feta or Romanian telemea both work."
     ],
     "featuredRank": 27,
     "source": "Cooly team",
@@ -1951,6 +2272,11 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -1982,9 +2308,15 @@
       }
     ],
     "steps": [
-      "Put the oats in a bowl and pour over 200 ml of boiling water.",
-      "Cover and wait 5 minutes, then stir in the apple and cinnamon.",
-      "Top with honey and walnuts if you like."
+      "Boil the kettle with at least 250 ml of water.",
+      "Put the oats in a heatproof bowl and pour over 200 ml of boiling water. Stir.",
+      "Cover the bowl with a plate and leave for 5 minutes, until the oats are soft and creamy.",
+      "Meanwhile wash the apple and grate it on the coarse side of a grater, skin and all, stopping at the core.",
+      "Stir the apple and cinnamon into the oats. Add a splash more hot water if it's too thick.",
+      "Top with honey and chopped walnuts if you like."
+    ],
+    "tips": [
+      "Use hot oat drink instead of water for a creamier porridge."
     ],
     "featuredRank": 28,
     "source": "Cooly team",
@@ -2005,6 +2337,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2074,9 +2412,16 @@
       }
     ],
     "steps": [
-      "Pour boiling water over the noodles, wait 5 minutes and rinse them in cold water.",
-      "Stir the lime juice, soy sauce and sugar together.",
-      "Toss the noodles with the tofu, vegetables, herbs and dressing, and top with peanuts."
+      "Boil the kettle. Put the glass noodles in a bowl, cover them with boiling water and leave for 5 minutes, until soft and see-through.",
+      "Drain the noodles and rinse them under cold water. Cut them a few times with scissors so they're easier to eat.",
+      "Make the dressing: squeeze the limes and stir the juice with the soy sauce and sugar until the sugar dissolves.",
+      "Cut the tofu into thin strips, cut the cucumber into thin sticks, peel and grate the carrot and slice the red onion very thinly. Chop the chili and coriander if using.",
+      "Put the noodles, tofu and vegetables in a large bowl, pour over the dressing and toss well.",
+      "Taste: it should be sour, salty and a little sweet. Add more lime or soy sauce if needed.",
+      "Top with the chopped peanuts and serve."
+    ],
+    "tips": [
+      "Peeled cooked prawns are a classic swap for the tofu (then it isn't vegan)."
     ],
     "featuredRank": 29,
     "source": "Cooly team",
@@ -2098,6 +2443,12 @@
     "mainEquipment": "kettle",
     "equipment": [
       "kettle"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2160,9 +2511,16 @@
       }
     ],
     "steps": [
-      "Mix the couscous, spices and raisins in a bowl.",
-      "Pour over 200 ml of boiling stock, cover and wait 5 minutes.",
-      "Fluff with a fork and stir in the chickpeas, lemon juice, oil, harissa and parsley."
+      "Boil the kettle and make 200 ml of stock with a stock cube.",
+      "Put the couscous, cumin, cinnamon and raisins in a large heatproof bowl and stir.",
+      "Pour the hot stock over the couscous, stir once and cover with a plate. Leave for 5 minutes.",
+      "Meanwhile drain and rinse the chickpeas, squeeze the lemon and chop the parsley.",
+      "Fluff the couscous with a fork to separate the grains.",
+      "Stir in the chickpeas, lemon juice, olive oil, parsley and harissa (if using). Season with salt.",
+      "Taste and adjust, then serve warm or cold."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge; good for meal prep."
     ],
     "featuredRank": 30,
     "source": "Cooly team",
@@ -2183,6 +2541,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2219,9 +2582,15 @@
       }
     ],
     "steps": [
-      "Beat the eggs and milk in a large greased mug.",
-      "Stir in the spinach, cheese, salt and pepper.",
-      "Microwave for 1 minute, stir, then 30 to 60 seconds more until set. Careful: the mug gets hot."
+      "Use a large microwave-safe mug (at least 350 ml), because the egg puffs up.",
+      "Crack the eggs into the mug, add the milk and beat with a fork until smooth.",
+      "Chop the spinach and grate the cheese. Stir them into the eggs with the salt and pepper.",
+      "Microwave on full power for 1 minute.",
+      "Take the mug out (use a cloth: it's hot), stir gently and microwave again for 30–60 seconds, until the egg is puffed and set in the middle.",
+      "Let it rest for 30 seconds, then eat it straight from the mug or slide it onto a slice of bread."
+    ],
+    "tips": [
+      "Microwaves differ: check after 30 seconds the first time you make it."
     ],
     "featuredRank": 31,
     "source": "Cooly team",
@@ -2242,6 +2611,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2276,10 +2650,16 @@
       }
     ],
     "steps": [
-      "Prick the potatoes all over with a fork.",
-      "Microwave them for 5 minutes, turn them over and microwave 4 to 6 minutes more until soft.",
-      "Heat the beans in a covered bowl for 2 minutes, stirring halfway.",
-      "Cut the potatoes open, add butter and salt, then the beans and cheese."
+      "Wash the potatoes and dry them. Prick them all over with a fork, about 8 times each, so steam can escape.",
+      "Put them on a microwave-safe plate and microwave on full power for 5 minutes.",
+      "Turn them over and microwave for another 4–6 minutes. They're done when a knife slides easily into the middle.",
+      "Let them rest for 2 minutes while you heat the beans: put them in a covered microwave-safe bowl and heat for 2 minutes, stirring halfway.",
+      "Grate the cheese on the coarse side of a grater.",
+      "Cut a cross in the top of each potato and squeeze the sides to open it. Add butter and a pinch of salt.",
+      "Spoon over the hot beans and top with the cheese, which melts on the hot beans."
+    ],
+    "tips": [
+      "For crisp skin, finish the potatoes in an oven or air fryer at 200 °C for 10 minutes."
     ],
     "featuredRank": 32,
     "source": "Cooly team",
@@ -2300,6 +2680,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2333,9 +2718,15 @@
       }
     ],
     "steps": [
-      "Put the macaroni, a pinch of salt and 200 ml of water in a large bowl.",
-      "Microwave for 2 minutes at a time, stirring each time, for about 6 to 8 minutes until soft and the water is gone.",
-      "Stir in the milk and cheese and microwave 30 seconds more. Season with pepper."
+      "Put the macaroni, a pinch of the salt and 200 ml of water in a large microwave-safe bowl. Use a big bowl: pasta water bubbles up.",
+      "Microwave on full power for 2 minutes, then stir.",
+      "Keep microwaving in 2-minute steps, stirring each time, for about 6–8 minutes in total, until the pasta is soft and nearly all the water has gone. Add a splash of water if it dries out before the pasta is soft.",
+      "Grate the cheese while the pasta cooks.",
+      "Stir in the milk and cheese.",
+      "Microwave for 30 seconds more and stir until creamy. Season with pepper and serve."
+    ],
+    "tips": [
+      "A pinch of paprika or mustard powder makes it taste richer."
     ],
     "featuredRank": 33,
     "source": "Cooly team",
@@ -2356,6 +2747,12 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2419,10 +2816,17 @@
       }
     ],
     "steps": [
-      "Microwave the onion, garlic, ginger and oil in a large covered bowl for 3 minutes.",
-      "Stir in the curry powder, tomatoes, coconut milk and chickpeas.",
-      "Microwave covered for 8 minutes, stirring halfway, then stir in the spinach and heat 1 minute more.",
-      "Heat the rice as the pack says and serve it with the curry."
+      "Prepare: peel and finely chop the onion, peel and grate the garlic and ginger, and drain and rinse the chickpeas.",
+      "Put the onion, garlic, ginger and oil in a large microwave-safe bowl. Cover with a plate and microwave for 3 minutes, until soft.",
+      "Stir in the curry powder, then the tomatoes, coconut milk, chickpeas and salt.",
+      "Cover again (leave a small gap for steam) and microwave for 8 minutes, stirring halfway.",
+      "Stir in the spinach and microwave for 1 minute more, until it wilts.",
+      "Heat the rice pouches as the pack says, usually 2 minutes.",
+      "Taste the curry, add more salt if needed and serve it with the rice."
+    ],
+    "tips": [
+      "Can also be cooked in a pan on the stove: fry the onion, then simmer everything for 15 minutes.",
+      "Keeps 3 days in the fridge."
     ],
     "featuredRank": 34,
     "source": "Cooly team",
@@ -2443,6 +2847,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2496,10 +2905,15 @@
       }
     ],
     "steps": [
-      "Mash half the beans with the spices and salt, then stir in the rest.",
-      "Microwave them in a covered bowl for 2 minutes.",
-      "Wrap the tortillas in a damp paper towel and microwave for 30 seconds.",
-      "Fill the tortillas with beans, salsa, avocado and cheese, and squeeze over some lime."
+      "Drain and rinse the beans. Put them in a microwave-safe bowl.",
+      "Mash about half of them with a fork, then stir in the cumin, paprika and salt.",
+      "Cover the bowl and microwave for 2 minutes, stirring halfway, until hot.",
+      "Cut the avocado in half, remove the stone and slice the flesh. Cut the lime into wedges. Grate the cheese if using.",
+      "Wrap the tortillas in a damp paper towel and microwave for 30 seconds, so they're warm and soft.",
+      "Fill each tortilla with beans, salsa, avocado and cheese. Squeeze over some lime, fold and eat."
+    ],
+    "tips": [
+      "Leave out the cheese to make it vegan."
     ],
     "featuredRank": 35,
     "source": "Cooly team",
@@ -2520,6 +2934,12 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2568,9 +2988,16 @@
       }
     ],
     "steps": [
-      "Prick the sweet potatoes and microwave them for 8 to 10 minutes, turning halfway, until soft.",
-      "Mix the beans, corn, cumin and salt and microwave for 2 minutes.",
-      "Split the potatoes open and fill them with the beans, salsa, lime juice and coriander."
+      "Wash the sweet potatoes and prick them all over with a fork.",
+      "Microwave them on a plate for 5 minutes, turn them over and microwave another 3–5 minutes, until a knife slides easily into the middle.",
+      "Meanwhile drain and rinse the beans and corn. Mix them in a bowl with the cumin and salt.",
+      "When the potatoes are done, cover the bowl of beans and microwave for 2 minutes.",
+      "Squeeze the lime and chop the coriander if using.",
+      "Cut the potatoes open lengthways and squash the insides a little with a fork.",
+      "Fill them with the beans and corn, spoon over the salsa, squeeze over the lime and scatter with coriander."
+    ],
+    "tips": [
+      "A spoon of yogurt on top is nice if you're not vegan."
     ],
     "featuredRank": 36,
     "source": "Cooly team",
@@ -2591,6 +3018,10 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2634,10 +3065,16 @@
       }
     ],
     "steps": [
-      "Put the salmon and broccoli in a microwave dish, scatter over the ginger and pour on the soy sauce and 2 tablespoons of water.",
-      "Cover loosely and microwave for 4 to 5 minutes until the fish flakes easily.",
-      "Heat the rice as the pack says.",
-      "Serve with the spring onion and sesame seeds on top."
+      "Peel the ginger and cut it into very thin sticks. Slice the spring onions. Cut the broccoli into small florets.",
+      "Put the salmon fillets in a microwave-safe dish with the broccoli around them.",
+      "Scatter the ginger over the fish. Pour over the soy sauce and 2 tablespoons of water.",
+      "Cover the dish loosely with a plate or microwave lid, leaving a small gap for steam.",
+      "Microwave on full power for 4–5 minutes. The salmon is done when it is pale pink all the way through and flakes easily with a fork.",
+      "Let it stand for 1 minute while you heat the rice pouches as the pack says.",
+      "Serve the salmon and broccoli on the rice, spoon over the juices from the dish and sprinkle with spring onion and sesame seeds."
+    ],
+    "tips": [
+      "Thick fillets may need an extra minute; thin ones less."
     ],
     "featuredRank": 37,
     "source": "Cooly team",
@@ -2658,6 +3095,10 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2694,10 +3135,18 @@
       }
     ],
     "steps": [
-      "Put the rice and 300 ml of water in a large covered bowl and microwave for 5 minutes on full power, then 10 minutes at half power.",
-      "Leave it covered for 5 minutes and let it cool until you can handle it.",
-      "Mix the tuna, mayonnaise and soy sauce.",
-      "With wet, salted hands, flatten a handful of rice, put a spoon of tuna in the middle and shape it into a ball or triangle."
+      "Put the rice in a sieve and rinse it under cold water, swirling it with your hand, until the water runs almost clear.",
+      "Put the rice and 300 ml of water in a large microwave-safe bowl with a lid (or cover with a plate, leaving a small gap).",
+      "Microwave on full power for 5 minutes, then on half power (50%) for 10 minutes.",
+      "Leave it covered for 5 minutes to finish steaming, then let it cool until you can handle it comfortably.",
+      "Meanwhile mix the tuna, mayonnaise and soy sauce in a small bowl.",
+      "Wet your hands with water and rub a pinch of salt over your palms. Take a handful of rice and flatten it in your palm.",
+      "Put a spoon of tuna in the middle, fold the rice around it and press firmly into a ball or triangle. Repeat until all the rice is used.",
+      "Sprinkle with sesame seeds and eat straight away, or wrap in cling film for lunch."
+    ],
+    "tips": [
+      "Short-grain (sushi) rice is sticky enough to hold its shape; long-grain rice falls apart.",
+      "Eat within a day; keep in the fridge."
     ],
     "featuredRank": 38,
     "source": "Cooly team",
@@ -2718,6 +3167,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2756,9 +3210,15 @@
       }
     ],
     "steps": [
-      "Mash the banana in a large mug and beat in the egg.",
-      "Stir in the flour, baking powder, honey and cinnamon.",
-      "Microwave for 90 seconds; the top should spring back. Let it cool for 2 minutes."
+      "Peel the banana and mash it well in a large microwave-safe mug with a fork.",
+      "Crack in the egg and beat until smooth.",
+      "Add the flour, baking powder, honey and cinnamon and stir until there are no dry spots.",
+      "Microwave on full power for 90 seconds. The cake rises over the top of the mug and then sinks a little.",
+      "Check it's done: the top should spring back when you touch it. If it's still wet, microwave 15 seconds more.",
+      "Let it cool for 2 minutes before eating. The inside is very hot."
+    ],
+    "tips": [
+      "Add a few pieces of dark chocolate before microwaving."
     ],
     "featuredRank": 39,
     "source": "Cooly team",
@@ -2779,6 +3239,11 @@
     "mainEquipment": "microwave",
     "equipment": [
       "microwave"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2817,9 +3282,16 @@
       }
     ],
     "steps": [
-      "Hollow out the apples a bit more with a teaspoon.",
-      "Mix the oats, raisins, cinnamon and honey and press the mix into the apples.",
-      "Microwave in a covered bowl for 3 to 4 minutes until soft. Serve with yogurt if you like."
+      "Wash the apples. Cut out the core with an apple corer or a small knife, leaving the bottom in place if you can.",
+      "Make the hole a little wider with a teaspoon.",
+      "Mix the oats, raisins, cinnamon and honey in a small bowl.",
+      "Press the mixture into the apples and pile any leftover on top.",
+      "Put the apples in a microwave-safe bowl, add 2 tablespoons of water and cover.",
+      "Microwave for 3–4 minutes until the apples are soft when you press them.",
+      "Let them cool for 2 minutes and serve warm, with yogurt if you like."
+    ],
+    "tips": [
+      "Use sugar instead of honey and skip the yogurt to make it vegan."
     ],
     "featuredRank": 40,
     "source": "Cooly team",
@@ -2840,6 +3312,12 @@
     "mainEquipment": "air-fryer",
     "equipment": [
       "air-fryer"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2870,9 +3348,17 @@
       }
     ],
     "steps": [
-      "Pat the chickpeas very dry with a clean towel.",
-      "Toss them with the oil, spices and salt.",
-      "Air-fry at 200 °C for 12 to 15 minutes, shaking the basket every 5 minutes, until crunchy."
+      "Drain the chickpeas in a sieve and rinse them under cold water.",
+      "Spread them on a clean towel and rub gently to dry them well. Loose skins can be thrown away. Dry chickpeas get crunchy; wet ones stay soft.",
+      "Put the chickpeas in a bowl with the oil, paprika, cumin and salt and toss until coated.",
+      "Heat the air fryer to 200 °C for 3 minutes if yours needs preheating.",
+      "Put the chickpeas in the basket in one layer and air-fry for 12–15 minutes. Shake the basket every 5 minutes so they brown evenly.",
+      "Taste one (careful, hot): it should be crunchy all the way through. If not, give it 2–3 minutes more.",
+      "Let them cool in the basket for 5 minutes. They get crunchier as they cool."
+    ],
+    "tips": [
+      "Keep them in an open bowl, not a closed box, or they go soft.",
+      "Try curry powder or cinnamon and a pinch of sugar for other flavours."
     ],
     "featuredRank": 41,
     "source": "Cooly team",
@@ -2893,6 +3379,12 @@
     "mainEquipment": "air-fryer",
     "equipment": [
       "air-fryer"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -2969,11 +3461,19 @@
       }
     ],
     "steps": [
-      "Chop the chickpeas, onion, garlic and parsley very finely (or mash them hard with a fork), then mix in the cumin, flour and salt.",
-      "Shape into 12 small patties and brush them with the oil.",
-      "Air-fry at 190 °C for 12 minutes, turning them halfway.",
-      "Stir the tahini, lemon juice and 3 tablespoons of water into a sauce.",
-      "Fill the wraps with lettuce, tomato, falafel and sauce."
+      "Drain and rinse the chickpeas and dry them well on a clean towel.",
+      "Peel the onion and garlic. Chop the chickpeas, onion, garlic and parsley together on a board as finely as you can, or mash them hard with a potato masher or fork until they stick together.",
+      "Put the mixture in a bowl and stir in the cumin, flour and salt. Squeeze a little in your hand: it should hold together. If it falls apart, add another spoon of flour.",
+      "Wet your hands and shape the mixture into 12 small flat patties, about 4 cm wide.",
+      "Brush or drizzle them with the oil on both sides. Put them in the air-fryer basket in one layer, in batches if needed.",
+      "Air-fry at 190 °C for 12 minutes, turning them halfway, until golden and crisp outside.",
+      "Meanwhile make the sauce: squeeze the lemon and stir the juice into the tahini with 3 tablespoons of water until smooth and pourable. Add a pinch of salt.",
+      "Wash the lettuce and slice the tomatoes. Warm the wraps for 1 minute in the air fryer or in a dry pan.",
+      "Fill each wrap with lettuce, tomato and 3 falafel, drizzle with the tahini sauce and roll it up."
+    ],
+    "tips": [
+      "A food processor makes the mixture in 30 seconds, if you have one.",
+      "Leftover falafel keeps 2 days in the fridge; reheat in the air fryer for 3 minutes."
     ],
     "featuredRank": 42,
     "source": "Cooly team",
@@ -2996,6 +3496,7 @@
       "air-fryer",
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-thigh",
@@ -3047,10 +3548,17 @@
       }
     ],
     "steps": [
-      "Rub the chicken with the jerk seasoning, lime juice and oil and leave it for at least 10 minutes.",
-      "Put the rice, beans, coconut milk, 150 ml of water and the salt in a pan, bring to the boil and cook covered on low heat for 18 minutes.",
-      "Meanwhile air-fry the chicken at 200 °C for 18 to 20 minutes, turning halfway, until no longer pink inside.",
-      "Serve the chicken on the rice and peas with spring onion."
+      "Marinate the chicken: put the chicken in a bowl with the jerk seasoning, lime juice and oil. Mix with your hands until coated, then wash your hands well. Leave for at least 10 minutes (or up to a day in the fridge).",
+      "Start the rice and peas: rinse the rice. Drain and rinse the kidney beans.",
+      "Put the rice, beans, coconut milk, 150 ml of water and the salt in a pan. Stir, bring to the boil, then cover with a lid and cook on the lowest heat for 18 minutes without lifting the lid.",
+      "While the rice cooks, put the chicken in the air-fryer basket in one layer.",
+      "Air-fry at 200 °C for 18–20 minutes, turning the pieces halfway. The chicken is done when it is no longer pink inside and the juices run clear.",
+      "Turn off the heat under the rice and leave it covered for 5 minutes, then fluff it with a fork.",
+      "Slice the spring onions. Serve the chicken on the rice and peas and scatter the spring onion on top."
+    ],
+    "tips": [
+      "In Jamaica, 'peas' means kidney beans.",
+      "Jerk seasoning can be very spicy; start with less if you're not sure."
     ],
     "featuredRank": 43,
     "source": "Cooly team",
@@ -3072,6 +3580,10 @@
     "equipment": [
       "air-fryer",
       "stove"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3119,10 +3631,15 @@
       }
     ],
     "steps": [
-      "Cook the rice in twice its volume of water for 12 minutes.",
-      "Mix the soy sauce, honey and garlic and brush it on the salmon.",
-      "Toss the broccoli with the oil and salt.",
-      "Air-fry the salmon and broccoli together at 190 °C for 9 to 10 minutes until the fish flakes easily."
+      "Start the rice: rinse it, put it in a pan with twice its volume of water and a pinch of salt, bring to the boil, then cover and cook on low heat for 12 minutes.",
+      "Make the glaze: mix the soy sauce, honey and grated garlic in a small bowl.",
+      "Cut the broccoli into florets and toss with the oil and the rest of the salt.",
+      "Put the salmon fillets skin-side down in the air-fryer basket and brush the tops with the glaze. Put the broccoli around the fish.",
+      "Air-fry at 190 °C for 9–10 minutes. The salmon is done when it flakes easily with a fork and is pale pink all the way through.",
+      "Serve the salmon and broccoli on the rice, with any leftover glaze drizzled over."
+    ],
+    "tips": [
+      "Thin fillets need only 7–8 minutes; thick ones up to 12."
     ],
     "featuredRank": 44,
     "source": "Cooly team",
@@ -3144,6 +3661,7 @@
     "equipment": [
       "air-fryer"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-breast",
@@ -3195,10 +3713,16 @@
       }
     ],
     "steps": [
-      "Toss the chicken and pepper with the oil, spices and salt.",
-      "Air-fry at 200 °C for 10 minutes, shaking halfway, until the chicken is cooked through.",
-      "Fill 2 tortillas with the chicken, pepper and cheese and cover each with a second tortilla.",
-      "Air-fry one at a time at 180 °C for 4 minutes, turning halfway. Cut into wedges and serve with salsa."
+      "Cut the chicken into thin strips and the bell pepper into strips. Wash your hands and the board after handling raw chicken.",
+      "Put the chicken and pepper in a bowl with the oil, paprika, cumin and salt and mix well.",
+      "Air-fry at 200 °C for 10 minutes, shaking the basket halfway, until the chicken is cooked through with no pink inside.",
+      "Grate the cheese on the coarse side of a grater.",
+      "Lay 2 tortillas flat. Spread half the chicken and peppers and half the cheese over each, then put a second tortilla on top and press down.",
+      "Air-fry one quesadilla at a time at 180 °C for 4 minutes, turning it carefully with a spatula halfway, until golden and the cheese has melted. If the top tortilla lifts, hold it down with a metal rack or a toothpick.",
+      "Cut each quesadilla into 4 wedges and serve with salsa."
+    ],
+    "tips": [
+      "Use black beans instead of chicken for a vegetarian version."
     ],
     "featuredRank": 45,
     "source": "Cooly team",
@@ -3220,6 +3744,11 @@
     "equipment": [
       "air-fryer",
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3276,11 +3805,16 @@
       }
     ],
     "steps": [
-      "Cook the rice for 12 minutes; steam the broccoli on top for the last 5.",
-      "Toss the tofu with the oil, then the flour.",
-      "Air-fry at 200 °C for 15 minutes, shaking twice, until crisp.",
-      "Warm the soy sauce, honey and garlic in a small pan for 1 minute and toss the tofu in it.",
-      "Serve on the rice and broccoli with spring onion."
+      "Press the tofu: wrap it in a clean towel, put a heavy pan or a few books on top and leave for 10 minutes. This squeezes out water so it gets crispy.",
+      "Start the rice: rinse it, put it in a pan with twice its volume of water, bring to the boil, cover and cook on low heat for 12 minutes. Put the broccoli florets on top of the rice for the last 5 minutes to steam.",
+      "Cut the tofu into 2 cm cubes. Toss them with the oil, then sprinkle over the flour and toss again until lightly coated.",
+      "Air-fry at 200 °C for 15 minutes, shaking the basket twice, until golden and crisp on all sides.",
+      "Make the glaze: put the soy sauce, honey and grated garlic in a small pan and warm it over low heat for 1 minute until it bubbles.",
+      "Toss the hot tofu in the glaze until every piece is shiny.",
+      "Slice the spring onions. Serve the tofu over the rice and broccoli and sprinkle with the spring onion."
+    ],
+    "tips": [
+      "Use sugar instead of honey to make it vegan."
     ],
     "featuredRank": 46,
     "source": "Cooly team",
@@ -3303,6 +3837,7 @@
       "air-fryer",
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-thigh",
@@ -3349,10 +3884,16 @@
       }
     ],
     "steps": [
-      "Cook the rice as the pack says.",
-      "Mix the soy sauce, honey, ginger and garlic. Keep half for the end.",
-      "Toss the chicken in the other half and air-fry at 200 °C for 16 to 18 minutes, turning halfway, until cooked through.",
-      "Slice the chicken, pour over the rest of the sauce and serve on the rice with cucumber and sesame."
+      "Rinse the rice and cook it as the pack says (usually in a pan with 1.5 times its volume of water, covered, on low heat for 12–15 minutes).",
+      "Make the teriyaki sauce: mix the soy sauce, honey, grated ginger and grated garlic. Pour half into a separate cup for later.",
+      "Put the chicken in a bowl and toss it in the other half of the sauce. Wash your hands after handling raw chicken.",
+      "Put the chicken in the air-fryer basket in one layer. Air-fry at 200 °C for 16–18 minutes, turning halfway, until browned and cooked through with no pink inside.",
+      "Meanwhile slice the cucumber thinly.",
+      "Let the chicken rest for 2 minutes, then slice it into strips.",
+      "Divide the rice between two bowls, add the chicken and cucumber, pour over the sauce you kept and sprinkle with sesame seeds."
+    ],
+    "tips": [
+      "Warm the kept sauce for 1 minute in a pan or microwave to make it thicker and glossier."
     ],
     "featuredRank": 47,
     "source": "Cooly team",
@@ -3373,6 +3914,11 @@
     "mainEquipment": "air-fryer",
     "equipment": [
       "air-fryer"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3427,9 +3973,15 @@
       }
     ],
     "steps": [
-      "Brush the pita triangles with a little of the oil and air-fry at 180 °C for 5 to 6 minutes until crisp.",
-      "Mix the tomato, cucumber, onion and olives with the rest of the oil, oregano and salt.",
-      "Put the feta on top and serve with the pita chips."
+      "Cut each pita into 8 triangles. Brush them with 1 tablespoon of the olive oil and sprinkle with a pinch of salt.",
+      "Air-fry the pita at 180 °C for 5–6 minutes, shaking once, until golden and crisp. Watch them at the end: they brown quickly.",
+      "Cut the tomatoes and cucumber into chunks and slice the red onion thinly.",
+      "Put the vegetables and olives in a bowl with the rest of the olive oil, the oregano and the rest of the salt. Toss gently.",
+      "Cut the feta into cubes or break it into big pieces and put it on top of the salad.",
+      "Serve with the warm pita chips."
+    ],
+    "tips": [
+      "Soaking the sliced onion in cold water for 5 minutes makes it milder."
     ],
     "featuredRank": 48,
     "source": "Cooly team",
@@ -3450,6 +4002,11 @@
     "mainEquipment": "air-fryer",
     "equipment": [
       "air-fryer"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3494,9 +4051,15 @@
       }
     ],
     "steps": [
-      "Toss the wedges with the oil, paprika and salt.",
-      "Air-fry at 200 °C for 20 minutes, shaking every 5 minutes.",
-      "Stir the yogurt, garlic, lemon juice and a pinch of salt into a dip."
+      "Wash the potatoes well (no need to peel). Cut each one in half lengthways, then each half into 3 or 4 wedges.",
+      "Dry the wedges with a clean towel and put them in a bowl with the oil, paprika and salt. Toss until coated.",
+      "Put them in the air-fryer basket in one layer, in two batches if needed.",
+      "Air-fry at 200 °C for 20 minutes, shaking the basket every 5 minutes, until golden and crisp outside and soft inside.",
+      "Meanwhile make the dip: stir the yogurt, grated garlic, lemon juice and a pinch of salt together.",
+      "Serve the wedges hot with the dip."
+    ],
+    "tips": [
+      "Soaking the cut wedges in cold water for 20 minutes makes them extra crispy."
     ],
     "featuredRank": 49,
     "source": "Cooly team",
@@ -3517,6 +4080,11 @@
     "mainEquipment": "air-fryer",
     "equipment": [
       "air-fryer"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3559,11 +4127,18 @@
       }
     ],
     "steps": [
-      "Mix the cornmeal and salt with 300 ml of warm water and knead into a soft dough. Rest 5 minutes.",
-      "Shape 6 balls and flatten them to 1.5 cm thick. Brush with the oil.",
-      "Air-fry at 200 °C for 15 to 18 minutes, turning halfway, until they sound hollow when tapped.",
-      "Mash the beans with the cumin and warm them in the air fryer in a small dish for 3 minutes.",
-      "Split the arepas and fill them with beans, cheese and avocado."
+      "Make the dough: put the cornmeal and salt in a bowl and pour in 300 ml of warm water. Mix with your hands for 2 minutes until smooth and soft, like play dough. Leave it for 5 minutes.",
+      "Divide the dough into 6 equal balls. Flatten each one between your palms into a disc about 1.5 cm thick. Smooth any cracks at the edges with a wet finger.",
+      "Brush the arepas with the oil on both sides and put them in the air-fryer basket.",
+      "Air-fry at 200 °C for 15–18 minutes, turning them halfway, until they have a light crust and sound hollow when you tap them.",
+      "Meanwhile drain and rinse the beans and mash them with the cumin and a pinch of salt. Put them in a small heatproof dish and warm them in the air fryer for the last 3 minutes, or in a microwave.",
+      "Grate the cheese. Cut the avocado in half, remove the stone and slice the flesh.",
+      "Let the arepas cool for 2 minutes, then cut them open along the side like a pocket, without cutting all the way through.",
+      "Fill them with the beans, cheese and avocado and eat straight away."
+    ],
+    "tips": [
+      "You need precooked cornmeal (masarepa, e.g. the P.A.N. brand), not polenta.",
+      "Leave out the cheese to make it vegan."
     ],
     "featuredRank": 50,
     "source": "Cooly team",
@@ -3584,6 +4159,12 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3612,10 +4193,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 180 °C and line a tray with baking paper.",
-      "Mash the bananas and stir in the oats, raisins and cinnamon.",
-      "Put 12 spoonfuls on the tray and flatten them a little.",
-      "Bake for 15 minutes until golden at the edges."
+      "Heat the oven to 180 °C (160 °C with a fan) and line a baking tray with baking paper.",
+      "Peel the bananas and mash them in a bowl with a fork until smooth.",
+      "Stir in the oats, raisins and cinnamon until everything is evenly mixed. Leave it for 5 minutes so the oats soak up the banana.",
+      "Put 12 heaped spoonfuls of the mixture on the tray, leaving a little space between them.",
+      "Flatten each one slightly with the back of the spoon. They don't spread in the oven, so make them the shape you want.",
+      "Bake for 15 minutes, until golden at the edges and firm on top.",
+      "Let them cool on the tray for 10 minutes before lifting them off. They firm up as they cool."
+    ],
+    "tips": [
+      "Keep them in a closed box in the fridge for up to 4 days."
     ],
     "featuredRank": 51,
     "source": "Cooly team",
@@ -3636,6 +4223,11 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3676,10 +4268,18 @@
       }
     ],
     "steps": [
-      "Heat the oven to 160 °C and line a tray with baking paper.",
-      "Mix the oats, walnuts, cinnamon and salt, then stir in the honey and oil.",
-      "Spread on the tray and bake for 20 minutes, stirring halfway.",
-      "Let it cool on the tray (it crisps up), then stir in the raisins. Keeps 2 weeks in a closed jar."
+      "Heat the oven to 160 °C (140 °C with a fan) and line a large baking tray with baking paper.",
+      "Chop the walnuts roughly.",
+      "In a large bowl, mix the oats, walnuts, cinnamon and salt.",
+      "Stir the honey and oil together in a cup until mixed (if the honey is very thick, stand the cup in hot water for a few minutes). Pour over the oats and stir until everything is coated and slightly sticky.",
+      "Spread the mixture evenly on the tray in a thin layer.",
+      "Bake for 20 minutes, stirring halfway, until golden. Watch it at the end: the edges burn quickly.",
+      "Let it cool completely on the tray without stirring. It turns crunchy as it cools.",
+      "Break it into pieces, stir in the raisins and keep it in a closed jar."
+    ],
+    "tips": [
+      "Keeps 2 weeks in a closed jar.",
+      "Serve with yogurt and fruit, or milk."
     ],
     "featuredRank": 52,
     "source": "Cooly team",
@@ -3701,6 +4301,11 @@
     "equipment": [
       "oven",
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3746,10 +4351,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 200 °C.",
-      "Put the tomatoes, garlic, oil and chili in a baking dish with the feta block in the middle.",
-      "Bake for 25 minutes. Meanwhile boil the pasta in salted water.",
-      "Mash the feta and tomatoes into a sauce, stir in the drained pasta and the basil."
+      "Heat the oven to 200 °C (180 °C with a fan).",
+      "Put the cherry tomatoes and sliced garlic in a baking dish. Pour over the olive oil, sprinkle with the salt and chili flakes, and toss.",
+      "Push the tomatoes to the sides and put the whole block of feta in the middle. Turn it once so it's coated in oil.",
+      "Bake for 25 minutes, until the tomatoes have burst and the feta is soft and golden at the edges.",
+      "Meanwhile boil the pasta in salted water for the time on the pack. Scoop out a cup of the pasta water, then drain.",
+      "Take the dish out of the oven and mash the feta and tomatoes with a fork into a creamy sauce.",
+      "Stir in the pasta and a splash of the pasta water until glossy. Tear over the basil and serve."
+    ],
+    "tips": [
+      "Add a handful of spinach with the pasta; it wilts in the hot sauce."
     ],
     "featuredRank": 53,
     "source": "Cooly team",
@@ -3771,6 +4382,11 @@
     "equipment": [
       "oven",
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3838,11 +4454,19 @@
       }
     ],
     "steps": [
-      "Fry the onion, carrot and garlic in the oil for 6 minutes.",
-      "Add the lentils, passata, oregano, salt and 100 ml of water and simmer for 10 minutes.",
-      "Heat the oven to 190 °C. In a baking dish, layer sauce, lasagne sheets and a little cream; repeat 3 times.",
-      "Finish with cream and the cheese.",
-      "Bake for 35 minutes until golden and the pasta is soft. Rest 5 minutes before cutting."
+      "Make the sauce: peel and chop the onion and garlic and dice the carrots. Heat the oil in a pan over medium heat and cook them for 6 minutes until soft.",
+      "Add the lentils, passata, oregano, salt and 100 ml of water. Simmer for 10 minutes, stirring now and then. It should be quite saucy because the pasta soaks up liquid in the oven.",
+      "Heat the oven to 190 °C (170 °C with a fan). Grate the cheese.",
+      "Spread a thin layer of sauce over the bottom of a baking dish (about 20 × 25 cm).",
+      "Cover with a layer of lasagne sheets, breaking them to fit. Spread over a quarter of the remaining sauce and drizzle with a little cream.",
+      "Repeat the layers 3 more times: pasta, sauce, cream. Finish with a layer of pasta.",
+      "Pour the rest of the cream over the top and sprinkle with the cheese.",
+      "Cover with foil and bake for 25 minutes, then remove the foil and bake 10 minutes more, until golden and bubbling and a knife slides easily through the pasta.",
+      "Let it rest for 5 minutes before cutting, so the layers hold together."
+    ],
+    "tips": [
+      "Makes 4 portions: keeps 4 days in the fridge or 3 months in the freezer.",
+      "If you cooked the lentils yourself, simmer the dry lentils for 25 minutes first."
     ],
     "featuredRank": 54,
     "source": "Cooly team",
@@ -3864,6 +4488,11 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -3927,10 +4556,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 200 °C.",
-      "Mix the tomatoes, pepper, onion, garlic, spices, oil and salt in a baking dish and bake for 15 minutes.",
-      "Make 4 hollows and crack an egg into each.",
-      "Bake 8 to 10 minutes more until the whites are set. Top with feta and eat with bread."
+      "Heat the oven to 200 °C (180 °C with a fan).",
+      "Peel and chop the onion, slice the garlic and dice the bell pepper.",
+      "Put the tomatoes, onion, garlic, pepper, cumin, paprika, olive oil and salt in an ovenproof dish and stir well.",
+      "Bake for 15 minutes, until the sauce is bubbling and the pepper is soft.",
+      "Take the dish out and make 4 hollows in the sauce with a spoon. Crack an egg into each hollow.",
+      "Bake for 8–10 minutes more, until the egg whites are set but the yolks are still soft. Check after 8 minutes: the eggs keep cooking in the hot dish.",
+      "Crumble the feta over the top and serve with bread to dip."
+    ],
+    "tips": [
+      "On a stove: simmer the sauce for 10 minutes in a pan, add the eggs and cover with a lid for 6–8 minutes."
     ],
     "featuredRank": 55,
     "source": "Cooly team",
@@ -3952,6 +4587,10 @@
     "equipment": [
       "oven",
       "stove"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4004,9 +4643,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 200 °C and boil the pasta for 2 minutes less than the pack says.",
-      "Mix the drained pasta with the tuna, passata, corn, onion, oregano and salt in a baking dish.",
-      "Cover with the cheese and bake for 20 minutes until bubbling."
+      "Heat the oven to 200 °C (180 °C with a fan).",
+      "Boil the pasta in salted water for 2 minutes less than the pack says. It finishes cooking in the oven. Drain.",
+      "Meanwhile peel and finely chop the onion, drain the tuna and drain the corn.",
+      "In a baking dish, mix the pasta, tuna, passata, corn, onion, oregano and salt.",
+      "Spread it out evenly and sprinkle the grated cheese over the top.",
+      "Bake for 20 minutes, until the cheese is melted and golden and the sauce is bubbling at the edges.",
+      "Let it stand for 3 minutes before serving."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge; reheat until steaming hot."
     ],
     "featuredRank": 56,
     "source": "Cooly team",
@@ -4027,6 +4673,11 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4085,10 +4736,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 210 °C.",
-      "Toss everything except the yogurt on a large tray.",
-      "Roast for 30 minutes, turning once, until the sweet potato is soft and browned.",
-      "Serve with a spoon of yogurt if you like."
+      "Heat the oven to 210 °C (190 °C with a fan).",
+      "Peel the sweet potato and cut it into 2 cm cubes. Cut the red onion into wedges and the courgette into chunks. Drain and rinse the chickpeas.",
+      "Put everything on a large baking tray. Add the olive oil, cumin, cinnamon, harissa and salt and toss with your hands until coated.",
+      "Spread it out in one layer, using two trays if needed. Crowded vegetables steam instead of roasting.",
+      "Roast for 30 minutes, turning everything over once halfway, until the sweet potato is soft and browned at the edges.",
+      "Serve hot, with a spoon of yogurt on top if you like."
+    ],
+    "tips": [
+      "Serve with couscous or pita to make it more filling.",
+      "Leave out the yogurt to keep it vegan."
     ],
     "featuredRank": 57,
     "source": "Cooly team",
@@ -4110,6 +4767,7 @@
     "equipment": [
       "oven"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-thigh",
@@ -4167,10 +4825,16 @@
       }
     ],
     "steps": [
-      "Heat the oven to 210 °C.",
-      "Toss the potatoes, carrots, onion and garlic with half the oil and some salt on a tray and roast for 10 minutes.",
-      "Rub the chicken with the rest of the oil, paprika, oregano and salt and put it on the tray with the lemon.",
-      "Roast for 30 to 35 minutes until the chicken is cooked through and the potatoes are golden."
+      "Heat the oven to 210 °C (190 °C with a fan).",
+      "Cut the potatoes into 3 cm chunks, the carrots into chunks and the red onion into wedges. Leave the garlic cloves whole in their skins.",
+      "Put the vegetables on a large baking tray with half the olive oil and a pinch of the salt. Toss and spread out. Roast for 10 minutes.",
+      "Meanwhile rub the chicken with the rest of the oil, the paprika, oregano and the rest of the salt. Cut the lemon into wedges. Wash your hands after handling raw chicken.",
+      "Take the tray out, put the chicken and lemon wedges on top of the vegetables, and roast for 30–35 minutes more.",
+      "Check the chicken: cut into the thickest piece. It's done when there's no pink and the juices run clear. The potatoes should be golden.",
+      "Squeeze the roasted garlic out of its skin and the roasted lemon over everything before serving."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge; reheat until steaming hot."
     ],
     "featuredRank": 58,
     "source": "Cooly team",
@@ -4191,6 +4855,10 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4244,10 +4912,17 @@
       }
     ],
     "steps": [
-      "Heat the oven to 200 °C.",
-      "Toss the potatoes with half the oil and salt in a baking dish and bake for 20 minutes.",
-      "Put the cod, tomatoes, olives and garlic on top, sprinkle with paprika and the rest of the oil.",
-      "Bake for 12 to 15 minutes until the fish flakes easily. Squeeze over lemon."
+      "Heat the oven to 200 °C (180 °C with a fan).",
+      "Peel the potatoes and slice them thinly, about 3 mm. Thin slices cook faster.",
+      "Toss the potatoes with half the olive oil and half the salt in a baking dish and spread them out. Bake for 20 minutes until they start to soften.",
+      "Meanwhile halve the tomatoes and slice the garlic.",
+      "Take the dish out. Put the cod on top of the potatoes and scatter the tomatoes, olives and garlic around it.",
+      "Sprinkle everything with the paprika, the rest of the salt and the rest of the oil.",
+      "Bake for 12–15 minutes, until the fish is white all the way through and flakes easily with a fork.",
+      "Squeeze the lemon over the fish and serve."
+    ],
+    "tips": [
+      "Frozen cod works: thaw it in the fridge overnight and pat it dry."
     ],
     "featuredRank": 59,
     "source": "Cooly team",
@@ -4268,6 +4943,11 @@
     "mainEquipment": "oven",
     "equipment": [
       "oven"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4294,10 +4974,13 @@
         "prep": "grated"
       },
       {
-        "id": "cheese",
+        "id": "feta",
         "quantity": 100,
         "optional": false,
-        "prep": "crumbled"
+        "prep": "crumbled",
+        "substitutes": [
+          "cheese"
+        ]
       },
       {
         "id": "egg",
@@ -4332,10 +5015,18 @@
       }
     ],
     "steps": [
-      "Heat the oven to 190 °C.",
-      "Mix the rice, onion, carrot, cheese, egg, parsley, salt and pepper and fill the peppers.",
-      "Stand them in a baking dish, pour the passata and 100 ml of water around them and cover with foil.",
-      "Bake for 30 minutes, take off the foil and bake 10 minutes more. Serve with sour cream."
+      "Heat the oven to 190 °C (170 °C with a fan).",
+      "Cut the tops off the peppers and remove the seeds and white parts inside. Keep the tops.",
+      "Make the filling: heat the rice pouch as the pack says. Peel and finely chop the onion, and peel and grate the carrot. Chop the parsley and crumble the cheese.",
+      "Mix the rice, onion, carrot, cheese, egg, parsley, salt and pepper in a bowl.",
+      "Fill the peppers with the mixture, pressing it in gently, and put the tops back on.",
+      "Stand the peppers upright in a baking dish. Pour the passata and 100 ml of water around them.",
+      "Cover the dish with foil and bake for 30 minutes. Remove the foil and bake 10 minutes more, until the peppers are soft and lightly browned.",
+      "Serve with the tomato sauce from the dish and a spoon of sour cream on top."
+    ],
+    "tips": [
+      "The classic Romanian version uses minced pork; this one is vegetarian.",
+      "Keeps 3 days in the fridge."
     ],
     "featuredRank": 60,
     "source": "Cooly team",
@@ -4356,6 +5047,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4397,10 +5093,17 @@
       }
     ],
     "steps": [
-      "Use cold cooked rice; yesterday's is ideal. If not, cook it for 12 minutes and spread it out to cool.",
-      "Fry the garlic and carrot in the oil over high heat for 2 minutes.",
-      "Push everything aside, scramble the eggs, then mix them in.",
-      "Add the rice and peas, stir-fry for 4 minutes and finish with soy sauce."
+      "Use cold cooked rice, ideally from the day before. If you don't have any: rinse the rice, cook it in twice its volume of water for 12 minutes, spread it on a plate and let it cool for at least 15 minutes.",
+      "Prepare: peel and finely chop the garlic, peel and dice the carrot into small cubes, and beat the eggs in a cup.",
+      "Heat the oil in a wok or large frying pan over high heat until it shimmers.",
+      "Add the garlic and carrot and stir-fry for 2 minutes.",
+      "Push the vegetables to one side, pour the eggs into the empty side and scramble them for about 1 minute until just set. Then mix them with the vegetables.",
+      "Add the rice and the frozen peas. Stir-fry for 4 minutes, breaking up any clumps, until the rice is hot and slightly toasted.",
+      "Pour over the soy sauce, stir well and taste. Serve straight away."
+    ],
+    "tips": [
+      "Cooked rice should go into the fridge within an hour; eat leftovers within a day.",
+      "A very hot pan and cold rice are the secret to rice that doesn't go mushy."
     ],
     "featuredRank": 61,
     "source": "Cooly team",
@@ -4422,6 +5125,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4453,10 +5161,18 @@
       }
     ],
     "steps": [
-      "Cook the potatoes and onion in the oil over low-medium heat for 15 minutes, covered, until soft.",
-      "Beat the eggs with the salt and stir in the potatoes and onion (pour off most of the oil first).",
-      "Pour back into the pan and cook on low heat for 6 minutes until almost set.",
-      "Slide it onto a plate, flip it back into the pan and cook 2 minutes more."
+      "Peel the potatoes and slice them thinly, about 3 mm. Peel the onion and slice it thinly.",
+      "Heat the olive oil in a non-stick frying pan (about 24 cm) over low-medium heat. Add the potatoes and onion and stir to coat.",
+      "Cover with a lid and cook for 15 minutes, stirring every few minutes, until the potatoes are soft but not crispy.",
+      "Meanwhile beat the eggs with the salt in a large bowl.",
+      "Tip the potatoes and onion into a sieve over a bowl to drain off most of the oil (keep 1 tablespoon in the pan). Stir them into the eggs and leave for 5 minutes.",
+      "Pour the mixture back into the pan over low heat. Cook for 6 minutes without stirring, until the edges are set and the middle is still a little soft.",
+      "Put a large flat plate upside down over the pan. Holding them together firmly with oven gloves, flip it so the omelette lands on the plate.",
+      "Slide it back into the pan, cooked side up, and cook for 2–3 minutes more. Slide onto a plate and let it rest 5 minutes before cutting."
+    ],
+    "tips": [
+      "Delicious cold the next day as a packed lunch.",
+      "The drained oil tastes great; use it for frying later."
     ],
     "featuredRank": 62,
     "source": "Cooly team",
@@ -4477,6 +5193,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4535,10 +5256,17 @@
       }
     ],
     "steps": [
-      "Fry the mushrooms in the oil over high heat for 5 minutes and set aside.",
-      "In the same pan, soften the onion and garlic in half the butter for 4 minutes, then stir in the rice for 1 minute.",
-      "Add the hot stock one ladle at a time, stirring often and waiting until it's absorbed, for about 18 minutes.",
-      "Stir in the mushrooms, parmesan and the rest of the butter. Season and rest 2 minutes."
+      "Prepare: slice the mushrooms, peel and finely chop the onion and garlic, and grate the parmesan. Heat the stock in a small pan and keep it hot on low heat.",
+      "Heat the oil in a wide pan over high heat. Fry the mushrooms for 5 minutes until golden, then tip them onto a plate.",
+      "Turn the heat to medium. Melt half the butter in the same pan and cook the onion and garlic for 4 minutes until soft.",
+      "Add the rice and stir for 1 minute until the grains look slightly see-through at the edges.",
+      "Add one ladle of hot stock and stir until it's almost all absorbed. Keep adding stock one ladle at a time, stirring often, for about 18 minutes.",
+      "Taste a grain: it should be soft with a slight bite in the middle, and the risotto should be creamy and loose. Add a little hot water if you run out of stock.",
+      "Turn off the heat. Stir in the mushrooms, parmesan and the rest of the butter. Season with salt and pepper.",
+      "Put the lid on and let it rest for 2 minutes, then serve."
+    ],
+    "tips": [
+      "Only risotto rice gets creamy like this; long-grain rice won't."
     ],
     "featuredRank": 63,
     "source": "Cooly team",
@@ -4559,6 +5287,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4616,10 +5350,17 @@
       }
     ],
     "steps": [
-      "Cook the rice as the pack says.",
-      "Fry the curry paste in the oil for 1 minute, then stir in the coconut milk.",
-      "Add the vegetables and tofu and simmer for 8 minutes.",
-      "Season with soy sauce and lime juice and serve with the rice. (Check the paste: some contain shrimp.)"
+      "Rinse the rice and cook it as the pack says (usually 1.5 times its volume of water, covered, on low heat for 12 minutes).",
+      "Prepare: cut the tofu into 2 cm cubes, the bell pepper into strips and the broccoli into small florets. Trim the green beans.",
+      "Heat the oil in a large pan or wok over medium heat. Add the curry paste and fry for 1 minute, stirring, until fragrant.",
+      "Pour in the coconut milk and stir until smooth. Bring to a gentle bubble.",
+      "Add the broccoli and green beans and simmer for 4 minutes.",
+      "Add the tofu and bell pepper and simmer 4 minutes more, until the vegetables are tender but still bright.",
+      "Season with the soy sauce and the juice of half the lime. Taste: add more paste for heat or lime for freshness.",
+      "Serve over the rice, with the rest of the lime cut into wedges."
+    ],
+    "tips": [
+      "Check the curry paste label: many brands contain shrimp paste or fish sauce."
     ],
     "featuredRank": 64,
     "source": "Cooly team",
@@ -4640,6 +5381,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4703,10 +5450,16 @@
       }
     ],
     "steps": [
-      "Simmer the rinsed lentils with the turmeric and 600 ml of water for 20 minutes until soft. Cook the rice alongside.",
-      "Stir the tomato and salt into the lentils.",
-      "In a small pan, heat the oil and fry the cumin for 30 seconds, then the onion, garlic and chili for 5 minutes.",
-      "Pour the hot spiced oil over the dal, sprinkle with garam masala and serve with the rice."
+      "Rinse the lentils in a sieve until the water runs clear. Put them in a pan with 600 ml of water and the turmeric.",
+      "Bring to the boil, skim off any foam, then simmer for 20 minutes, stirring now and then, until the lentils are soft and creamy.",
+      "Meanwhile cook the rice: rinse it, put it in a pan with twice its volume of water, bring to the boil, cover and cook on low heat for 12 minutes.",
+      "Chop the tomato and stir it into the dal with the salt. Keep it warm on low heat.",
+      "Make the tadka: peel and chop the onion, slice the garlic and the chili. Heat the oil in a small frying pan over medium heat.",
+      "Add the cumin and let it sizzle for 30 seconds, then add the onion, garlic and chili. Fry for 5 minutes until golden.",
+      "Pour the sizzling spiced oil over the dal. Sprinkle with the garam masala and serve with the rice."
+    ],
+    "tips": [
+      "Keeps 4 days in the fridge; add a splash of water when reheating."
     ],
     "featuredRank": 65,
     "source": "Cooly team",
@@ -4727,6 +5480,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4779,10 +5538,16 @@
       }
     ],
     "steps": [
-      "Cook the rice in twice its volume of water for 12 minutes.",
-      "Fry the onion and garlic in the oil for 5 minutes, then add the spices.",
-      "Add the beans with their liquid and simmer for 15 minutes; mash a few to thicken.",
-      "Season and serve over the rice with lime."
+      "Start the rice: rinse it, put it in a pan with twice its volume of water and a pinch of the salt, bring to the boil, cover and cook on low heat for 12 minutes.",
+      "Peel and chop the onion and garlic.",
+      "Heat the oil in a pan over medium heat and fry the onion and garlic for 5 minutes until soft and golden.",
+      "Stir in the paprika and cumin for 30 seconds.",
+      "Add the beans with their liquid from the can and 100 ml of water. Bring to a simmer.",
+      "Cook for 15 minutes, stirring now and then. Mash a few beans against the side of the pan to make the sauce thicker.",
+      "Season with the rest of the salt. Serve the beans over the rice with lime wedges."
+    ],
+    "tips": [
+      "In Brazil this is everyday food, often served with fried greens and orange slices."
     ],
     "featuredRank": 66,
     "source": "Cooly team",
@@ -4803,6 +5568,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4841,12 +5612,6 @@
         "optional": false
       },
       {
-        "id": "smoked-sausage",
-        "quantity": 275,
-        "optional": true,
-        "prep": "sliced"
-      },
-      {
         "id": "salt",
         "quantity": 3,
         "optional": false
@@ -4858,10 +5623,16 @@
       }
     ],
     "steps": [
-      "Bring the peas and stock to the boil, then simmer for 30 minutes with the lid half on.",
-      "Add the vegetables and simmer 25 minutes more, stirring often so it doesn't stick.",
-      "Season. It gets very thick when cool; add water when you reheat it.",
-      "Smoked sausage is a classic optional extra (it makes it not vegan)."
+      "Rinse the split peas in a sieve. Put them in a large pan with the stock.",
+      "Bring to the boil, skim off any foam, then simmer with the lid half on for 30 minutes, stirring now and then.",
+      "Meanwhile peel and dice the potato and carrots, peel and chop the onion and slice the celery.",
+      "Add the vegetables to the pan and simmer for 25 minutes more. Stir often, especially near the end: the soup gets thick and can stick to the bottom.",
+      "The soup is ready when the peas have fallen apart and it's thick enough for a spoon to stand up in it (almost).",
+      "Season with salt and pepper and serve hot."
+    ],
+    "tips": [
+      "The classic Dutch version has smoked sausage (rookworst) sliced into it; a vegetarian rookworst keeps it meat-free.",
+      "Keeps 4 days in the fridge and freezes well. It sets solid when cold; add water when reheating."
     ],
     "featuredRank": 67,
     "source": "Cooly team",
@@ -4882,6 +5653,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -4951,10 +5728,16 @@
       }
     ],
     "steps": [
-      "Fry the onion, garlic, ginger and chili in the oil for 5 minutes.",
-      "Add the sweet potato, tomatoes and stock and simmer for 20 minutes.",
-      "Stir in the peanut butter until smooth, then the spinach for 2 minutes.",
-      "Season and serve as it is or with rice."
+      "Prepare: peel and chop the onion and garlic, peel and grate the ginger, chop the chili (if using), and peel the sweet potato and cut it into 2 cm cubes.",
+      "Heat the oil in a large pan over medium heat. Cook the onion, garlic, ginger and chili for 5 minutes until soft.",
+      "Add the sweet potato, chopped tomatoes and stock. Bring to the boil, then simmer for 20 minutes until the sweet potato is soft.",
+      "Spoon in the peanut butter and stir until it melts into a smooth, creamy sauce.",
+      "Add the spinach and stir for 2 minutes until wilted.",
+      "Season with the salt. If you're serving rice, cook it alongside: rinse it, then simmer in twice its volume of water for 12 minutes.",
+      "Serve the stew on its own or over the rice."
+    ],
+    "tips": [
+      "Keeps 4 days in the fridge and tastes even better the next day."
     ],
     "featuredRank": 68,
     "source": "Cooly team",
@@ -4975,6 +5758,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5015,10 +5803,16 @@
       }
     ],
     "steps": [
-      "Simmer the lentils in 600 ml of water for 15 minutes.",
-      "Meanwhile fry the onions in the oil over medium heat for 15 minutes, stirring often, until deep brown.",
-      "Add the rice, cumin, salt and half the onions to the lentils, with water to just cover. Cook covered on low heat for 15 minutes.",
-      "Serve topped with the rest of the onions and yogurt if you like."
+      "Rinse the lentils, put them in a pan with 600 ml of water and bring to the boil. Simmer for 15 minutes, until just starting to soften.",
+      "Meanwhile peel the onions and slice them thinly. Heat the oil in a frying pan over medium heat and fry the onions for 15 minutes, stirring often, until deep brown and crispy. Lower the heat if they brown too fast.",
+      "Rinse the rice. Add it to the lentils with the cumin, salt and half of the fried onions. Add water if needed so everything is just covered.",
+      "Cover and cook on the lowest heat for 15 minutes, until the rice and lentils are tender and the water is absorbed.",
+      "Turn off the heat and leave it covered for 5 minutes.",
+      "Fluff with a fork and serve topped with the rest of the crispy onions, and a spoon of yogurt if you like."
+    ],
+    "tips": [
+      "The crispy onions are the star; don't rush them.",
+      "Leave out the yogurt to keep it vegan."
     ],
     "featuredRank": 69,
     "source": "Cooly team",
@@ -5039,6 +5833,12 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5069,21 +5869,22 @@
         "prep": "sliced"
       },
       {
-        "id": "egg",
-        "quantity": 2,
-        "optional": true,
-        "prep": "soft-boiled"
-      },
-      {
         "id": "chili-flakes",
         "quantity": 1,
         "optional": true
       }
     ],
     "steps": [
-      "Bring the rice, ginger and stock to the boil.",
-      "Simmer on low heat for 30 minutes, stirring often, until thick and creamy. Add water if needed.",
-      "Serve with soy sauce and spring onion, and an egg if you like."
+      "Rinse the rice in a sieve. Peel the ginger and cut it into very thin sticks.",
+      "Put the rice, ginger and stock in a large pan and bring to the boil.",
+      "Turn the heat to low and simmer with the lid slightly open for 30 minutes. Stir every 5 minutes so it doesn't stick.",
+      "The rice breaks down into a thick, creamy porridge. If it gets too thick before then, add a splash of water.",
+      "Slice the spring onions.",
+      "Ladle the congee into bowls and top with the soy sauce, spring onion and chili flakes."
+    ],
+    "tips": [
+      "A soft-boiled egg on top makes it more filling (then it's vegetarian, not vegan).",
+      "Good for days when you feel ill or tired: easy on the stomach."
     ],
     "featuredRank": 70,
     "source": "Cooly team",
@@ -5105,6 +5906,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5181,10 +5987,17 @@
       }
     ],
     "steps": [
-      "Fry the onion, carrot and celery in the oil for 5 minutes.",
-      "Add the stock, pepper and potatoes and simmer for 15 minutes.",
-      "Add the beans and tomatoes and simmer 10 minutes more.",
-      "Turn off the heat and stir in the lemon juice (to taste: it should be sour), parsley and salt. Serve with sour cream."
+      "Prepare: peel and chop the onion, dice the carrots, celery, bell pepper and peeled potatoes into small cubes, and cut the green beans into short pieces.",
+      "Heat the oil in a large pan over medium heat. Cook the onion, carrots and celery for 5 minutes until soft.",
+      "Add the stock, pepper and potatoes. Bring to the boil, then simmer for 15 minutes.",
+      "Add the green beans and the chopped tomatoes and simmer for 10 minutes more, until all the vegetables are soft.",
+      "Turn off the heat. Squeeze in the lemon juice a little at a time and taste: a ciorbă should be clearly sour.",
+      "Stir in the chopped parsley and season with the salt.",
+      "Serve hot, with a spoon of sour cream on top if you like."
+    ],
+    "tips": [
+      "In Romania it's often soured with borș (fermented bran); lemon is easier to find here.",
+      "Leave out the sour cream to keep it vegan."
     ],
     "featuredRank": 71,
     "source": "Cooly team",
@@ -5205,6 +6018,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5251,10 +6069,16 @@
       }
     ],
     "steps": [
-      "Cook the rice in twice its volume of water for 12 minutes.",
-      "Beat the eggs with a pinch of salt and scramble them softly in half the oil. Take them out.",
-      "Fry the tomatoes in the rest of the oil for 3 minutes until juicy, with the sugar and soy sauce.",
-      "Return the eggs, stir once and serve over rice with spring onion."
+      "Start the rice: rinse it, cook it in twice its volume of water with a pinch of salt, covered, on low heat for 12 minutes.",
+      "Cut the tomatoes into wedges and slice the spring onions. Beat the eggs in a bowl with a pinch of the salt.",
+      "Heat half the oil in a frying pan over medium heat. Pour in the eggs and stir gently for about 1 minute until softly set but still a little wet. Tip them onto a plate.",
+      "Heat the rest of the oil over medium-high heat. Add the tomatoes and cook for 3 minutes, stirring, until they soften and release their juice.",
+      "Stir in the sugar, soy sauce and 2 tablespoons of water and cook 1 minute more to make a light sauce.",
+      "Return the eggs to the pan and fold them in gently, just once or twice.",
+      "Serve straight away over the rice, sprinkled with spring onion."
+    ],
+    "tips": [
+      "One of the most loved home dishes in China; ripe tomatoes make the best sauce."
     ],
     "featuredRank": 72,
     "source": "Cooly team",
@@ -5275,6 +6099,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5336,10 +6165,16 @@
       }
     ],
     "steps": [
-      "Boil the eggs for 6½ minutes, cool them in cold water and peel.",
-      "Heat the stock with the garlic and ginger, take it off the boil and stir in the miso.",
-      "Cook the noodles as the pack says and divide them between bowls with the spinach and corn.",
-      "Pour over the hot broth and top with the halved eggs, spring onion and sesame."
+      "Boil the eggs: lower them into a small pan of boiling water and cook for exactly 6½ minutes. Move them to a bowl of cold water for 2 minutes, then peel.",
+      "Put the stock, grated garlic and grated ginger in a pan and bring to a simmer for 5 minutes.",
+      "Take the pan off the heat and stir in the miso paste until dissolved. Don't boil the broth after adding the miso.",
+      "Cook the noodles in a separate pan of boiling water for the time on the pack. Drain.",
+      "Divide the noodles, spinach and drained corn between two big bowls.",
+      "Pour over the hot broth: it wilts the spinach.",
+      "Cut the eggs in half and put them on top. Sprinkle with spring onion and sesame seeds."
+    ],
+    "tips": [
+      "Add tofu cubes or leftover chicken to make it more filling."
     ],
     "featuredRank": 73,
     "source": "Cooly team",
@@ -5360,6 +6195,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5410,10 +6250,15 @@
       }
     ],
     "steps": [
-      "Fry the pepper (and onion if using) in the oil for 5 minutes.",
-      "Add the tomatoes and cook for 5 minutes until soft.",
-      "Stir in the beaten eggs and cook gently, stirring, for 2 minutes until just set.",
-      "Season with salt and chili flakes and eat with bread."
+      "Chop the tomatoes and bell pepper (and the onion, if using). Beat the eggs in a bowl.",
+      "Heat the olive oil in a frying pan over medium heat. Cook the pepper and onion for 5 minutes until soft.",
+      "Add the tomatoes and cook for 5 minutes, stirring now and then, until they break down into a thick sauce.",
+      "Turn the heat to low. Pour in the eggs and stir gently for about 2 minutes, until they are just set but still soft and creamy.",
+      "Season with the salt and chili flakes.",
+      "Serve straight from the pan with bread to scoop it up."
+    ],
+    "tips": [
+      "Whether to add onion is a famous debate in Turkey; both versions are right."
     ],
     "featuredRank": 74,
     "source": "Cooly team",
@@ -5434,6 +6279,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5495,10 +6345,16 @@
       }
     ],
     "steps": [
-      "Cook the rice for 12 minutes.",
-      "Fry the mushrooms in the butter over high heat for 6 minutes, then add the onion and garlic for 4 minutes.",
-      "Stir in the paprika, then the stock, and simmer for 3 minutes.",
-      "Off the heat, stir in the sour cream. Season and serve with rice and parsley."
+      "Start the rice: rinse it, put it in a pan with twice its volume of water, bring to the boil, cover and cook on low heat for 12 minutes.",
+      "Slice the mushrooms, and peel and chop the onion and garlic.",
+      "Melt the butter in a large frying pan over high heat. Fry the mushrooms for 6 minutes without stirring too often, until golden.",
+      "Lower the heat to medium, add the onion and garlic and cook for 4 minutes until soft.",
+      "Stir in the paprika for 30 seconds, then pour in the stock and let it bubble for 3 minutes.",
+      "Take the pan off the heat and stir in the sour cream. Don't let it boil after this, or the cream splits.",
+      "Season with salt, sprinkle with parsley and serve over the rice."
+    ],
+    "tips": [
+      "Also good with pasta or mashed potatoes."
     ],
     "featuredRank": 75,
     "source": "Cooly team",
@@ -5519,6 +6375,11 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5548,9 +6409,16 @@
       }
     ],
     "steps": [
-      "Bring the milk to the boil in a large pan, watching it so it doesn't boil over.",
-      "Stir in the rice and cook on the lowest heat for 30 minutes, stirring often so it doesn't stick.",
-      "Stir in the sugar and serve warm or cold with cinnamon."
+      "Pour the milk into a large, heavy pan and bring it to the boil over medium heat. Watch it closely: milk boils over very fast.",
+      "Stir in the rice and turn the heat to the lowest setting.",
+      "Cook for 30 minutes with the lid slightly open, stirring every 3–4 minutes so it doesn't stick to the bottom.",
+      "The rice is ready when it's soft and the pudding is thick and creamy.",
+      "Stir in the sugar (and the butter, if using).",
+      "Serve warm or cold, sprinkled with cinnamon."
+    ],
+    "tips": [
+      "The Dutch eat it with brown sugar on top.",
+      "Keeps 3 days in the fridge; it thickens when cold."
     ],
     "featuredRank": 76,
     "source": "Cooly team",
@@ -5572,6 +6440,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "chicken-thigh",
@@ -5626,10 +6495,17 @@
       }
     ],
     "steps": [
-      "Brown the chicken in the oil for 5 minutes and take it out.",
-      "Fry the onions for 8 minutes until soft, then stir in the paprika off the heat.",
-      "Add the pepper, tomatoes, chicken and 100 ml of water and simmer covered for 20 minutes. Cook the rice meanwhile.",
-      "Stir in the sour cream off the heat and serve with the rice."
+      "Prepare: cut the chicken into bite-size pieces, peel and chop the onions, and cut the bell pepper into strips.",
+      "Heat the oil in a large pan over medium-high heat. Brown the chicken for 5 minutes, turning, then take it out onto a plate.",
+      "Lower the heat to medium. Cook the onions in the same pan for 8 minutes until soft and golden.",
+      "Take the pan off the heat and stir in the paprika. Paprika burns easily, so do this off the heat.",
+      "Put the pan back on the heat and add the pepper, tomatoes, chicken, salt and 100 ml of water. Cover and simmer for 20 minutes, until the chicken is cooked through.",
+      "Meanwhile cook the rice: rinse it, simmer in twice its volume of water, covered, for 12 minutes.",
+      "Take the pan off the heat and stir in the sour cream until the sauce is smooth and pink.",
+      "Serve with the rice."
+    ],
+    "tips": [
+      "In Hungary it's served with small dumplings (nokedli); pasta works too."
     ],
     "featuredRank": 77,
     "source": "Cooly team",
@@ -5651,6 +6527,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "minced-beef",
@@ -5716,10 +6593,16 @@
       }
     ],
     "steps": [
-      "Fry the onion, carrot and garlic in the oil for 5 minutes.",
-      "Add the beef and fry for 6 minutes, breaking it up, until browned.",
-      "Stir in the tomato paste, tomatoes and oregano and simmer for 20 minutes.",
-      "Boil the spaghetti in salted water and serve with the sauce and parmesan."
+      "Prepare: peel and chop the onion and garlic, and peel and finely dice the carrot.",
+      "Heat the oil in a large pan over medium heat. Cook the onion, carrot and garlic for 5 minutes until soft.",
+      "Turn the heat up, add the minced beef and fry for 6 minutes, breaking it up with a wooden spoon, until no pink remains.",
+      "Stir in the tomato paste for 1 minute, then add the chopped tomatoes, oregano and salt.",
+      "Bring to a simmer, then cook gently for 20 minutes with the lid off, stirring now and then, until thick.",
+      "Meanwhile boil the spaghetti in a large pan of salted water for the time on the pack. Drain.",
+      "Taste the sauce and add salt if needed. Serve over the spaghetti with grated parmesan."
+    ],
+    "tips": [
+      "Makes 4 portions: keeps 3 days in the fridge or 3 months in the freezer."
     ],
     "featuredRank": 78,
     "source": "Cooly team",
@@ -5741,6 +6624,7 @@
     "equipment": [
       "stove"
     ],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "beef-strips",
@@ -5795,11 +6679,16 @@
       }
     ],
     "steps": [
-      "Cook the rice for 12 minutes.",
-      "Toss the beef with the flour and half the soy sauce.",
-      "Stir-fry the beef in a very hot pan with the oil for 2 minutes and take it out.",
-      "Stir-fry the broccoli, garlic and ginger with 3 tablespoons of water for 4 minutes.",
-      "Return the beef with the rest of the soy sauce and the honey, toss for 1 minute and serve on the rice."
+      "Start the rice: rinse it, cook it in twice its volume of water, covered, on low heat for 12 minutes.",
+      "Toss the beef strips with the flour and half the soy sauce in a bowl. Wash your hands after.",
+      "Cut the broccoli into small florets, chop the garlic and grate the ginger.",
+      "Heat half the oil in a wok or large frying pan over high heat until very hot. Add the beef in one layer and stir-fry for 2 minutes until browned. Tip onto a plate.",
+      "Add the rest of the oil, the broccoli, garlic and ginger and 3 tablespoons of water. Stir-fry for 4 minutes until the broccoli is bright green and just tender.",
+      "Return the beef with the rest of the soy sauce and the honey. Toss for 1 minute until glossy.",
+      "Serve straight away over the rice."
+    ],
+    "tips": [
+      "Cook the beef quickly over high heat so it stays tender."
     ],
     "featuredRank": 79,
     "source": "Cooly team",
@@ -5820,6 +6709,10 @@
     "mainEquipment": "stove",
     "equipment": [
       "stove"
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
     ],
     "ingredients": [
       {
@@ -5867,10 +6760,16 @@
       }
     ],
     "steps": [
-      "Boil the spaghetti in salted water. Keep a cup of the water.",
-      "Fry the garlic and chili in the oil over low heat for 2 minutes without browning.",
-      "Add the prawns and cook 2 to 3 minutes until pink all through.",
-      "Toss in the pasta, lemon, parsley and a splash of pasta water."
+      "Bring a large pan of water with 1 teaspoon of the salt to the boil and cook the spaghetti for the time on the pack.",
+      "Meanwhile thaw the prawns if frozen (in a bowl of cold water for 10 minutes) and pat them dry. Slice the garlic, grate the lemon zest, squeeze the juice and chop the parsley.",
+      "Heat the olive oil in a large frying pan over low heat. Add the garlic and chili flakes and cook gently for 2 minutes without letting the garlic brown.",
+      "Turn the heat to medium-high, add the prawns and cook for 2–3 minutes, turning once, until pink all the way through.",
+      "Scoop out a cup of pasta water, then drain the spaghetti and add it to the pan.",
+      "Add the lemon zest and juice, parsley and a splash of pasta water. Toss for 1 minute until glossy.",
+      "Taste, add salt if needed and serve straight away."
+    ],
+    "tips": [
+      "Prawns turn rubbery if overcooked; take them off the heat as soon as they're pink."
     ],
     "featuredRank": 80,
     "source": "Cooly team",
@@ -5890,6 +6789,11 @@
     "keepsDays": 2,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "oats",
@@ -5921,9 +6825,15 @@
       }
     ],
     "steps": [
-      "Mix the oats, milk and yogurt in a jar.",
-      "Put the berries on top, close the jar and leave it in the fridge overnight.",
-      "Stir and eat cold, with honey if you like."
+      "The evening before, put the oats in a jar or a box with a lid.",
+      "Pour in the milk and add the yogurt. Stir well so all the oats are wet.",
+      "Put the frozen berries on top. They thaw overnight and colour the oats.",
+      "Close the jar and put it in the fridge for at least 6 hours, or overnight.",
+      "In the morning, stir. Add a splash of milk if it's too thick.",
+      "Drizzle with honey if you like and eat cold, straight from the jar."
+    ],
+    "tips": [
+      "Make 3 jars on Sunday for the first part of the week; they keep 2 days."
     ],
     "featuredRank": 81,
     "source": "Cooly team",
@@ -5943,6 +6853,12 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "avocado",
@@ -5977,8 +6893,14 @@
       }
     ],
     "steps": [
-      "Mash the avocado with the lemon juice and salt.",
-      "Spread it on the crispbread and top with tomatoes and chili."
+      "Cut the avocado in half around the stone, twist the halves apart and remove the stone with a spoon.",
+      "Scoop the flesh into a bowl. Add the lemon juice and salt and mash with a fork; leave it a little chunky.",
+      "Halve the cherry tomatoes if using.",
+      "Spread the avocado thickly on the crispbreads.",
+      "Top with the tomatoes and chili flakes and eat straight away, before the crispbread softens."
+    ],
+    "tips": [
+      "A ripe avocado gives a little when you press it gently."
     ],
     "featuredRank": 82,
     "source": "Cooly team",
@@ -5998,6 +6920,11 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "greek-yogurt",
@@ -6034,8 +6961,15 @@
       }
     ],
     "steps": [
+      "Take the berries out of the freezer 15 minutes before, or the evening before into the fridge, so they thaw.",
       "Spoon the yogurt into a bowl.",
-      "Top with the fruit, oats, walnuts and honey."
+      "Peel and slice the banana.",
+      "Top the yogurt with the banana, berries and oats.",
+      "Chop the walnuts if using and scatter them on top.",
+      "Drizzle with honey and eat straight away."
+    ],
+    "tips": [
+      "Swap the oats for granola if you made some."
     ],
     "featuredRank": 83,
     "source": "Cooly team",
@@ -6055,6 +6989,11 @@
     "keepsDays": 3,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "chia-seeds",
@@ -6086,9 +7025,16 @@
       }
     ],
     "steps": [
-      "Stir the chia, coconut milk, plant milk and honey in a jar. Stir again after 5 minutes so it doesn't clump.",
-      "Leave it in the fridge for at least 3 hours or overnight.",
-      "Top with the mango (it thaws in the fridge)."
+      "Shake the can of coconut milk well before opening.",
+      "In a jar or bowl, stir together the chia seeds, coconut milk, oat drink and honey.",
+      "Wait 5 minutes and stir again. This stops the seeds from clumping together.",
+      "Cover and put it in the fridge for at least 3 hours, or overnight, until thick like a pudding.",
+      "Put the frozen mango on top before you put it in the fridge, or in the morning; it thaws in the fridge.",
+      "Stir well before eating and eat it cold, straight from the jar."
+    ],
+    "tips": [
+      "Use sugar instead of honey to make it vegan.",
+      "Keeps 3 days in the fridge."
     ],
     "featuredRank": 84,
     "source": "Cooly team",
@@ -6108,6 +7054,10 @@
     "keepsDays": 2,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "tuna",
@@ -6162,8 +7112,16 @@
       }
     ],
     "steps": [
-      "Mix the lemon juice, oil, salt and pepper in a bowl.",
-      "Add everything else and toss gently."
+      "Drain the tuna. Drain the white beans in a sieve and rinse them under cold water.",
+      "Peel the red onion and slice it very thinly. Halve the cherry tomatoes and chop the parsley.",
+      "Squeeze the lemon. In a large bowl, whisk the lemon juice, olive oil, salt and pepper into a dressing.",
+      "Add the beans, onion, tomatoes and parsley and toss gently.",
+      "Break the tuna into big flakes and fold it in carefully so it doesn't turn to mush.",
+      "Taste, add more lemon or salt and serve. It's even better after 10 minutes, once the beans soak up the dressing."
+    ],
+    "tips": [
+      "Over 30 g of protein per portion with no cooking at all.",
+      "Keeps 2 days in the fridge."
     ],
     "featuredRank": 85,
     "source": "Cooly team",
@@ -6183,6 +7141,11 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "tomato",
@@ -6223,8 +7186,15 @@
       }
     ],
     "steps": [
-      "Lay the tomato and mozzarella slices on a plate, overlapping.",
-      "Tuck in the basil, drizzle with oil and season. Eat with bread."
+      "Wash the tomatoes and slice them about 1 cm thick.",
+      "Drain the mozzarella and slice it to the same thickness.",
+      "Lay the tomato and mozzarella slices on a plate, overlapping and alternating.",
+      "Tuck the basil leaves in between.",
+      "Drizzle with the olive oil and sprinkle with the salt and pepper.",
+      "Serve with bread to soak up the juices."
+    ],
+    "tips": [
+      "Use room-temperature tomatoes: cold ones from the fridge have less flavour."
     ],
     "featuredRank": 86,
     "source": "Cooly team",
@@ -6244,6 +7214,12 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "tortilla",
@@ -6285,8 +7261,14 @@
       }
     ],
     "steps": [
-      "Spread each wrap with hummus.",
-      "Add the vegetables, roll them up tightly and cut in half."
+      "Peel and grate the carrot. Cut the cucumber into thin sticks and the bell pepper into thin strips. Wash the lettuce.",
+      "Lay the wraps flat and spread half the hummus over each, leaving 2 cm free at the edges.",
+      "Put a line of lettuce, carrot, cucumber and pepper across the middle of each wrap. Sprinkle with chili flakes if you like.",
+      "Fold the bottom edge over the filling, fold in both sides, then roll up tightly.",
+      "Cut in half diagonally and eat, or wrap in foil for later."
+    ],
+    "tips": [
+      "Wrapped in foil, it keeps well in your bag until lunch."
     ],
     "featuredRank": 87,
     "source": "Cooly team",
@@ -6306,6 +7288,12 @@
     "keepsDays": 2,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "chickpeas",
@@ -6355,9 +7343,15 @@
       }
     ],
     "steps": [
-      "Mash the chickpeas with a fork, leaving some chunks.",
-      "Mix in the tahini, lemon, onion, salt and pepper.",
-      "Spread on 2 slices of bread, add cucumber and close with the other slices."
+      "Drain the chickpeas, rinse them and shake off the water.",
+      "Put them in a bowl and mash with a fork or potato masher, leaving some pieces whole for texture.",
+      "Peel and finely chop the red onion. Slice the cucumber.",
+      "Stir the tahini, lemon juice, onion, salt and pepper into the chickpeas until creamy.",
+      "Spread the mixture thickly on 2 slices of bread.",
+      "Add the cucumber slices and close with the other 2 slices. Cut in half and serve."
+    ],
+    "tips": [
+      "The filling keeps 2 days in the fridge."
     ],
     "featuredRank": 88,
     "source": "Cooly team",
@@ -6377,6 +7371,12 @@
     "keepsDays": 1,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "black-beans",
@@ -6436,8 +7436,15 @@
       }
     ],
     "steps": [
-      "Mix the lime juice, oil, cumin and salt in a bowl.",
-      "Add everything else and toss."
+      "Drain and rinse the beans and corn in a sieve and shake off the water.",
+      "Dice the bell pepper and finely chop the red onion. Cut the avocado in half, remove the stone and dice the flesh.",
+      "Squeeze the limes. In a large bowl, whisk the lime juice, olive oil, cumin and salt.",
+      "Add the beans, corn, pepper and onion and toss well.",
+      "Gently fold in the avocado last, so it doesn't get mashed.",
+      "Sprinkle with chopped coriander if you like and serve."
+    ],
+    "tips": [
+      "Good with tortilla chips or in a wrap."
     ],
     "featuredRank": 89,
     "source": "Cooly team",
@@ -6457,6 +7464,12 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "baguette",
@@ -6507,9 +7520,15 @@
       }
     ],
     "steps": [
-      "Mix the tomatoes with the salt and leave for 5 minutes to release their juice.",
-      "Add the bread, cucumber, onion, oil and vinegar and toss well.",
-      "Leave for 10 minutes so the bread soaks up the juices. Add basil."
+      "Cut the tomatoes into chunks and put them in a large bowl with the salt. Stir and leave for 5 minutes, so they release their juice.",
+      "Meanwhile tear or cut the day-old bread into bite-size chunks.",
+      "Cut the cucumber into chunks and slice the red onion thinly.",
+      "Add the bread, cucumber, onion, olive oil and vinegar to the tomatoes and toss well.",
+      "Leave for 10 minutes so the bread soaks up the tomato juice and dressing.",
+      "Tear the basil over the top, toss once more and serve."
+    ],
+    "tips": [
+      "A clever way to use bread that's gone a little hard."
     ],
     "featuredRank": 90,
     "source": "Cooly team",
@@ -6529,6 +7548,12 @@
     "keepsDays": 1,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "cabbage",
@@ -6582,8 +7607,15 @@
       }
     ],
     "steps": [
-      "Whisk the peanut butter, soy sauce, vinegar, lime juice and 2 tablespoons of water.",
-      "Toss with the vegetables and top with peanuts and coriander."
+      "Cut the cabbage into very thin strips with a sharp knife. Peel and grate the carrots, and slice the spring onions.",
+      "Make the dressing: squeeze the lime and whisk the juice with the peanut butter, soy sauce, rice vinegar and 2 tablespoons of water until smooth.",
+      "Put the cabbage, carrots and spring onions in a large bowl.",
+      "Pour over the dressing and toss well, so everything is coated.",
+      "Chop the peanuts roughly.",
+      "Sprinkle the slaw with the peanuts and coriander and serve."
+    ],
+    "tips": [
+      "Add cooked noodles or tofu to make it a full meal."
     ],
     "featuredRank": 91,
     "source": "Cooly team",
@@ -6604,6 +7636,10 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "bagel",
@@ -6638,8 +7674,16 @@
       }
     ],
     "steps": [
-      "Cut the bagel in half and spread with cream cheese.",
-      "Add the cucumber and salmon, a squeeze of lemon and pepper. (Not for pregnant people: cold-smoked fish.)"
+      "Cut the bagel in half.",
+      "Spread both halves with the cream cheese.",
+      "Slice the cucumber thinly and lay it on the bottom half.",
+      "Add the smoked salmon on top.",
+      "Squeeze over the lemon juice and grind over some black pepper.",
+      "Close the bagel and eat straight away."
+    ],
+    "tips": [
+      "Not recommended during pregnancy: smoked salmon is not cooked.",
+      "Toast the bagel first if you have a toaster."
     ],
     "featuredRank": 92,
     "source": "Cooly team",
@@ -6659,6 +7703,10 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "herring",
@@ -6682,8 +7730,15 @@
       }
     ],
     "steps": [
-      "Cut the rolls open.",
-      "Put a herring in each and top with onion. (Not for pregnant people: raw fish.)"
+      "Cut the baguette into 2 pieces and slice each one open along the side, like a roll.",
+      "Peel the onion and chop it finely.",
+      "Pat the herrings dry with a paper towel.",
+      "Put one herring in each roll.",
+      "Top with plenty of chopped onion and eat straight away."
+    ],
+    "tips": [
+      "Buy herring cleaned and ready to eat from a fish stall or supermarket.",
+      "Not recommended during pregnancy: the herring is raw."
     ],
     "featuredRank": 93,
     "source": "Cooly team",
@@ -6703,6 +7758,12 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
     "ingredients": [
       {
         "id": "tortilla",
@@ -6726,8 +7787,14 @@
       }
     ],
     "steps": [
-      "Spread the wrap with peanut butter.",
-      "Put the whole banana on one edge, sprinkle with cinnamon and roll it up."
+      "Lay the wrap flat and spread the peanut butter all over it.",
+      "Peel the banana and lay it whole along one edge of the wrap.",
+      "Sprinkle with cinnamon if you like.",
+      "Roll the wrap up tightly around the banana.",
+      "Cut it in half or into slices and eat."
+    ],
+    "tips": [
+      "Good before sport or an exam: quick energy that lasts."
     ],
     "featuredRank": 94,
     "source": "Cooly team",
@@ -6747,6 +7814,7 @@
     "keepsDays": null,
     "mainEquipment": null,
     "equipment": [],
+    "dietTags": [],
     "ingredients": [
       {
         "id": "roast-chicken",
@@ -6797,8 +7865,15 @@
       }
     ],
     "steps": [
-      "Stir the yogurt, garlic and salt into a sauce.",
-      "Fill the wraps with lettuce, tomato, cucumber, chicken and sauce, and roll them up."
+      "Pull the chicken off the bone (if it has one) and shred it into strips with two forks. Throw away the skin if you prefer.",
+      "Make the sauce: grate the garlic and stir it into the yogurt with the salt.",
+      "Wash the lettuce, and slice the tomato and cucumber.",
+      "Lay the wraps flat and spread the sauce over the middle of each one.",
+      "Add the lettuce, tomato, cucumber and chicken.",
+      "Fold in the sides, roll up tightly and cut in half."
+    ],
+    "tips": [
+      "Use the rest of the roast chicken within 3 days; keep it in the fridge."
     ],
     "featuredRank": 95,
     "source": "Cooly team",

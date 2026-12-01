@@ -33,7 +33,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* Applies Settings → Accessibility before the first paint, like next-themes does for the theme. */}
         <script dangerouslySetInnerHTML={{ __html: A11Y_INLINE_SCRIPT }} />
       </head>
-      <body className="min-h-dvh">
+      {/* Browser extensions (e.g. video speed controllers) add classes to <body> before React loads; ignore that mismatch. */}
+      <body className="min-h-dvh" suppressHydrationWarning>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <A11yApplier />
           <a

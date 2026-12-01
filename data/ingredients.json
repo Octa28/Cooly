@@ -645,5 +645,442 @@
     "defaultQuantity": 1000,
     "allergens": [],
     "animal": null
+  },
+  {
+    "id": "flour",
+    "name": "Flour",
+    "aliases": [
+      "bloem",
+      "plain flour"
+    ],
+    "category": "Grains & bread",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 1000,
+    "allergens": [
+      "gluten"
+    ],
+    "animal": null
+  },
+  {
+    "id": "couscous",
+    "name": "Couscous",
+    "aliases": [],
+    "category": "Grains & bread",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 500,
+    "allergens": [
+      "gluten"
+    ],
+    "animal": null
+  },
+  {
+    "id": "rice-noodles",
+    "name": "Rice noodles",
+    "aliases": [
+      "rijstnoedels",
+      "vermicelli"
+    ],
+    "category": "Grains & bread",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 250,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "pita",
+    "name": "Pita bread",
+    "aliases": [
+      "pita",
+      "pitabroodjes"
+    ],
+    "category": "Grains & bread",
+    "unit": "pcs",
+    "gramsPerPiece": 70,
+    "defaultQuantity": 6,
+    "allergens": [
+      "gluten"
+    ],
+    "animal": null
+  },
+  {
+    "id": "yogurt",
+    "name": "Greek yogurt",
+    "aliases": [
+      "yogurt",
+      "yoghurt",
+      "griekse yoghurt"
+    ],
+    "category": "Dairy & eggs",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 500,
+    "allergens": [
+      "milk"
+    ],
+    "animal": "dairy"
+  },
+  {
+    "id": "cream",
+    "name": "Cooking cream",
+    "aliases": [
+      "cream",
+      "kookroom"
+    ],
+    "category": "Dairy & eggs",
+    "unit": "ml",
+    "gramsPerPiece": null,
+    "defaultQuantity": 200,
+    "allergens": [
+      "milk"
+    ],
+    "animal": "dairy"
+  },
+  {
+    "id": "zucchini",
+    "name": "Courgette",
+    "aliases": [
+      "zucchini"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 250,
+    "defaultQuantity": 1,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "eggplant",
+    "name": "Aubergine",
+    "aliases": [
+      "eggplant"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 300,
+    "defaultQuantity": 1,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "sweet-potato",
+    "name": "Sweet potatoes",
+    "aliases": [
+      "sweet potato",
+      "zoete aardappel"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 1000,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "cabbage",
+    "name": "Pointed cabbage",
+    "aliases": [
+      "cabbage",
+      "spitskool"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 600,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "kale",
+    "name": "Kale",
+    "aliases": [
+      "boerenkool"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 400,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "leek",
+    "name": "Leeks",
+    "aliases": [
+      "leek",
+      "prei"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 200,
+    "defaultQuantity": 2,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "green-beans",
+    "name": "Green beans",
+    "aliases": [
+      "sperziebonen",
+      "haricots verts"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 400,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "aliases": [
+      "bloemkool"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 600,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "spring-onion",
+    "name": "Spring onions",
+    "aliases": [
+      "spring onion",
+      "scallions",
+      "bosui"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 15,
+    "defaultQuantity": 6,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "coriander",
+    "name": "Fresh coriander",
+    "aliases": [
+      "coriander",
+      "cilantro",
+      "koriander"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 30,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "apple",
+    "name": "Apples",
+    "aliases": [
+      "apple",
+      "appels"
+    ],
+    "category": "Fruit",
+    "unit": "pcs",
+    "gramsPerPiece": 150,
+    "defaultQuantity": 6,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "white-beans",
+    "name": "White beans (can)",
+    "aliases": [
+      "white beans",
+      "cannellini",
+      "witte bonen"
+    ],
+    "category": "Cans & jars",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 400,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "tomato-paste",
+    "name": "Tomato paste",
+    "aliases": [
+      "tomatenpuree"
+    ],
+    "category": "Cans & jars",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 70,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "stock-cube",
+    "name": "Vegetable stock cubes",
+    "aliases": [
+      "stock",
+      "bouillon",
+      "bouillonblokjes"
+    ],
+    "category": "Dry goods",
+    "unit": "pcs",
+    "gramsPerPiece": 10,
+    "defaultQuantity": 8,
+    "allergens": [
+      "celery"
+    ],
+    "animal": null
+  },
+  {
+    "id": "cumin",
+    "name": "Ground cumin",
+    "aliases": [
+      "cumin",
+      "komijn"
+    ],
+    "category": "Dry goods",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 40,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "smoked-paprika",
+    "name": "Smoked paprika powder",
+    "aliases": [
+      "paprika powder",
+      "paprikapoeder"
+    ],
+    "category": "Dry goods",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 40,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "aliases": [
+      "suiker"
+    ],
+    "category": "Dry goods",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 1000,
+    "allergens": [],
+    "animal": null
+  },
+  {
+    "id": "cashews",
+    "name": "Cashew nuts",
+    "aliases": [
+      "cashews",
+      "cashewnoten"
+    ],
+    "category": "Dry goods",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 200,
+    "allergens": [
+      "nuts"
+    ],
+    "animal": null
+  },
+  {
+    "id": "sesame-oil",
+    "name": "Sesame oil",
+    "aliases": [
+      "sesamolie"
+    ],
+    "category": "Sauces",
+    "unit": "ml",
+    "gramsPerPiece": null,
+    "defaultQuantity": 150,
+    "allergens": [
+      "sesame"
+    ],
+    "animal": null
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "aliases": [
+      "mosterd"
+    ],
+    "category": "Sauces",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 200,
+    "allergens": [
+      "mustard"
+    ],
+    "animal": null
+  },
+  {
+    "id": "ground-beef",
+    "name": "Minced beef",
+    "aliases": [
+      "ground beef",
+      "mince",
+      "rundergehakt"
+    ],
+    "category": "Meat, fish & tofu",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 500,
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon fillets",
+    "aliases": [
+      "salmon",
+      "zalm"
+    ],
+    "category": "Meat, fish & tofu",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 250,
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "shrimp",
+    "name": "Prawns",
+    "aliases": [
+      "shrimp",
+      "garnalen"
+    ],
+    "category": "Meat, fish & tofu",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 200,
+    "allergens": [
+      "crustaceans"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "sausage",
+    "name": "Smoked sausage",
+    "aliases": [
+      "sausage",
+      "rookworst"
+    ],
+    "category": "Meat, fish & tofu",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "defaultQuantity": 275,
+    "allergens": [],
+    "animal": "pork"
   }
 ]

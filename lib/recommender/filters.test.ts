@@ -59,8 +59,16 @@ describe("diet and equipment filters", () => {
     for (const r of recipes) expect(r.dietTags).toContain("vegan");
   });
 
-  it("excludes recipes that need equipment the user doesn't have", () => {
+  it("with no equipment, shows exactly the recipes that need none", () => {
     const ids = shown({}, { ...NONE, equipment: [] }).map((r) => r.id).sort();
-    expect(ids).toEqual(["greek-salad", "overnight-oats"]);
+    const expected = RECIPES.filter((r) => r.equipment.length === 0).map((r) => r.id).sort();
+    expect(expected.length).toBeGreaterThan(0);
+    expect(ids).toEqual(expected);
+  });
+
+  it("a stove-only kitchen never sees oven, microwave, blender or air-fryer recipes", () => {
+    for (const r of shown({}, { ...NONE, equipment: ["stove"] })) {
+      expect(r.equipment.every((e) => e === "stove"), r.id).toBe(true);
+    }
   });
 });

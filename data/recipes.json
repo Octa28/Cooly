@@ -1091,5 +1091,1492 @@
     ],
     "featuredRank": 19,
     "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "boerenkool-stamppot",
+    "title": "Kale stamppot with smoked sausage",
+    "cuisine": "Dutch",
+    "summary": "Mashed potatoes and kale, the classic Dutch winter dinner.",
+    "servings": 2,
+    "minutes": 35,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 600,
+        "optional": false
+      },
+      {
+        "id": "kale",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "sausage",
+        "quantity": 275,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "mustard",
+        "quantity": 15,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 5,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Peel and quarter the potatoes and boil them for 10 minutes.",
+      "Put the kale on top of the potatoes, cover and cook for 10 more minutes.",
+      "Warm the sausage in hot (not boiling) water for 10 minutes.",
+      "Drain, then mash the potatoes and kale with the milk and butter. Serve with the sausage and mustard."
+    ],
+    "dietTags": [],
+    "featuredRank": 20,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "hutspot",
+    "title": "Hutspot",
+    "cuisine": "Dutch",
+    "summary": "Potato, carrot and onion mash; cheap and filling.",
+    "servings": 2,
+    "minutes": 30,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 600,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 5,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Peel and chop the potatoes, carrots and onions.",
+      "Boil everything together for 20 minutes until soft.",
+      "Drain and mash roughly with the butter and milk.",
+      "Season well with salt and pepper."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 21,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "pannenkoeken",
+    "title": "Dutch pancakes",
+    "cuisine": "Dutch",
+    "summary": "Large, thin pancakes; sweet or savoury.",
+    "servings": 2,
+    "minutes": 25,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "flour",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 20,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Whisk the flour, eggs and a pinch of salt, then add the milk bit by bit until smooth.",
+      "Leave the batter for 10 minutes.",
+      "Melt a little butter in a large pan and pour in a thin layer of batter.",
+      "Cook for 2 minutes per side. Serve with sugar or whatever you like."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 22,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "spitskool-sausage",
+    "title": "Pointed cabbage with smoked sausage",
+    "cuisine": "Dutch",
+    "summary": "A quick one-pan dinner with cabbage, onion and sausage.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "sausage",
+        "quantity": 275,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "mustard",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Slice the cabbage and onion thinly.",
+      "Cut the sausage into rounds and brown them in a wide pan.",
+      "Add the onion and cabbage and stir-fry for 8 minutes.",
+      "Season and stir in a little mustard if you like."
+    ],
+    "dietTags": [],
+    "featuredRank": 23,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "dal",
+    "title": "Red lentil dal",
+    "cuisine": "Indian",
+    "summary": "Spiced lentils with rice; one of the cheapest meals there is.",
+    "servings": 2,
+    "minutes": 30,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "lentils",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "canned-tomatoes",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Start the rice.",
+      "Soften the onion, then add garlic, ginger, curry powder and cumin for 1 minute.",
+      "Add the rinsed lentils, tomatoes and 500 ml water. Simmer for 20 minutes.",
+      "Serve over rice with coriander if you have it."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 24,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "aloo-gobi",
+    "title": "Cauliflower and potato curry",
+    "cuisine": "Indian",
+    "summary": "Aloo gobi: spiced cauliflower and potatoes.",
+    "servings": 2,
+    "minutes": 35,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "cauliflower",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "potato",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "canned-tomatoes",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cut the cauliflower into florets and the potatoes into small cubes.",
+      "Fry the onion with the spices for 2 minutes.",
+      "Add the vegetables, tomatoes and a splash of water. Cover and cook for 20 minutes.",
+      "Stir now and then; finish with coriander."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 25,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "sweet-potato-curry",
+    "title": "Sweet potato and spinach curry",
+    "cuisine": "Thai",
+    "summary": "Creamy coconut curry with sweet potato.",
+    "servings": 2,
+    "minutes": 30,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Start the rice.",
+      "Fry the onion and curry powder, then add the cubed sweet potato.",
+      "Pour in the coconut milk and simmer for 15 minutes.",
+      "Stir in the spinach until it wilts."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 26,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "couscous-salad",
+    "title": "Chickpea couscous salad",
+    "cuisine": "North African",
+    "summary": "A no-cook salad; only a kettle needed.",
+    "servings": 2,
+    "minutes": 15,
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "couscous",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "chickpeas",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pour 200 ml boiling water over the couscous, cover and leave for 5 minutes.",
+      "Chop the cucumber and tomatoes; drain the chickpeas.",
+      "Fluff the couscous with a fork and mix everything in.",
+      "Dress with lemon juice, oil and salt."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 27,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "roast-veg-feta",
+    "title": "Roasted vegetables with feta",
+    "cuisine": "Mediterranean",
+    "summary": "A tray of roasted courgette, aubergine and pepper.",
+    "servings": 2,
+    "minutes": 40,
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "zucchini",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "eggplant",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "feta",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut the vegetables into chunks and toss them with oil and salt on a tray.",
+      "Roast for 30 minutes, turning once.",
+      "Crumble the feta over the top."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 28,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "baked-salmon",
+    "title": "Baked salmon with green beans",
+    "cuisine": "Nordic",
+    "summary": "Salmon from the oven with rice and beans.",
+    "servings": 2,
+    "minutes": 25,
+    "equipment": [
+      "oven",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "salmon",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "green-beans",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C and start the rice.",
+      "Put the salmon on a tray with garlic, lemon slices and a little oil. Bake for 15 minutes.",
+      "Boil the green beans for 6 minutes.",
+      "Serve together with lemon juice on top."
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 29,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "garlic-prawn-pasta",
+    "title": "Garlic prawn pasta",
+    "cuisine": "Italian",
+    "summary": "Pasta with prawns, garlic and lemon.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "shrimp",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Cook the pasta.",
+      "Melt the butter and fry the garlic (and chili) for 1 minute.",
+      "Add the prawns and cook for 3 minutes until pink.",
+      "Toss with the pasta, a splash of pasta water and lemon juice."
+    ],
+    "dietTags": [
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 30,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "bolognese",
+    "title": "Spaghetti bolognese",
+    "cuisine": "Italian",
+    "summary": "The student classic, with extra vegetables.",
+    "servings": 2,
+    "minutes": 40,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "ground-beef",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "canned-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the mince until brown, then add the chopped onion, carrot and garlic.",
+      "Stir in the tomato paste, then the tomatoes. Simmer for 25 minutes.",
+      "Cook the pasta meanwhile.",
+      "Season the sauce and serve over the pasta."
+    ],
+    "dietTags": [],
+    "featuredRank": 31,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "minestrone",
+    "title": "Minestrone",
+    "cuisine": "Italian",
+    "summary": "Vegetable and bean soup with small pasta.",
+    "servings": 2,
+    "minutes": 35,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "white-beans",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "pasta",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "canned-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "zucchini",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "stock-cube",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Soften the chopped onion and carrot for 5 minutes.",
+      "Add the courgette, tomatoes, beans, stock cube and 700 ml water.",
+      "Simmer for 15 minutes, then add the pasta and cook until done.",
+      "Season and serve."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 32,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "pasta-alla-norma",
+    "title": "Pasta alla Norma",
+    "cuisine": "Italian",
+    "summary": "Pasta with fried aubergine in tomato sauce.",
+    "servings": 2,
+    "minutes": 30,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "eggplant",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "canned-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "parmesan",
+        "quantity": 30,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cube the aubergine and fry it in oil until golden.",
+      "Add garlic, then the tomatoes. Simmer for 10 minutes.",
+      "Cook the pasta and mix it into the sauce.",
+      "Top with parmesan if you have it."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 33,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "chicken-traybake",
+    "title": "Chicken and potato traybake",
+    "cuisine": "European",
+    "summary": "Everything roasts on one tray.",
+    "servings": 2,
+    "minutes": 45,
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "smoked-paprika",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Cut the potatoes, pepper and onion into chunks; cut the chicken into pieces.",
+      "Toss everything with oil, paprika and salt on a tray.",
+      "Roast for 35 minutes, turning halfway."
+    ],
+    "dietTags": [],
+    "featuredRank": 34,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "mac-and-cheese",
+    "title": "Mac and cheese",
+    "cuisine": "American",
+    "summary": "Stovetop macaroni in a cheese sauce.",
+    "servings": 2,
+    "minutes": 25,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "flour",
+        "quantity": 20,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the pasta.",
+      "Melt the butter, stir in the flour for 1 minute, then whisk in the milk.",
+      "Simmer until thick, then stir in the cheese.",
+      "Mix with the drained pasta."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 35,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "beef-tacos",
+    "title": "Beef tacos",
+    "cuisine": "Mexican",
+    "summary": "Spiced mince in warm wraps.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "ground-beef",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "smoked-paprika",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion, then the mince with paprika and cumin until cooked.",
+      "Dice the tomatoes.",
+      "Warm the wraps.",
+      "Fill with mince, tomato and cheese."
+    ],
+    "dietTags": [],
+    "featuredRank": 36,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "rice-noodle-stir-fry",
+    "title": "Rice noodles with egg and cashews",
+    "cuisine": "Thai",
+    "summary": "Pad thai-style noodles, lighter on the wallet.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "rice-noodles",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "cashews",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Soak the noodles in hot water for 5 minutes, then drain.",
+      "Fry the garlic, push it aside and scramble the eggs.",
+      "Add the noodles, soy sauce and lemon juice and toss for 2 minutes.",
+      "Top with spring onions and chopped cashews."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 37,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "leek-potato-soup",
+    "title": "Leek and potato soup",
+    "cuisine": "French",
+    "summary": "Smooth, cheap and good for a cold day.",
+    "servings": 2,
+    "minutes": 35,
+    "equipment": [
+      "stove",
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "leek",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "stock-cube",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cream",
+        "quantity": 50,
+        "optional": true
+      },
+      {
+        "id": "butter",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Slice the leeks and onion and soften them in butter for 8 minutes.",
+      "Add the cubed potatoes, stock cube and 800 ml water. Simmer for 20 minutes.",
+      "Blend until smooth.",
+      "Stir in cream if you like, and season."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 38,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "chickpea-pita",
+    "title": "Spiced chickpea pitas",
+    "cuisine": "Middle Eastern",
+    "summary": "Warm pitas with crispy chickpeas and garlic yogurt.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pita",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "chickpeas",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "yogurt",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the drained chickpeas with cumin until crisp, about 8 minutes.",
+      "Mix the yogurt with grated garlic and lemon juice.",
+      "Slice the cucumber and warm the pitas.",
+      "Fill the pitas with chickpeas, cucumber and the yogurt sauce."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 39,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "mug-omelette",
+    "title": "Microwave mug omelette",
+    "cuisine": "Breakfast",
+    "summary": "Eggs cooked in a mug in two minutes.",
+    "servings": 2,
+    "minutes": 5,
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 20,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Beat the eggs with the milk in a large mug.",
+      "Stir in the cheese and sliced spring onion.",
+      "Microwave for 1 minute, stir, then 30–60 seconds more until set."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 40,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "apple-crumble",
+    "title": "Apple crumble",
+    "cuisine": "British",
+    "summary": "Baked apples under a buttery oat crumble.",
+    "servings": 2,
+    "minutes": 45,
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "apple",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "flour",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "oats",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 60,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 180 °C.",
+      "Slice the apples into a small dish.",
+      "Rub the flour, butter and sugar together, then mix in the oats.",
+      "Scatter over the apples and bake for 30 minutes."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 41,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "yogurt-bowl",
+    "title": "Greek yogurt bowl",
+    "cuisine": "Breakfast",
+    "summary": "Yogurt, banana and oats; no cooking.",
+    "servings": 2,
+    "minutes": 5,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "yogurt",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "banana",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "oats",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spoon the yogurt into a bowl.",
+      "Top with sliced banana and oats.",
+      "Drizzle with honey if you like."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 42,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "sesame-green-beans",
+    "title": "Sesame green beans with rice",
+    "cuisine": "Chinese",
+    "summary": "Garlicky green beans with soy and sesame.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "green-beans",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "sesame-oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Start the rice.",
+      "Boil the green beans for 4 minutes, then drain.",
+      "Fry the garlic in sesame oil, add the beans and soy sauce and toss for 3 minutes.",
+      "Serve over rice."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 43,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "banana-smoothie",
+    "title": "Banana oat smoothie",
+    "cuisine": "Breakfast",
+    "summary": "A filling breakfast you can drink on the way.",
+    "servings": 2,
+    "minutes": 5,
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "banana",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "oats",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 15,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put everything in the blender.",
+      "Blend until smooth.",
+      "Add a little more milk if it's too thick."
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 44,
+    "source": "Team-curated placeholder, not yet checked by the team"
+  },
+  {
+    "id": "sweet-potato-fries",
+    "title": "Air-fryer sweet potato fries",
+    "cuisine": "Snack",
+    "summary": "Crispy fries with smoked paprika.",
+    "servings": 2,
+    "minutes": 20,
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "smoked-paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cut the sweet potatoes into thin fries.",
+      "Toss with oil, paprika and salt.",
+      "Air-fry at 200 °C for 15 minutes, shaking halfway."
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "featuredRank": 45,
+    "source": "Team-curated placeholder, not yet checked by the team"
   }
 ]

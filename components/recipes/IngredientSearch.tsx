@@ -8,9 +8,6 @@ import { field } from "@/components/ui/styles";
 import { formatAmount, normalise, plural } from "@/lib/format";
 import type { Fridge, Ingredient } from "@/lib/types";
 
-// Shown when the field is focused but empty (Nielsen #6 Recognition rather than recall).
-const COMMON = ["egg", "pasta", "rice", "onion", "garlic", "canned-tomatoes", "potato", "cheese"];
-
 const USAGE = new Map<string, number>();
 for (const r of RECIPES) for (const item of r.ingredients) USAGE.set(item.id, (USAGE.get(item.id) ?? 0) + 1);
 
@@ -29,18 +26,10 @@ function score(ingredient: Ingredient, q: string): { score: number; alias: strin
   return best;
 }
 
-function buildOptions(query: string, fridge: Fridge): { label: string; options: Option[] } {
+/** Matching ingredients (up to 6) and recipes (up to 3) for what's been typed; nothing for an empty field. */
+function buildOptions(query: string, fridge: Fridge): Option[] {
   const q = normalise(query);
-  if (!q) {
-    return {
-      label: "Common ingredients",
-      options: COMMON.filter((id) => !(id in fridge)).map((id) => ({
-        kind: "ingredient" as const,
-        ingredient: INGREDIENTS.find((i) => i.id === id)!,
-        alias: null,
-      })),
-    };
-  }
+  if (!q) return [];
   const ingredients = INGREDIENTS.filter((i) => !(i.id in fridge))
     .map((ingredient) => ({ ingredient, ...score(ingredient, q) }))
     .filter((x) => x.score > 0)
@@ -55,7 +44,7 @@ function buildOptions(query: string, fridge: Fridge): { label: string; options: 
   const recipes = RECIPES.filter((r) => normalise(r.title).includes(q))
     .slice(0, 3)
     .map((r) => ({ kind: "recipe" as const, id: r.id, title: r.title, minutes: r.minutes }));
-  return { label: "Ingredients", options: [...ingredients, ...recipes] };
+  return [...ingredients, ...recipes];
 }
 
 function Highlight({ text, query }: { text: string; query: string }) {
@@ -89,11 +78,12 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
 
-  const { label, options } = useMemo(() => buildOptions(query, fridge), [query, fridge]);
+  const options = useMemo(() => buildOptions(query, fridge), [query, fridge]);
   const items = Object.keys(fridge).map((id) => INGREDIENTS.find((i) => i.id === id)!);
   const ingredientOptions = options.filter((o) => o.kind === "ingredient");
   const recipeOptions = options.filter((o) => o.kind === "recipe");
-  const showList = open && (options.length > 0 || query.trim() !== "");
+  // Suggestions only while something is typed.
+  const showList = open && query.trim() !== "";
 
   function changeQuery(value: string) {
     setQuery(value);
@@ -109,6 +99,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       onAdd(option.ingredient);
       setQuery("");
       setActive(-1);
+      setOpen(false); // the list closes; it opens again as soon as the next ingredient is typed
       inputRef.current?.focus();
     } else {
       setOpen(false);
@@ -119,9 +110,10 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
   function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
     switch (e.key) {
       case "ArrowDown":
+        if (!options.length) break;
         e.preventDefault();
         setOpen(true);
-        if (options.length) setActive((a) => (a + 1) % options.length);
+        setActive((a) => (a + 1) % options.length);
         break;
       case "ArrowUp":
         if (!showList || !options.length) break;
@@ -204,7 +196,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       {/* Mouse convenience only: tapping empty space in the bar focuses the field, which keyboard users reach directly. */}
       {/* eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions */}
       <div
-        className={`flex min-h-14 items-center gap-2 pr-1.5 pl-4 ${field}`}
+        className={`flex min-h-[3.25rem] items-center gap-2 pr-1.5 pl-4 ${field}`}
         onClick={(e) => {
           if (e.target === e.currentTarget) inputRef.current?.focus();
         }}
@@ -230,7 +222,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           onFocus={() => setOpen(true)}
           onBlur={() => setOpen(false)}
           onKeyDown={onKeyDown}
-          className="min-h-12 min-w-0 flex-1 bg-transparent text-[1.0625rem] outline-none placeholder:text-ink-muted"
+          className="min-h-11 min-w-0 flex-1 bg-transparent outline-none placeholder:text-ink-muted"
         />
         {/* An explicit way to run the search; Enter and leaving the field do the same. */}
         <button
@@ -241,7 +233,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
             setOpen(false);
             onCommit();
           }}
-          className="grid size-11 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-[filter] duration-150 hover:brightness-110"
+          className="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-[filter] duration-150 hover:brightness-110"
         >
           <ArrowRight size={20} weight="bold" aria-hidden="true" />
         </button>
@@ -290,12 +282,12 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         role="listbox"
         aria-label="Suggestions"
         hidden={!showList}
-        className="absolute inset-x-0 top-[3.75rem] z-20 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]"
+        className="absolute inset-x-0 top-[3.5rem] z-20 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]"
       >
         {ingredientOptions.length > 0 && (
-          <ul role="group" aria-label={label}>
+          <ul role="group" aria-label="Ingredients">
             <li role="presentation" className="px-3 pt-2 pb-1 text-label font-semibold text-ink-muted">
-              {label}
+              Ingredients
             </li>
             {ingredientOptions.map((o) => option(o, options.indexOf(o)))}
           </ul>

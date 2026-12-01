@@ -233,12 +233,12 @@ export function RecipesScreen() {
       */}
       <div
         className={`flex flex-col justify-center transition-[min-height] duration-300 ease-out ${
-          committed ? "min-h-0" : "min-h-[calc(100dvh-8rem-env(safe-area-inset-bottom))]"
+          committed ? "min-h-0" : "mx-auto min-h-[calc(100dvh-8rem-env(safe-area-inset-bottom))] w-full max-w-[20.5rem]"
         }`}
       >
         {/* Scrolls away with a fade and slight shrink as you scroll down (hero-fx in globals.css). */}
         <header className={`hero-fx transition-[padding] duration-200 ease-out ${committed ? "pt-8" : "text-center"}`}>
-          <h1 className={`font-display font-extrabold ${committed ? "text-title" : "text-display"}`}>
+          <h1 className={`font-display font-extrabold ${committed ? "text-2xl" : "text-[1.875rem] leading-tight"}`}>
             What are we cooking?
           </h1>
         </header>
@@ -255,16 +255,27 @@ export function RecipesScreen() {
               e.stopPropagation(); // and no Enter or arrow handling further down
             }
           }}
-          className={`scroll-fx mt-6 transition-opacity duration-150 ${loading ? "pointer-events-none opacity-60" : ""}`}
+          className={`scroll-fx transition-opacity duration-150 ${committed ? "mt-5" : "mt-7"} ${loading ? "pointer-events-none opacity-60" : ""}`}
         >
           <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} onCommit={() => search()} />
 
-          {/* Budget, filters and sort as one row of small chips; it scrolls sideways if the text is large. */}
-          <div className="no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5 pb-1 motion-safe:animate-[fade-in_200ms_ease-out]">
+          {/*
+            Budget, filters and sort. On the start screen they sit in a centred grid under the search bar:
+            the budget as wide as the bar, Filters and Sort half each. With results showing they shrink to
+            one row of small chips (it scrolls sideways if the text is large), so recipes stay in view.
+          */}
+          <div
+            className={
+              committed ? "no-scrollbar -mx-5 mt-3 flex gap-2 overflow-x-auto px-5 pb-1" : "mt-3 grid grid-cols-2 gap-2"
+            }
+          >
             {hydrated && (
               <BudgetSheet
                 trigger={
-                  <button type="button" className={`${chip} ${budgetSet ? chipActive : ""}`}>
+                  <button
+                    type="button"
+                    className={`${chip} ${budgetSet ? chipActive : ""} ${committed ? "" : "col-span-2 justify-center"}`}
+                  >
                     <Wallet size={18} aria-hidden="true" />
                     <span className="sr-only">Budget: </span>
                     <span className="tabular-nums">{budgetLabel(range)}</span>
@@ -286,7 +297,10 @@ export function RecipesScreen() {
             )}
             <FilterSheet
               trigger={
-                <button type="button" className={`${chip} ${filterCount > 0 ? chipActive : ""}`}>
+                <button
+                  type="button"
+                  className={`${chip} ${filterCount > 0 ? chipActive : ""} ${committed ? "" : "justify-center"}`}
+                >
                   <SlidersHorizontal size={18} aria-hidden="true" />
                   Filters
                   {filterCount > 0 && <span className="tabular-nums">· {filterCount}</span>}
@@ -303,7 +317,7 @@ export function RecipesScreen() {
             />
             <SortSheet
               trigger={
-                <button type="button" className={chip}>
+                <button type="button" className={`${chip} ${committed ? "" : "min-w-0 justify-center"}`}>
                   <ArrowsDownUp size={18} aria-hidden="true" />
                   <span className="sr-only">Sort: </span>
                   {sortOption.short}

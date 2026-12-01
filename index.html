@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Cooly: find out what you can cook with what's already in your fridge.">
+  <meta name="theme-color" content="#fbf7f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+  <title>Cooly</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to recipes</a>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+  <header class="hero" id="hero">
+    <div class="hero-float" aria-hidden="true">
+      <span style="--x: 8%;  --y: 18%; --r: -12deg; --k: 1.4">🍅</span>
+      <span style="--x: 86%; --y: 12%; --r: 10deg;  --k: 1.9">🥚</span>
+      <span style="--x: 78%; --y: 64%; --r: -6deg;  --k: 1.1">🧄</span>
+      <span style="--x: 14%; --y: 70%; --r: 14deg;  --k: 1.7">🥕</span>
+      <span style="--x: 50%; --y: 4%;  --r: 4deg;   --k: 1.2">🧅</span>
+    </div>
+    <div class="hero-inner">
+      <p class="brand">Cooly</p>
+      <h1 class="hero-title">What's in your fridge?</h1>
+      <p class="hero-sub">Add what you have and see what you can cook right now, or what's only a few ingredients away.</p>
+    </div>
+  </header>
+
+  <div class="dock" id="dock">
+    <div class="dock-inner">
+      <div class="search" id="search">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <ul class="chips" id="chips" aria-label="Your ingredients"></ul>
+        <input id="q" class="search-input" type="text"
+               role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list"
+               aria-label="Add an ingredient or search recipes"
+               autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"
+               placeholder="Add an ingredient, e.g. eggs">
+        <button type="button" class="search-clear" id="clear" hidden>Clear all</button>
+        <div class="suggest" id="suggest" role="listbox" aria-label="Suggestions" hidden></div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filters"></div>
+    </div>
+  </div>
+
+  <!-- Outside the dock: its backdrop-filter would trap a fixed-position child. -->
+  <div class="toast" id="toast" hidden>
+    <span id="toast-text"></span>
+    <button type="button" class="btn" id="toast-undo">Undo</button>
+  </div>
+
+  <main class="results" id="results" tabindex="-1">
+    <div class="results-head reveal">
+      <h2 id="results-title">Popular this week</h2>
+      <p id="results-sub" class="muted"></p>
+    </div>
+    <ul class="grid" id="grid" aria-labelledby="results-title"></ul>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-emoji" aria-hidden="true">🥄</p>
+      <h3>No recipes match</h3>
+      <p class="muted" id="empty-text"></p>
+      <button type="button" class="btn btn-ghost" id="empty-reset">Clear search and filters</button>
+    </div>
+    <p class="note muted">We assume you have salt, pepper, oil and water. Prices are estimates per serving.</p>
+  </main>
+
+  <dialog class="prep" id="prep" aria-labelledby="prep-title">
+    <div class="prep-media" id="prep-media"><span class="prep-emoji" id="prep-emoji" aria-hidden="true"></span></div>
+    <div class="prep-body">
+      <h2 id="prep-title"></h2>
+      <p class="meta" id="prep-meta"></p>
+      <h3>Ingredients</h3>
+      <ul class="prep-ingredients" id="prep-ingredients"></ul>
+      <h3>Steps</h3>
+      <ol class="prep-steps" id="prep-steps"></ol>
+    </div>
+    <form method="dialog" class="prep-actions">
+      <button class="btn btn-primary" value="close">Close</button>
+    </form>
+  </dialog>
+
+  <p class="sr-only" aria-live="polite" id="live"></p>
+  <noscript><p class="note">Cooly needs JavaScript to run.</p></noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

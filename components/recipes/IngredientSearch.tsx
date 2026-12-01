@@ -2,7 +2,7 @@
 
 import { useId, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { MagnifyingGlass, X } from "@phosphor-icons/react";
+import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
 import { INGREDIENTS, RECIPES } from "@/lib/data";
 import { formatAmount, normalise, plural } from "@/lib/format";
 import type { Fridge, Ingredient } from "@/lib/types";
@@ -203,12 +203,12 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       {/* Mouse convenience only: tapping empty space in the bar focuses the field, which keyboard users reach directly. */}
       {/* eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions */}
       <div
-        className="flex min-h-14 flex-wrap items-center gap-2 rounded-control border-2 border-border bg-surface py-1.5 pr-1.5 pl-3 focus-within:border-accent"
+        className="flex min-h-16 flex-wrap items-center gap-2 rounded-card border-2 border-border bg-bg py-2 pr-2 pl-4 transition-colors duration-150 focus-within:border-accent"
         onClick={(e) => {
           if (e.target === e.currentTarget) inputRef.current?.focus();
         }}
       >
-        <MagnifyingGlass size={22} aria-hidden="true" className="shrink-0 text-ink-muted" />
+        <MagnifyingGlass size={24} aria-hidden="true" className="shrink-0 text-accent" />
         {items.length > 0 && (
           <ul aria-label="In your fridge" className="contents">
             {items.map((i) => (
@@ -254,7 +254,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           onFocus={() => setOpen(true)}
           onBlur={() => setOpen(false)}
           onKeyDown={onKeyDown}
-          className="min-h-11 min-w-0 flex-1 basis-40 bg-transparent outline-none placeholder:text-ink-muted"
+          className="min-h-11 min-w-0 flex-1 basis-40 bg-transparent text-lg outline-none placeholder:text-ink-muted"
         />
         {items.length > 0 && (
           <button
@@ -268,6 +268,18 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
             Clear all
           </button>
         )}
+        {/* An explicit way to run the search; Enter and leaving the field do the same (decision D-19). */}
+        <button
+          type="button"
+          onClick={() => {
+            setOpen(false);
+            onCommit();
+          }}
+          className="ml-auto flex min-h-12 items-center gap-2 rounded-control bg-brand px-4 font-semibold text-on-brand"
+        >
+          Find recipes
+          <ArrowRight size={18} aria-hidden="true" />
+        </button>
       </div>
 
       <div

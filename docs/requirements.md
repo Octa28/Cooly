@@ -81,7 +81,17 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 - **User story:** As a student, I want the results to stay still while I'm still typing or dragging, so that the page doesn't jump around.
 - **System requirements:**
   - Results shall update only when a search is committed: Enter or leaving the ingredient field, releasing a price handle, entering a typed price, applying filters or choosing a sort.
-  - While the answer is on its way (simulated 100 ms), the search controls shall be inactive and keep keyboard focus.
+  - A "Find recipes" button shall also commit the search.
+  - While the answer is on its way (simulated 500 ms), the search controls shall be inactive and keep keyboard focus. "Finding recipes…" shall be shown, plus skeleton cards when there are no results yet.
+- **MoSCoW:** Must
+- **Status:** done
+
+### FR-14 Results in pages of five
+- **User story:** As a student, I want a few good recipes first, so that I'm not overwhelmed by a long list.
+- **System requirements:**
+  - The system shall show the first 5 recipes of a search, in list order.
+  - "Show 5 more" shall load the next 5 from the server.
+  - The page shall show "Showing N of M recipes", and each list heading shall show its total count.
 - **MoSCoW:** Must
 - **Status:** done
 
@@ -121,4 +131,5 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 | NFR-04 | No horizontal scrolling at 320 px wide with text at 200% | Must | Checked on the Recipes screen |
 | NFR-05 | Status is never shown by colour alone (shape + word + count) | Must | Done |
 | NFR-06 | Layout has no horizontal scrolling at 390 px with the largest text size (28 px body) | Must | Checked on Recipes and Settings |
-| NFR-07 | Results appear ≤ 300 ms after a committed search (simulated server: 100 ms) | Must | Done locally; to re-check once a real server exists |
+| NFR-07 | Results appear ≤ 1 s after a committed search, with a visible loading state from the first frame (simulated server: 500 ms) | Must | Done locally; to re-check once a real server exists |
+| NFR-08 | All scroll motion stops when the phone's reduce-motion setting or Settings → Reduce motion is on | Must | Checked |

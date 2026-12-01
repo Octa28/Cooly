@@ -489,7 +489,7 @@ Clean white paper, dark ink, one cyan pen (the team's **"Paletă Cyan"**, adopte
 - Marketing copy: "Unlock", "Elevate", "Seamless", "Discover the power of", "Let's get cooking! 🍳", "Oops!".
 - Lorem ipsum or obviously fake data ("John Doe", "Recipe 1"). Use real ingredient names, realistic Dutch prices and real recipe names.
 - **AI-generated food images.** They look fake and mislead about the dish.
-- Animation for its own sake: bouncing, staggered fade-ins, parallax. (One agreed exception, D-16: recipe cards fade in and rise 8 px once as they scroll into view, 200 ms, no stagger, off with reduced motion.)
+- Animation for its own sake: bouncing, staggered fade-ins, parallax. (Proposed exception, D-23, pending team agreement: scroll-driven motion on the recipes screen, apple.com-style. Cards, headings and the search panel fade in as they enter from the bottom and fade out as they leave at the top; the hero title shrinks away. It moves only with scrolling, never on its own, and is off with reduced motion.)
 
 ### 11.3 Colour tokens (contrast checked: all text pairs pass WCAG AA, most AAA)
 Define them as CSS variables in `app/globals.css` and map them with Tailwind v4's `@theme` there (there is no `tailwind.config`). **Never use raw hex values in components.** Source: the team's "Paletă Cyan" design system (cyan `#00A6D6`, white, ink `#0E1417`).

@@ -185,8 +185,13 @@ body {
 }
 
 /*
- * Scroll reveal (decision D-16, an agreed exception to CLAUDE.md 11.2): each recipe card fades in
- * and rises 8 px once, in 200 ms, as it enters the screen. No stagger. See useReveal().
+ * Scroll motion (decision D-23, a proposed exception to CLAUDE.md 11.2, replacing D-16).
+ * Driven by the scroll position itself, like apple.com: recipe cards, headings and the search panel
+ * rise and fade in as they enter from the bottom and fade out as they leave at the top. The hero
+ * title shrinks and fades as it scrolls away. Nothing moves unless you scroll, and nothing moves
+ * with reduced motion (rules at the end of this file).
+ *
+ * Browsers without scroll-driven animations get the simpler `.reveal` fade-in (see useReveal).
  */
 .reveal {
   opacity: 0;
@@ -198,6 +203,58 @@ body {
 .reveal.is-visible {
   opacity: 1;
   translate: 0 0;
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+  .scroll-fx {
+    animation: scroll-fx linear both;
+    animation-timeline: view();
+  }
+  /* Something you're working in never fades: a focused card or panel stays fully visible. */
+  .scroll-fx:focus-within {
+    animation: none;
+  }
+  .hero-fx {
+    animation: hero-fx linear both;
+    animation-timeline: view();
+    animation-range: exit 0% exit 100%;
+  }
+}
+
+@keyframes scroll-fx {
+  entry 0% {
+    opacity: 0;
+    translate: 0 40px;
+    scale: 0.94;
+  }
+  entry 100% {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+  exit 0% {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+  exit 100% {
+    opacity: 0;
+    translate: 0 -24px;
+    scale: 0.96;
+  }
+}
+
+@keyframes hero-fx {
+  to {
+    opacity: 0;
+    translate: 0 -32px;
+    scale: 0.92;
+  }
 }
 
 /* Settings → Text size: scales every rem in the app (17 / 20 / 24 / 28 px body). */
@@ -233,6 +290,10 @@ html[data-text-size="4"] {
     opacity: 1;
     translate: none;
   }
+  html:not(.motion-allowed) .scroll-fx,
+  html:not(.motion-allowed) .hero-fx {
+    animation: none;
+  }
 }
 html.reduce-motion *,
 html.reduce-motion *::before,
@@ -243,4 +304,8 @@ html.reduce-motion *::after {
 html.reduce-motion .reveal {
   opacity: 1;
   translate: none;
+}
+html.reduce-motion .scroll-fx,
+html.reduce-motion .hero-fx {
+  animation: none;
 }

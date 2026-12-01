@@ -135,3 +135,24 @@ Append-only. Format: CLAUDE.md section 14.1.
   - React's lint rules caught `Date.now()` and a ref write during render, and a synchronous setState in an effect; all were restructured.
 - **Requirements:** FR-09 to FR-13, NFR-06, NFR-07
 - **Commit / PR:** see `git log` on feature/search-home
+
+### 2026-12-01 16:28 · feature/search-home
+- **Tool:** Claude Code (Claude Opus 5.5)
+- **Type:** UI scaffolding, logic
+- **Core prompt for slides:** yes (scroll-driven motion and pagination)
+- **Prompt (verbatim):**
+  > 1. regarding design, there needs to be more dynamic design. as apple.com has that scrolling motion design where elements appear and disappear when scrolling, that can be done here. start with a more modern design on the homepage at the search bar.
+  > 2. increase the loading timer to 0.5 seconds.
+  > 3. dont load all the recipies that apply directly. load only 5 and add a button "show more" to show 5 more recepies and so on
+- **AI output:**
+  - Scroll-driven CSS animations (`scroll-fx`, `hero-fx` in `app/globals.css`) on cards, headings, summary, search panel and hero title, off with reduced motion.
+  - Start-page hero restyled, with the search controls in one panel; a larger search field with a "Find recipes" button.
+  - `lib/api.ts`: 500 ms latency, pages of 5 (`recommendPage`, `PAGE_SIZE`), totals per list; new `lib/api.test.ts` (57 tests in total).
+  - "Show 5 more" with a loading label, a "Showing N of M" line, a "Finding recipes…" status and skeleton cards.
+  - Decisions D-23 to D-26, FR-14, NFR-08.
+- **Human in the loop:** Octavian overrode his earlier choice of a subtle fade-in (D-16) and asked for apple.com-style scroll motion. The AI flagged the conflict with CLAUDE.md 11.2 and logged D-23 as proposed for the team. Pending PR review.
+- **AI issues found:**
+  - The browser check first showed no scroll animation at all. Turbopack's dev cache in `.next/dev` kept serving the old CSS even after a server restart, and the AI had misread the same symptom the week before as a watcher glitch. Fixed by clearing `.next/dev`.
+  - Fading cards could hide a focused link at the top edge; `.scroll-fx:focus-within` turns the effect off for the element in use.
+- **Requirements:** FR-10, FR-14, NFR-07, NFR-08
+- **Commit / PR:** see `git log` on feature/search-home

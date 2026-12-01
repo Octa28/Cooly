@@ -17,3 +17,6 @@ Format: CLAUDE.md section 14.3.
 | Recipes and ingredients in `data/` | dataset | Example recipes | Written for this project (not checked by the team yet) | — | 2026-11-25 |
 | Radix UI Dialog (`@radix-ui/react-dialog`) | library | Accessible bottom sheets (focus trap, Esc, focus return) | MIT | https://www.radix-ui.com/primitives/docs/components/dialog | 2026-11-25 |
 | Example offers in `data/offers.json` | dataset | Placeholder Albert Heijn / Jumbo prices | Invented for this project, not real prices | — | 2026-11-25 |
+| pandas | library | Notebook: load and explore `data/*.json` | BSD-3-Clause | https://pandas.pydata.org | 2026-12-01 |
+| NumPy | library | Notebook: numeric work for the k-NN prototype | BSD-3-Clause | https://numpy.org | 2026-12-01 |
+| scikit-learn | library | Notebook: PCA while prototyping k-NN | BSD-3-Clause | https://scikit-learn.org | 2026-12-01 |

@@ -71,3 +71,26 @@ Append-only. Format: CLAUDE.md section 14.1.
 - **AI issues found:** the bug came from the AI's own D-32 change. Tapping a link moves focus out of the search field; that commit ran a search with an empty fridge, which reset to the start screen and removed the link mid-click. Leaving the field now never resets the screen; removing the last ingredient and Clear all still do. The earlier automated check had tested Enter and tapping away, but not tapping a recipe afterwards.
 - **Requirements:** FR-09, FR-10
 - **Commit / PR:** see `git log` on fix/blur-keeps-results
+
+### 2026-12-01 19:15 · feature/recipe-photos
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** UI scaffolding
+- **Core prompt for slides:** yes (the AI proposed a thumbnail, the team chose the large photo)
+- **Prompt (verbatim):**
+  > vreau sa adaug si niste imagini pentru preparate, cum ai propune sa le afisez?
+  >
+  > B dar vrem si informatiile de need
+  >
+  > (English: I also want to add some photos of the dishes, how would you suggest showing them? / B, but we also want the "need" information.)
+- **AI output:**
+  - A mock-up of two card layouts (A: thumbnail beside the title, recommended; B: large photo across the top) and the recipe page.
+  - Option B built: `components/recipes/RecipeCard.tsx` (photo on top, the full card below), `app/recipes/[id]/page.tsx` (large photo with credit, smaller in print, tighter printed steps).
+  - `data/recipe-photos.json` (empty) and `lib/photos.ts`; `lib/photos.test.ts` checks every entry has its file, a real recipe, alt text, credit and licence; `public/recipes/README.md`; `NEXT_PUBLIC_BASE_PATH` in `next.config.ts` so photo paths work on GitHub Pages too.
+  - Decision D-34 (replaces D-08), FR-16, "Recipe photos" in `docs/data-notes.md`.
+- **Human in the loop:** the AI recommended the thumbnail (more recipes per screen); the teammate chose the large photo and asked to keep the "Need" line. No photos were added: CLAUDE.md 11.7 allows only the team's own or properly licensed photos, so the team supplies them.
+- **AI issues found:**
+  - Plain `<img>` tags don't get the `/Cooly` prefix on GitHub Pages, so photo paths would have broken there; the prefix is now passed in by `next.config.ts`.
+  - With a photo, the Shakshuka PDF went to two pages; the printed photo and the step spacing were reduced, and it fits on one page again.
+  - Checked with temporary grey "TEST PHOTO" images (removed before committing), at 390 × 844 in light and dark, in the static build.
+- **Requirements:** FR-16, FR-15
+- **Commit / PR:** see `git log` on feature/recipe-photos

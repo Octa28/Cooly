@@ -7,6 +7,7 @@ import { card } from "@/components/ui/styles";
 import { DownloadPdfButton } from "@/components/recipes/DownloadPdfButton";
 import { RecipeIngredients } from "@/components/recipes/RecipeIngredients";
 import { getRecipe, RECIPES } from "@/lib/data";
+import { getPhoto } from "@/lib/photos";
 
 /** The live prototype, printed in the PDF footer. */
 const SITE_URL = "https://octa28.github.io/Cooly";
@@ -39,6 +40,7 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
   const { id } = await params;
   const recipe = getRecipe(id);
   if (!recipe) notFound();
+  const photo = getPhoto(recipe.id);
 
   return (
     <>
@@ -46,6 +48,23 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
       <p aria-hidden="true" className="hidden font-display text-title-2 font-extrabold print:block">
         Cooly
       </p>
+      {photo && (
+        // The dish, large (D-34), with who took it underneath. Smaller on paper so the PDF stays short.
+        <figure className="mt-2 print:mt-3">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static export, no image server */}
+          <img
+            src={photo.src}
+            alt={photo.alt}
+            width={1200}
+            height={900}
+            decoding="async"
+            className="aspect-[4/3] w-full rounded-card bg-line object-cover print:h-[4.5cm] print:w-auto"
+          />
+          <figcaption className="mt-1.5 text-label text-ink-muted">
+            Photo: {photo.credit} · {photo.license}
+          </figcaption>
+        </figure>
+      )}
       <h1 className="mt-2 font-display text-title font-extrabold">{recipe.title}</h1>
       <p className="mt-2 text-secondary text-ink-muted">
         <span className="tabular-nums">{recipe.minutes} min</span> · <span className="tabular-nums">{recipe.servings}</span> servings ·{" "}
@@ -57,13 +76,13 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
 
       <RecipeIngredients recipe={recipe} />
 
-      <section aria-labelledby="steps-title" className="mt-10">
+      <section aria-labelledby="steps-title" className="mt-10 print:mt-6">
         <h2 id="steps-title" className="text-body font-semibold">
           Steps
         </h2>
-        <ol className="mt-3 flex flex-col gap-3">
+        <ol className="mt-3 flex flex-col gap-3 print:mt-1 print:gap-0">
           {recipe.steps.map((step, i) => (
-            <li key={i} className={`flex gap-3 p-4 ${card} break-inside-avoid`}>
+            <li key={i} className={`flex gap-3 p-4 ${card} break-inside-avoid print:py-1.5`}>
               <span
                 aria-hidden="true"
                 className="grid size-7 shrink-0 place-items-center rounded-full bg-raised text-label font-semibold tabular-nums"

@@ -4,47 +4,62 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Design tokens from CLAUDE.md section 11.3. Components use these through
- * Tailwind classes (bg-bg, text-ink-muted, border-border…), never raw hex.
+ * Design tokens: the team's "Paletă Cyan" (#00A6D6 with white and black), mapped onto the
+ * token names from CLAUDE.md section 11.3. Components use them through Tailwind classes
+ * (bg-bg, text-ink-muted, border-border…), never raw hex.
+ * Contrast is checked for every text pair (≥ 4.5:1) and control outline (≥ 3:1), in both themes.
+ * Two changes from the palette, both for contrast: success and error are a shade darker in light
+ * mode so they pass on cards, and "few" (amber) is added because the palette has no warning colour.
  */
 :root {
-  --bg: #fbf8f3;
-  --surface: #ffffff;
-  --sunken: #f2ede4;
-  --ink: #1d1b18;
-  --ink-muted: #5e584f;
-  --line: #e3dcd0;
-  --border: #8a8275;
-  --accent: #1e4f91;
+  --bg: #ffffff; /* palette: surface */
+  --surface: #f4f8fa; /* palette: surface-alt (cards, tab bar) */
+  --sunken: #e9eff2;
+  --ink: #0e1417;
+  --ink-muted: #5b6770;
+  --line: #dce3e7; /* palette: border, decorative only */
+  --border: #5b6770; /* control outlines: the palette says to use ink-muted */
+  --accent: #007ba3; /* palette: brand-strong, for links, outlines, focus */
   --on-accent: #ffffff;
-  --accent-soft: #e3ecf8;
-  --ok: #23683f;
-  --ok-soft: #e4f1e8;
-  --few: #8a5a00;
-  --few-soft: #fbefd6;
-  --many: #a3261e;
-  --many-soft: #f9e3e0;
+  --accent-soft: #e6f6fb; /* palette: brand-tint; put ink text on it, not accent */
+  --brand: #00a6d6; /* fills only (primary buttons); 2.8:1 on white, so never text */
+  --on-brand: #0e1417;
+  --ok: #127a52;
+  --ok-soft: #e3f3ec;
+  --few: #8f5e00;
+  --few-soft: #fcf0d9;
+  --many: #c43232;
+  --many-soft: #fce9e9;
   color-scheme: light;
 }
 
 .dark {
-  --bg: #171614;
-  --surface: #201f1c;
-  --sunken: #2a2925;
-  --ink: #eee9e1;
-  --ink-muted: #aba397;
-  --line: #3a3833;
-  --border: #78726a;
-  --accent: #8db4ec;
-  --on-accent: #10233f;
-  --accent-soft: #1c2a3f;
-  --ok: #7fcb98;
-  --ok-soft: #1d3326;
-  --few: #e8b860;
-  --few-soft: #3a2e14;
-  --many: #f09a90;
-  --many-soft: #3d201d;
+  --bg: #0b0f12;
+  --surface: #151b1f;
+  --sunken: #1d252a;
+  --ink: #f2f5f7;
+  --ink-muted: #9aa6ae;
+  --line: #263037;
+  --border: #9aa6ae;
+  --accent: #33c1ea;
+  --on-accent: #0e1417;
+  --accent-soft: #0a2a35;
+  --brand: #00a6d6;
+  --on-brand: #0e1417;
+  --ok: #3dd68c;
+  --ok-soft: #0f2a1f;
+  --few: #f0b95a;
+  --few-soft: #2c230f;
+  --many: #ff6b6b;
+  --many-soft: #2e1517;
   color-scheme: dark;
+}
+
+/* Settings → High contrast: no muted greys, stronger outlines and dividers. */
+.high-contrast {
+  --ink-muted: var(--ink);
+  --line: var(--border);
+  --border: var(--ink);
 }
 
 @theme inline {
@@ -58,6 +73,8 @@
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
   --color-ok: var(--ok);
   --color-ok-soft: var(--ok-soft);
   --color-few: var(--few);
@@ -167,12 +184,63 @@ body {
   }
 }
 
-/* Section 11.8: only short state changes move, and nothing moves on reduced motion. */
+/*
+ * Scroll reveal (decision D-16, an agreed exception to CLAUDE.md 11.2): each recipe card fades in
+ * and rises 8 px once, in 200 ms, as it enters the screen. No stagger. See useReveal().
+ */
+.reveal {
+  opacity: 0;
+  translate: 0 8px;
+  transition:
+    opacity 200ms ease-out,
+    translate 200ms ease-out;
+}
+.reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Settings → Text size: scales every rem in the app (17 / 20 / 24 / 28 px body). */
+html[data-text-size="2"] {
+  font-size: 117.65%;
+}
+html[data-text-size="3"] {
+  font-size: 141.18%;
+}
+html[data-text-size="4"] {
+  font-size: 164.71%;
+}
+
+/* Settings → Always underline links. */
+.underline-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/*
+ * Section 11.8: only short state changes move, and nothing moves with reduced motion.
+ * Settings → Reduce motion can force it on (.reduce-motion) or off (.motion-allowed);
+ * otherwise the phone's own setting decides.
+ */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  html:not(.motion-allowed) *,
+  html:not(.motion-allowed) *::before,
+  html:not(.motion-allowed) *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+  html:not(.motion-allowed) .reveal {
+    opacity: 1;
+    translate: none;
+  }
+}
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}
+html.reduce-motion .reveal {
+  opacity: 1;
+  translate: none;
 }

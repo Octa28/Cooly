@@ -5,6 +5,12 @@ import { useEffect, useRef } from "react";
 /** How long the undo offer stays (CLAUDE.md section 10). Paused while hovered or focused. */
 export const UNDO_MS = 5000;
 
+let lastUndoId = 0;
+/** A fresh id per offer, so a new offer restarts the toast's timer. */
+export function nextUndoId(): number {
+  return ++lastUndoId;
+}
+
 export interface UndoOffer {
   id: number;
   message: string;

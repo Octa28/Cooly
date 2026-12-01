@@ -76,7 +76,7 @@ export function RecipeCard({ recipe, match, completion }: Props) {
       <Link
         href={`/recipes/${recipe.id}`}
         aria-describedby={titleId}
-        className="mt-3 inline-flex min-h-11 items-center rounded-control border-2 border-accent px-4 font-semibold text-accent hover:bg-accent-soft"
+        className="mt-3 inline-flex min-h-11 items-center rounded-control border-2 border-accent px-4 font-semibold text-accent hover:bg-accent hover:text-on-accent"
       >
         Start prepping
       </Link>

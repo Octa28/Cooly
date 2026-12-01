@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowsDownUp, List } from "@phosphor-icons/react";
 import { FilterSheet } from "@/components/recipes/FilterSheet";
 import { IngredientSearch } from "@/components/recipes/IngredientSearch";
@@ -8,12 +8,14 @@ import { PriceRange } from "@/components/recipes/PriceRange";
 import { RecipeCard } from "@/components/recipes/RecipeCard";
 import { SortSheet } from "@/components/recipes/SortSheet";
 import { useFlip } from "@/components/recipes/useFlip";
+import { useReveal } from "@/components/recipes/useReveal";
 import { StatusMark, STATUS_LABEL } from "@/components/ui/StatusMark";
-import { type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
-import { DEFAULT_STAPLES, INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, RECIPES, STORES } from "@/lib/data";
+import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
+import { fetchRecipes } from "@/lib/api";
+import { INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, RECIPES, STORES } from "@/lib/data";
 import { formatEUR, plural, spokenAmount } from "@/lib/format";
 import { STATUS_ORDER } from "@/lib/recommender/matching";
-import { ANY_PRICE, type PriceRange as Range, rank, type Ranked, SORT_OPTIONS, type SortKey } from "@/lib/recommender/ranking";
+import { ANY_PRICE, type PriceRange as Range, rank, type Ranked, type RankResult, SORT_OPTIONS } from "@/lib/recommender/ranking";
 import type { Constraints, Fridge, Ingredient } from "@/lib/types";
 import { useToday } from "@/lib/use-today";
 import {
@@ -25,6 +27,7 @@ import {
   priceRangeStore,
   removeFromFridge,
   sortStore,
+  staplesStore,
 } from "@/lib/user-state";
 
 /**
@@ -44,56 +47,124 @@ function summary(ranked: Ranked[], range: Range): string {
 /** Rounds the slider's top end up to the next 50 cents, so it reads as a round number. */
 const sliderLimit = (maxCents: number) => Math.max(50, Math.ceil(maxCents / 50) * 50);
 
+/**
+ * The start page and the results in one screen (decision D-17). At first it shows only the brand,
+ * the question and the search controls. Results appear below once a search is committed: Enter or
+ * leaving the ingredient field, releasing the price slider, typing a price, applying filters or a sort.
+ * Each commit goes through fetchRecipes(), which simulates the server round trip.
+ */
 export function RecipesScreen() {
   const storedFridge = fridgeStore.useValue();
   const constraints = constraintsStore.useValue() ?? NO_CONSTRAINTS;
   const sort = sortStore.useValue() ?? "recommended";
   const range = priceRangeStore.useValue() ?? ANY_PRICE;
+  const staples = staplesStore.useValue();
+  const today = useToday();
+
+  const [result, setResult] = useState<RankResult | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [committedByUser, setCommitted] = useState(false);
   const [undo, setUndo] = useState<UndoOffer | null>(null);
   const [announcement, setAnnouncement] = useState("");
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortOpen, setSortOpen] = useState(false);
   const [showOutside, setShowOutside] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+  const request = useRef(0);
 
-  const today = useToday();
-  const hydrated = storedFridge !== null && today !== null;
+  const hydrated = storedFridge !== null && today !== null && staples !== null;
   const fridge = useMemo(() => storedFridge ?? {}, [storedFridge]);
   const hasItems = Object.keys(fridge).length > 0;
+  const committed = committedByUser || result !== null;
 
-  const run = useCallback(
-    (f: Fridge, c: Constraints, s: SortKey, r: Range) =>
-      rank({
-        recipes: RECIPES, fridge: f, staples: DEFAULT_STAPLES, byId: INGREDIENTS_BY_ID, constraints: c,
-        // Before hydration there's no date; nothing is rendered from this result until there is.
-        offers: OFFERS, stores: STORES, today: today ?? "", sort: s, range: r,
-      }),
+  /** Sends the current search (read fresh from the stores) and shows the answer when it arrives. */
+  const send = useCallback(
+    (announce?: (r: RankResult) => string) => {
+      if (!today) return;
+      const id = ++request.current;
+      fetchRecipes({
+        fridge: fridgeStore.get(),
+        staples: staplesStore.get(),
+        constraints: constraintsStore.get(),
+        sort: sortStore.get(),
+        range: priceRangeStore.get(),
+        today,
+      }).then((r) => {
+        if (id !== request.current) return; // a newer search was sent meanwhile
+        setResult(r);
+        setLoading(false);
+        setAnnouncement(announce ? announce(r) : summary(r.ranked, priceRangeStore.get()));
+      });
+    },
     [today],
   );
-  const result = useMemo(() => run(fridge, constraints, sort, range), [run, fridge, constraints, sort, range]);
-  const limitCents = sliderLimit(result.maxCents);
+
+  /** A committed search from the user: controls go inactive until the answer arrives. */
+  const search = useCallback(
+    (announce?: (r: RankResult) => string) => {
+      setCommitted(true);
+      setLoading(true);
+      setShowOutside(false);
+      send(announce);
+    },
+    [send],
+  );
+
+  // Coming back with a filled fridge: fetch the results straight away.
+  const started = useRef(false);
+  useEffect(() => {
+    if (!hydrated || started.current) return;
+    started.current = true;
+    if (hasItems) send();
+  }, [hydrated, hasItems, send]);
+
+  // "Add ingredients" on the Fridge screen links here with #add.
+  useEffect(() => {
+    if (hydrated && window.location.hash === "#add") document.getElementById("ingredient-search")?.focus();
+  }, [hydrated]);
+
+  // Live preview for the slider's top end and the Filters sheet count; the list itself waits for a commit.
+  const preview = useCallback(
+    (c: Constraints, r: Range = ANY_PRICE) =>
+      rank({
+        recipes: RECIPES, fridge, staples: new Set(staples ?? []), byId: INGREDIENTS_BY_ID, constraints: c,
+        offers: OFFERS, stores: STORES, today: today ?? "", sort, range: r,
+      }),
+    [fridge, staples, today, sort],
+  );
+  const maxCents = result?.maxCents ?? (hydrated ? preview(constraints).maxCents : 0);
+  const limitCents = sliderLimit(maxCents);
   const sortOption = SORT_OPTIONS.find((o) => o.id === sort)!;
   const filterCount = activeFilterCount(constraints);
 
-  const order = [hasItems, ...result.ranked.map((r) => r.match.recipe.id)].join(",");
+  const order = result ? [hasItems, ...result.ranked.map((r) => r.match.recipe.id)].join(",") : "";
   useFlip(listRef, order);
+  useReveal(listRef, `${order}|${showOutside}`);
 
-  const offerUndo = useCallback((message: string, previous: Fridge) => {
-    setUndo({ id: Date.now(), message, undo: () => fridgeStore.set(previous) });
-  }, []);
+  const offerUndo = useCallback(
+    (message: string, previous: Fridge) => {
+      setUndo({
+        id: nextUndoId(),
+        message,
+        undo: () => {
+          fridgeStore.set(previous);
+          search();
+        },
+      });
+    },
+    [search],
+  );
   const clearUndo = useCallback(() => setUndo(null), []);
 
   function add(ingredient: Ingredient) {
     addToFridge(ingredient.id, ingredient.defaultQuantity);
-    const next = run(fridgeStore.get(), constraints, sort, range);
-    setAnnouncement(`Added ${spokenAmount(ingredient.defaultQuantity, ingredient)}. ${summary(next.ranked, range)}`);
+    setAnnouncement(`Added ${spokenAmount(ingredient.defaultQuantity, ingredient)}.`);
   }
 
   function remove(ingredient: Ingredient) {
     const previous = fridgeStore.get();
     removeFromFridge(ingredient.id);
-    const next = run(fridgeStore.get(), constraints, sort, range);
-    setAnnouncement(`Removed ${ingredient.name.toLowerCase()}. ${summary(next.ranked, range)}`);
+    setAnnouncement(`Removed ${ingredient.name.toLowerCase()}.`);
     offerUndo(`Removed ${ingredient.name.toLowerCase()}.`, previous);
   }
 
@@ -106,129 +177,159 @@ export function RecipesScreen() {
   }
 
   const card = (r: Ranked, withMatch: boolean) => (
-    <li key={r.match.recipe.id} data-flip={r.match.recipe.id}>
+    <li key={r.match.recipe.id} data-flip={r.match.recipe.id} className="reveal">
       <RecipeCard recipe={r.match.recipe} match={withMatch ? r.match : null} completion={r.completion} />
     </li>
   );
 
   const toolbarButton =
-    "flex min-h-11 min-w-0 flex-1 items-center justify-center gap-2 rounded-control border-2 border-border bg-surface px-2 font-semibold hover:border-ink";
+    "flex min-h-11 min-w-0 flex-1 items-center justify-center gap-2 rounded-control border-2 border-border bg-bg px-2 font-semibold hover:border-ink";
 
   return (
     <>
-      <div className="mt-6">
-        <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} />
-      </div>
+      <header className={`transition-[padding] duration-200 ease-out ${committed ? "pt-6" : "pt-[12vh]"}`}>
+        <p className="font-serif text-xl text-accent">Cooly</p>
+        <h1 className={`mt-1 font-serif ${committed ? "text-title" : "text-4xl leading-tight"}`}>What are we cooking?</h1>
+      </header>
 
-      <div className="mt-3 flex gap-2">
-        <FilterSheet
-          trigger={
-            <button type="button" className={toolbarButton}>
-              <List size={20} aria-hidden="true" className="shrink-0" />
-              Filters
-              {filterCount > 0 && <span className="font-mono text-accent">· {filterCount}</span>}
-            </button>
+      {/*
+        While a search is on its way the controls are inactive (Nielsen #1: the system is busy).
+        Not `disabled`: that would throw keyboard focus out of the field the user is in.
+      */}
+      <div
+        aria-disabled={loading}
+        onKeyDownCapture={(e) => {
+          if (loading && e.key !== "Tab") {
+            e.preventDefault(); // no typing
+            e.stopPropagation(); // and no Enter or arrow handling further down
           }
-          open={filtersOpen}
-          onOpenChange={setFiltersOpen}
-          value={constraints}
-          onApply={(next) => {
-            constraintsStore.set(next);
-            const shown = run(fridge, next, sort, range).ranked.length;
-            setAnnouncement(`Filters applied. Showing ${plural(shown, "recipe", "recipes")}.`);
-          }}
-          countFor={(draft) => run(fridge, draft, sort, range).ranked.length}
-        />
-        <SortSheet
-          trigger={
-            <button type="button" className={toolbarButton}>
-              <ArrowsDownUp size={20} aria-hidden="true" className="shrink-0" />
-              <span className="truncate">
-                <span className="sr-only">Sort: </span>
-                {sortOption.short}
-              </span>
-            </button>
-          }
-          open={sortOpen}
-          onOpenChange={setSortOpen}
-          value={sort}
-          onChange={(next) => {
-            sortStore.set(next);
-            setAnnouncement(`Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`);
-          }}
-        />
-      </div>
-
-      {hydrated && (
-        <PriceRange
-          limitCents={limitCents}
-          mostExpensiveCents={result.maxCents}
-          value={range}
-          onChange={(next) => {
-            priceRangeStore.set(next);
-            setShowOutside(false);
-          }}
-          examplePrices={PRICES_ARE_EXAMPLES}
-        />
-      )}
-
-      <div ref={listRef} aria-busy={!hydrated} className="mt-8">
-        {!hydrated ? null : result.ranked.length === 0 && result.outside.length === 0 ? (
-          <NoResults
-            text="No recipe fits these filters."
-            action="Reset filters"
-            onAction={() => constraintsStore.set(NO_CONSTRAINTS)}
+        }}
+        className={`transition-opacity duration-150 ${loading ? "pointer-events-none opacity-60" : ""}`}
+      >
+        {hydrated && (
+          <PriceRange
+            limitCents={limitCents}
+            mostExpensiveCents={maxCents}
+            value={range}
+            onCommit={(next) => {
+              priceRangeStore.set(next);
+              search();
+            }}
+            examplePrices={PRICES_ARE_EXAMPLES}
           />
-        ) : !hasItems ? (
-          <section aria-labelledby="popular-title">
-            <h2 id="popular-title" className="font-serif text-2xl">
-              {sort === "recommended" ? "Popular recipes" : "All recipes"}
-            </h2>
-            <p className="mt-1 text-secondary text-ink-muted">Add what you have, and these turn into recipes you can cook now.</p>
-            <ul className="mt-4 flex flex-col gap-3">{result.ranked.map((r) => card(r, false))}</ul>
-          </section>
-        ) : (
-          <>
-            <p className="font-serif text-xl">{summary(result.ranked, range)}</p>
-            {STATUS_ORDER.map((status) => {
-              const list = result.ranked.filter((r) => r.match.status === status);
-              return (
-                <section key={status} aria-labelledby={`list-${status}`} className="mt-8">
-                  <h2 id={`list-${status}`} className="flex items-center gap-2 text-lg font-bold">
-                    <StatusMark status={status} size={18} decorative />
-                    {STATUS_LABEL[status]} <span className="font-mono font-normal text-ink-muted">({list.length})</span>
-                  </h2>
-                  {list.length === 0 ? (
-                    <p className="mt-2 text-secondary text-ink-muted">None right now.</p>
-                  ) : (
-                    <ul className="mt-3 flex flex-col gap-3">{list.map((r) => card(r, true))}</ul>
-                  )}
-                </section>
-              );
-            })}
-          </>
         )}
 
-        {hydrated && result.outside.length > 0 && (
-          // Nothing is hidden silently (Nielsen #1, CLAUDE.md 9.5).
-          <section aria-label="Outside your price range" className="mt-8 border-t border-line pt-4">
-            <button
-              type="button"
-              aria-expanded={showOutside}
-              onClick={() => setShowOutside(!showOutside)}
-              className="min-h-11 rounded-control text-left font-semibold text-accent underline underline-offset-4"
-            >
-              {showOutside ? "Hide" : "Show"} {plural(result.outside.length, "recipe", "recipes")} outside{" "}
-              {formatEUR(range.minCents)} – {formatEUR(range.maxCents ?? limitCents)}
-            </button>
-            {showOutside && <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, hasItems))}</ul>}
-          </section>
-        )}
+        <div className="mt-5">
+          <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} onCommit={() => search()} />
+        </div>
 
-        <p className="mt-10 text-secondary text-ink-muted">
-          Salt, pepper and oil count as basics you always have. Recipes, amounts and prices are example data for now.
-        </p>
+        <div className="mt-3 flex gap-2">
+          <FilterSheet
+            trigger={
+              <button type="button" className={toolbarButton}>
+                <List size={20} aria-hidden="true" className="shrink-0" />
+                Filters
+                {filterCount > 0 && <span className="font-mono text-accent">· {filterCount}</span>}
+              </button>
+            }
+            open={filtersOpen}
+            onOpenChange={setFiltersOpen}
+            value={constraints}
+            onApply={(next) => {
+              constraintsStore.set(next);
+              search((r) => `Filters applied. Showing ${plural(r.ranked.length, "recipe", "recipes")}.`);
+            }}
+            countFor={(draft) => preview(draft, range).ranked.length}
+          />
+          <SortSheet
+            trigger={
+              <button type="button" className={toolbarButton}>
+                <ArrowsDownUp size={20} aria-hidden="true" className="shrink-0" />
+                <span className="truncate">
+                  <span className="sr-only">Sort: </span>
+                  {sortOption.short}
+                </span>
+              </button>
+            }
+            open={sortOpen}
+            onOpenChange={setSortOpen}
+            value={sort}
+            onChange={(next) => {
+              sortStore.set(next);
+              search(() => `Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`);
+            }}
+          />
+        </div>
       </div>
+
+      {committed && (
+        <div
+          ref={listRef}
+          aria-busy={loading || !result}
+          className={`mt-10 transition-opacity duration-150 ${loading ? "opacity-60" : ""}`}
+        >
+          {!result ? null : result.ranked.length === 0 && result.outside.length === 0 ? (
+            <NoResults
+              text="No recipe fits these filters."
+              action="Reset filters"
+              onAction={() => {
+                constraintsStore.set(NO_CONSTRAINTS);
+                search();
+              }}
+            />
+          ) : !hasItems ? (
+            <section aria-labelledby="popular-title">
+              <h2 id="popular-title" className="font-serif text-2xl">
+                {sort === "recommended" ? "Popular recipes" : "All recipes"}
+              </h2>
+              <p className="mt-1 text-secondary text-ink-muted">Add what you have, and these turn into recipes you can cook now.</p>
+              <ul className="mt-4 flex flex-col gap-3">{result.ranked.map((r) => card(r, false))}</ul>
+            </section>
+          ) : (
+            <>
+              <p className="font-serif text-xl">{summary(result.ranked, range)}</p>
+              {STATUS_ORDER.map((status) => {
+                const list = result.ranked.filter((r) => r.match.status === status);
+                return (
+                  <section key={status} aria-labelledby={`list-${status}`} className="mt-8">
+                    <h2 id={`list-${status}`} className="flex items-center gap-2 text-lg font-bold">
+                      <StatusMark status={status} size={18} decorative />
+                      {STATUS_LABEL[status]} <span className="font-mono font-normal text-ink-muted">({list.length})</span>
+                    </h2>
+                    {list.length === 0 ? (
+                      <p className="mt-2 text-secondary text-ink-muted">None right now.</p>
+                    ) : (
+                      <ul className="mt-3 flex flex-col gap-3">{list.map((r) => card(r, true))}</ul>
+                    )}
+                  </section>
+                );
+              })}
+            </>
+          )}
+
+          {result && result.outside.length > 0 && (
+            // Nothing is hidden silently (Nielsen #1, CLAUDE.md 9.5).
+            <section aria-label="Outside your price range" className="mt-8 border-t border-line pt-4">
+              <button
+                type="button"
+                aria-expanded={showOutside}
+                onClick={() => setShowOutside(!showOutside)}
+                className="min-h-11 rounded-control text-left font-semibold text-accent underline underline-offset-4"
+              >
+                {showOutside ? "Hide" : "Show"} {plural(result.outside.length, "recipe", "recipes")} outside{" "}
+                {formatEUR(range.minCents)} – {formatEUR(range.maxCents ?? limitCents)}
+              </button>
+              {showOutside && <ul className="mt-3 flex flex-col gap-3">{result.outside.map((r) => card(r, hasItems))}</ul>}
+            </section>
+          )}
+
+          {result && (
+            <p className="mt-10 text-secondary text-ink-muted">
+              Basics you always have (set in Settings) aren&apos;t counted. Recipes, amounts and prices are example data for now.
+            </p>
+          )}
+        </div>
+      )}
 
       <p aria-live="polite" className="sr-only">
         {announcement}

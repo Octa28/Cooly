@@ -71,6 +71,46 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 - **Acceptance:** typing 3,50 in "To" shows only recipes that cost ≤ €3.50 to finish, and the button lists the rest.
 - **Status:** done, with example prices (decision D-15)
 
+### FR-09 Start page
+- **User story:** As a student opening the app, I want to see only what I need to start a search, so that I'm not overwhelmed.
+- **System requirements:** `/recipes` shall first show only the brand, "What are we cooking?", the price range, the ingredient search, Filters and Sort. Results shall appear below after the first committed search.
+- **MoSCoW:** Must
+- **Status:** done
+
+### FR-10 Committed searches
+- **User story:** As a student, I want the results to stay still while I'm still typing or dragging, so that the page doesn't jump around.
+- **System requirements:**
+  - Results shall update only when a search is committed: Enter or leaving the ingredient field, releasing a price handle, entering a typed price, applying filters or choosing a sort.
+  - While the answer is on its way (simulated 100 ms), the search controls shall be inactive and keep keyboard focus.
+- **MoSCoW:** Must
+- **Status:** done
+
+### FR-11 My fridge
+- **User story:** As a student, I want to see and correct what Cooly thinks is in my fridge, so that the matches are right.
+- **System requirements:**
+  - The Fridge tab shall list the ingredients grouped by category, each with − and + buttons (50 g, 100 ml or 1 piece per tap), a field to type the amount, and remove with undo.
+  - "Add ingredients" shall open the recipes search with the field focused.
+  - The empty state shall say "Your fridge is empty. Add a few things you have, like pasta or eggs."
+- **MoSCoW:** Must
+- **Status:** done
+
+### FR-12 Shopping list
+- **User story:** As a student, I want one list of what to buy, per supermarket, so that I can shop quickly and know the total.
+- **System requirements:**
+  - "Add missing to shopping list" on a recipe shall add the missing items with the cheapest store, packs and price.
+  - The Shopping list tab shall group items by store, show a total per store and overall, let you tick items, and clear ticked items with undo.
+- **MoSCoW:** Must
+- **Status:** done, with example prices
+
+### FR-13 Settings
+- **User story:** As a student with low vision, motion sensitivity or tired eyes, I want to adjust how Cooly looks, so that I can use it comfortably.
+- **System requirements:**
+  - Settings shall offer: theme (light, dark, same as my phone); text size (17, 20, 24 or 28 px, applied everywhere); motion (follow phone, reduce, allow); high contrast; always underline links.
+  - It shall also offer food preferences (diet, allergies, equipment), basics I always have, a note on what's stored, and "Reset my data" with confirmation.
+  - Every change shall save immediately.
+- **MoSCoW:** Must (theme, text size, motion, reset); Should (high contrast, underline links)
+- **Status:** done
+
 ## Non-functional
 
 | ID | Requirement | MoSCoW | Status |
@@ -80,3 +120,5 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 | NFR-03 | Works without an account | Must | Done (data stays in the browser) |
 | NFR-04 | No horizontal scrolling at 320 px wide with text at 200% | Must | Checked on the Recipes screen |
 | NFR-05 | Status is never shown by colour alone (shape + word + count) | Must | Done |
+| NFR-06 | Layout has no horizontal scrolling at 390 px with the largest text size (28 px body) | Must | Checked on Recipes and Settings |
+| NFR-07 | Results appear ≤ 300 ms after a committed search (simulated server: 100 ms) | Must | Done locally; to re-check once a real server exists |

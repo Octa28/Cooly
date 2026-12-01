@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
-import { NotBuiltYet } from "@/components/ui/NotBuiltYet";
+import { ShoppingListScreen } from "@/components/shopping/ShoppingListScreen";
 
 export const metadata: Metadata = { title: "Shopping list · Cooly" };
 
 export default function ShoppingListPage() {
-  return <NotBuiltYet title="Shopping list" plan="It needs the supermarket prices the team is collecting." />;
+  return (
+    <main id="main" className="px-5 pt-8">
+      <h1 className="font-serif text-title">Shopping list</h1>
+      <ShoppingListScreen />
+    </main>
+  );
 }

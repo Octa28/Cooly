@@ -477,7 +477,7 @@ General rules for every screen:
 The team explicitly does **not** want the generic look of AI-generated apps. Treat this section as strictly as accessibility.
 
 ### 11.1 The concept: "a student's kitchen notebook"
-Warm paper, dark ink, one blue pen (a nod to **Delft blue**), and receipts for anything about money. Calm, practical, a bit personal, like something a careful student made for their friends. Not a startup landing page. Every visual decision should be explainable through this concept.
+Clean white paper, dark ink, one cyan pen (the team's **"Paletă Cyan"**, adopted 2026-12-01, decision D-18), and receipts for anything about money. Calm, practical, a bit personal, like something a careful student made for their friends. Not a startup landing page. Every visual decision should be explainable through this concept. The same palette is used on the slides (60% white, 30% ink, 10% cyan).
 
 ### 11.2 Banned (these give away "AI-made")
 - Purple, indigo or violet gradients; any decorative gradient; glassmorphism and blur panels; glowing shadows; neon in dark mode.
@@ -489,28 +489,30 @@ Warm paper, dark ink, one blue pen (a nod to **Delft blue**), and receipts for a
 - Marketing copy: "Unlock", "Elevate", "Seamless", "Discover the power of", "Let's get cooking! 🍳", "Oops!".
 - Lorem ipsum or obviously fake data ("John Doe", "Recipe 1"). Use real ingredient names, realistic Dutch prices and real recipe names.
 - **AI-generated food images.** They look fake and mislead about the dish.
-- Animation for its own sake: bouncing, staggered fade-ins, parallax.
+- Animation for its own sake: bouncing, staggered fade-ins, parallax. (One agreed exception, D-16: recipe cards fade in and rise 8 px once as they scroll into view, 200 ms, no stagger, off with reduced motion.)
 
 ### 11.3 Colour tokens (contrast checked: all text pairs pass WCAG AA, most AAA)
-Define them as CSS variables in `app/globals.css` and map them in `tailwind.config`. **Never use raw hex values in components.**
+Define them as CSS variables in `app/globals.css` and map them with Tailwind v4's `@theme` there (there is no `tailwind.config`). **Never use raw hex values in components.** Source: the team's "Paletă Cyan" design system (cyan `#00A6D6`, white, ink `#0E1417`).
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `--bg` | `#FBF8F3` (paper) | `#171614` (warm charcoal, never pure black) | page |
-| `--surface` | `#FFFFFF` | `#201F1C` | cards, sheets |
-| `--sunken` | `#F2EDE4` | `#2A2925` | inputs, grouped areas |
-| `--ink` | `#1D1B18` | `#EEE9E1` | primary text |
-| `--ink-muted` | `#5E584F` | `#ABA397` | secondary text (still ≥ 4.5:1) |
-| `--line` | `#E3DCD0` | `#3A3833` | decorative dividers only |
-| `--border` | `#8A8275` | `#78726A` | input and control outlines (≥ 3:1) |
-| `--accent` | `#1E4F91` (Delft blue) | `#8DB4EC` | primary buttons, links, focus ring |
-| `--on-accent` | `#FFFFFF` | `#10233F` | text on accent |
-| `--accent-soft` | `#E3ECF8` | `#1C2A3F` | selected chips |
-| `--ok` / `--ok-soft` | `#23683F` / `#E4F1E8` | `#7FCB98` / `#1D3326` | Ready to cook |
-| `--few` / `--few-soft` | `#8A5A00` / `#FBEFD6` | `#E8B860` / `#3A2E14` | Missing a few |
-| `--many` / `--many-soft` | `#A3261E` / `#F9E3E0` | `#F09A90` / `#3D201D` | Missing many, errors |
+| `--bg` | `#FFFFFF` | `#0B0F12` | page |
+| `--surface` | `#F4F8FA` | `#151B1F` | cards, sheets' content, tab bar, inputs |
+| `--sunken` | `#E9EFF2` | `#1D252A` | chips, grouped areas |
+| `--ink` | `#0E1417` | `#F2F5F7` | primary text |
+| `--ink-muted` | `#5B6770` | `#9AA6AE` | secondary text (still ≥ 4.5:1) |
+| `--line` | `#DCE3E7` | `#263037` | decorative dividers only |
+| `--border` | `#5B6770` | `#9AA6AE` | input and control outlines (≥ 3:1) |
+| `--accent` | `#007BA3` (brand-strong) | `#33C1EA` | links, outlined buttons, focus ring, slider handles |
+| `--on-accent` | `#FFFFFF` | `#0E1417` | text on accent |
+| `--brand` | `#00A6D6` | `#00A6D6` | filled primary buttons only; **never as text** (2.8:1 on white) |
+| `--on-brand` | `#0E1417` | `#0E1417` | text on brand (6.6:1) |
+| `--accent-soft` | `#E6F6FB` | `#0A2A35` | selected chips; put `ink` text on it, not `accent` |
+| `--ok` / `--ok-soft` | `#127A52` / `#E3F3EC` | `#3DD68C` / `#0F2A1F` | Ready to cook |
+| `--few` / `--few-soft` | `#8F5E00` / `#FCF0D9` | `#F0B95A` / `#2C230F` | Missing a few |
+| `--many` / `--many-soft` | `#C43232` / `#FCE9E9` | `#FF6B6B` / `#2E1517` | Missing many, errors |
 
-The accent is never used for status. Status colours are never used for anything else.
+The accent is never used for status. Status colours are never used for anything else. The palette's orange (`#FF7A45`) isn't used in the app. `ok` and `many` are a shade darker than the palette's success and error in light mode, and `few` is added, so all three pass 4.5:1 on cards.
 
 ### 11.4 Typography
 - **Titles:** *Young Serif* (one weight). Use it for screen titles and recipe names only, to give a warm cookbook feel.

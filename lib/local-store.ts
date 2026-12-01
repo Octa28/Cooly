@@ -33,6 +33,17 @@ export function createLocalStore<T>(key: string, fallback: T, sanitise: (raw: un
     for (const listener of listeners) listener();
   }
 
+  /** Forget the saved value (Settings → Reset my data). */
+  function reset() {
+    cache = fallback;
+    try {
+      window.localStorage.removeItem(key);
+    } catch {
+      // Storage unavailable: nothing was saved.
+    }
+    for (const listener of listeners) listener();
+  }
+
   function subscribe(listener: () => void) {
     listeners.add(listener);
     // Keep other tabs in sync.
@@ -52,5 +63,5 @@ export function createLocalStore<T>(key: string, fallback: T, sanitise: (raw: un
     return useSyncExternalStore(subscribe, get, () => null);
   }
 
-  return { get, set, useValue };
+  return { get, set, reset, useValue };
 }

@@ -75,10 +75,12 @@ interface Props {
   onAdd: (ingredient: Ingredient) => void;
   onRemove: (ingredient: Ingredient) => void;
   onClear: () => void;
+  /** The search is final: Enter was pressed, or focus left the search (CLAUDE.md: results update then). */
+  onCommit: () => void;
 }
 
 /** Search field that adds ingredients as chips. ARIA 1.2 combobox with a listbox popup. */
-export function IngredientSearch({ fridge, onAdd, onRemove, onClear }: Props) {
+export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }: Props) {
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const listId = useId();
@@ -130,6 +132,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear }: Props) {
           e.preventDefault();
           choose(active);
         } else setOpen(false);
+        onCommit();
         break;
       case ",":
         if (query.trim()) {
@@ -190,7 +193,13 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear }: Props) {
   );
 
   return (
-    <div className="relative">
+    <div
+      className="relative"
+      onBlur={(e) => {
+        // Focus moved somewhere outside the search (not to a chip's remove button or a suggestion).
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) onCommit();
+      }}
+    >
       {/* Mouse convenience only: tapping empty space in the bar focuses the field, which keyboard users reach directly. */}
       {/* eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions */}
       <div
@@ -227,6 +236,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear }: Props) {
         )}
         <input
           ref={inputRef}
+          id="ingredient-search"
           type="text"
           role="combobox"
           aria-label="Add an ingredient you have"

@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
-import { NotBuiltYet } from "@/components/ui/NotBuiltYet";
+import { SettingsScreen } from "@/components/settings/SettingsScreen";
 
 export const metadata: Metadata = { title: "Settings · Cooly" };
 
 export default function SettingsPage() {
-  return <NotBuiltYet title="Settings" plan="Until then, Cooly follows your phone's light or dark setting." />;
+  return (
+    <main id="main" className="px-5 pt-8">
+      <h1 className="font-serif text-title">Settings</h1>
+      <SettingsScreen />
+    </main>
+  );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { formatEUR, parseEuroInput } from "@/lib/format";
 import type { PriceRange as Range } from "@/lib/recommender/ranking";
 
@@ -12,7 +12,8 @@ interface Props {
   /** The exact most expensive cost to finish, for the hint under the slider. */
   mostExpensiveCents: number;
   value: Range;
-  onChange: (next: Range) => void;
+  /** Called when a choice is final: a handle is released, or a typed amount is entered. */
+  onCommit: (next: Range) => void;
   examplePrices: boolean;
 }
 
@@ -23,14 +24,41 @@ const euros = (cents: number) => (cents / 100).toFixed(2);
  * Two-handle price slider plus "From" and "To" fields (UD 2 Flexibility in use: drag or type).
  * Each handle is a native range input, so arrow keys, Page Up/Down and screen readers work as usual.
  * Dragging the top handle to the end means "no upper limit", so new pricier recipes aren't hidden silently.
+ * While a handle moves, only the label follows it; the recipes update once it's released (the native
+ * `change` event: mouse or finger up, or each arrow-key step).
  */
-export function PriceRange({ limitCents, mostExpensiveCents, value, onChange, examplePrices }: Props) {
+export function PriceRange({ limitCents, mostExpensiveCents, value, onCommit, examplePrices }: Props) {
   const id = useId();
-  const lo = clamp(value.minCents, 0, limitCents);
-  const hi = value.maxCents === null ? limitCents : clamp(value.maxCents, lo, limitCents);
+  const [draft, setDraft] = useState<Range | null>(null);
+  const shown = draft ?? value;
+  const lo = clamp(shown.minCents, 0, limitCents);
+  const hi = shown.maxCents === null ? limitCents : clamp(shown.maxCents, lo, limitCents);
 
-  const set = (minCents: number, maxCents: number) =>
-    onChange({ minCents, maxCents: maxCents >= limitCents ? null : maxCents });
+  const toRange = (minCents: number, maxCents: number): Range => ({
+    minCents,
+    maxCents: maxCents >= limitCents ? null : maxCents,
+  });
+  const set = (minCents: number, maxCents: number) => setDraft(toRange(minCents, maxCents));
+  const commitTyped = (minCents: number, maxCents: number) => {
+    setDraft(null);
+    onCommit(toRange(minCents, maxCents));
+  };
+
+  // React's onChange fires on every move; the DOM `change` event fires on release.
+  const loRef = useRef<HTMLInputElement>(null);
+  const hiRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const onRelease = () => {
+      if (!draft) return;
+      setDraft(null);
+      onCommit(draft);
+    };
+    const inputs = [loRef.current, hiRef.current];
+    for (const el of inputs) el?.addEventListener("change", onRelease);
+    return () => {
+      for (const el of inputs) el?.removeEventListener("change", onRelease);
+    };
+  }, [draft, onCommit]);
 
   const pos = (cents: number) => (limitCents ? cents / limitCents : 0);
   // Native thumbs are 44 px wide and stay inside the track, so the fill uses the same inset.
@@ -47,14 +75,15 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onChange, ex
         </h2>
         <p className="font-mono font-semibold">
           {formatEUR(lo)} – {formatEUR(hi)}
-          {value.maxCents === null && <span className="sr-only"> (no upper limit)</span>}
+          {shown.maxCents === null && <span className="sr-only"> (no upper limit)</span>}
         </p>
       </div>
 
       <div className="relative mt-1 h-11">
         <div aria-hidden="true" className="absolute inset-x-[22px] top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-border" />
-        <div aria-hidden="true" className="absolute top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-accent" style={fillStyle} />
+        <div aria-hidden="true" className="absolute top-1/2 h-1.5 -translate-y-1/2 rounded-full bg-brand" style={fillStyle} />
         <input
+          ref={loRef}
           type="range"
           aria-label="Lowest price"
           aria-valuetext={formatEUR(lo)}
@@ -68,9 +97,10 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onChange, ex
           className="range-thumb absolute inset-0 w-full"
         />
         <input
+          ref={hiRef}
           type="range"
           aria-label="Highest price"
-          aria-valuetext={value.maxCents === null ? `${formatEUR(hi)}, no upper limit` : formatEUR(hi)}
+          aria-valuetext={shown.maxCents === null ? `${formatEUR(hi)}, no upper limit` : formatEUR(hi)}
           min={0}
           max={limitCents}
           step={STEP}
@@ -86,7 +116,7 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onChange, ex
           cents={lo}
           onCommit={(c) => {
             const min = clamp(c, 0, limitCents);
-            set(min, Math.max(hi, min));
+            commitTyped(min, Math.max(hi, min));
           }}
         />
         <EuroField
@@ -94,7 +124,7 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onChange, ex
           cents={hi}
           onCommit={(c) => {
             const max = clamp(c, 0, limitCents);
-            set(Math.min(lo, max), max);
+            commitTyped(Math.min(lo, max), max);
           }}
         />
       </div>

@@ -100,3 +100,38 @@ Append-only. Format: CLAUDE.md section 14.1.
   - The summary said "Nothing is ready yet" when a ready recipe was only hidden by the From price; it now says "in this price range".
 - **Requirements:** FR-03, FR-04, FR-06, FR-07, FR-08
 - **Commit / PR:** see `git log` on feature/search-home
+
+### 2026-12-01 16:17 · feature/search-home
+- **Tool:** Claude Code (Claude Opus 5.5)
+- **Type:** UI scaffolding, logic, docs
+- **Core prompt for slides:** yes (palette change, simulated backend, three new screens)
+- **Prompt (verbatim):**
+  > 1. move the price slider above the ingredients search bar
+  >
+  > 2. make a beginning page containing only the name of the brand and the question "what are we cooking?", containing only the search elements (ingredients, filters, sort and price range)
+  >
+  > 3. remove the emojies from everything (ingredients + recipies). build an UI that doesn't rely on them
+  >
+  > 4. use the following design pallete: https://claude.ai/artifact/DcJgXZz7QQ2jvEQXiVMJoT#readme
+  >
+  > 5. make the design more dynamic, more appealing (ex: make recipies appear as you scroll down)
+  >
+  > 6. change the filtering only when: the user releases the price slider / enters a price in the input / the user selects a new filter or sort method / the user adds some ingredients and doesn't focus on the ingredient abr anymore or presses enter. enter an artificial timer of 0.1 that simulates the time it would take to comunicate with the backend / database. while the data is fetched, make the search elements inactive
+  >
+  > 7. build the fridge page, the shopping list page and the settings page. in setting, add accesibility options
+- **AI output:**
+  - Cyan palette tokens in `app/globals.css` (contrast checked), and CLAUDE.md 11.1 and 11.3 updated.
+  - Start page on `/recipes` (brand, "What are we cooking?", then the price range above the ingredient search, then Filters and Sort); results appear after the first committed search.
+  - Committed-search model with `lib/api.ts` (100 ms simulated fetch); controls inactive while loading.
+  - Scroll fade-in for recipe cards (`useReveal`).
+  - Fridge screen (grouped list, −/+ and typed amounts, remove with undo); Shopping list (receipt per store, totals, tick and clear with undo) plus "Add missing to shopping list" on recipes; Settings (theme, text size, motion, high contrast, underline links, food preferences, basics, privacy, reset).
+  - Decisions D-16 to D-22, FR-09 to FR-13.
+- **Human in the loop:** Octavian chose, from options the AI offered: palette colours only (fonts kept), a subtle scroll fade-in instead of a staggered one, results growing on the same page, and the approved text wireframes for the three screens. Pending PR review.
+- **AI issues found:**
+  - The Next.js app had no emoji; the emoji were in the old static prototype still served on port 8000. Nothing to remove in the app, but the request showed that two versions were being looked at.
+  - The palette artifact recommends Inter, which CLAUDE.md bans; its success and error colours fail 4.5:1 on its own card colour, and it has no warning colour. The AI darkened two shades and added amber.
+  - Disabling the controls with `disabled` would have thrown keyboard focus out of the search field; `aria-disabled` plus swallowed keys keeps focus.
+  - Blocking keys with `preventDefault` alone still let Enter reach the field's handler during loading; `stopPropagation` added.
+  - React's lint rules caught `Date.now()` and a ref write during render, and a synchronous setState in an effect; all were restructured.
+- **Requirements:** FR-09 to FR-13, NFR-06, NFR-07
+- **Commit / PR:** see `git log` on feature/search-home

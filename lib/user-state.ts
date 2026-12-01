@@ -3,7 +3,7 @@
 // User data lives in this browser for now. It moves to Supabase (CLAUDE.md 9.1) once the
 // project and Row Level Security are set up; see docs/decisions.md D-03.
 
-import { INGREDIENTS_BY_ID } from "@/lib/data";
+import { DEFAULT_STAPLES, INGREDIENTS_BY_ID, STORES } from "@/lib/data";
 import { createLocalStore } from "@/lib/local-store";
 import { ANY_PRICE, type PriceRange, SORT_OPTIONS, type SortKey } from "@/lib/recommender/ranking";
 import type { AllergenId, Constraints, Diet, Equipment, Fridge } from "@/lib/types";
@@ -74,6 +74,47 @@ export const priceRangeStore = createLocalStore<PriceRange>("cooly:price-range:v
   const maxCents = typeof r.maxCents === "number" && r.maxCents >= minCents ? Math.round(r.maxCents) : null;
   return { minCents, maxCents };
 });
+
+/** "Basics I always have" (CLAUDE.md 9.4), editable in Settings. */
+export const staplesStore = createLocalStore<string[]>("cooly:staples:v1", [...DEFAULT_STAPLES], (raw) =>
+  Array.isArray(raw) ? raw.filter((id): id is string => typeof id === "string" && INGREDIENTS_BY_ID.has(id)) : [...DEFAULT_STAPLES],
+);
+
+/** One line on the shopping list. Price and pack are copied when added, like a receipt. */
+export interface ShoppingItem {
+  ingredientId: string;
+  storeId: string;
+  productName: string;
+  packs: number;
+  packQuantity: number;
+  priceCents: number;
+  checked: boolean;
+}
+
+export const shoppingStore = createLocalStore<ShoppingItem[]>("cooly:shopping:v1", [], (raw) =>
+  Array.isArray(raw)
+    ? raw.filter(
+        (i): i is ShoppingItem =>
+          i && INGREDIENTS_BY_ID.has(i.ingredientId) && STORES.some((s) => s.id === i.storeId) &&
+          typeof i.packs === "number" && i.packs > 0 && typeof i.priceCents === "number",
+      )
+    : [],
+);
+
+/** Adds items, merging with a line for the same ingredient at the same store. Returns how many lines changed. */
+export function addToShoppingList(items: Omit<ShoppingItem, "checked">[]): number {
+  const list = [...shoppingStore.get()];
+  for (const item of items) {
+    const i = list.findIndex((x) => x.ingredientId === item.ingredientId && x.storeId === item.storeId && !x.checked);
+    if (i >= 0) list[i] = { ...list[i], packs: list[i].packs + item.packs };
+    else list.push({ ...item, checked: false });
+  }
+  shoppingStore.set(list);
+  return items.length;
+}
+
+/** Every key Cooly stores in this browser, for Settings → Reset my data. */
+export const ALL_STORES = [fridgeStore, constraintsStore, sortStore, priceRangeStore, staplesStore, shoppingStore];
 
 /** How many filters are on, for the "Filters · 2" label. */
 export function activeFilterCount(c: Constraints): number {

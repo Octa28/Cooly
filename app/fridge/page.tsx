@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
-import { NotBuiltYet } from "@/components/ui/NotBuiltYet";
+import { FridgeScreen } from "@/components/fridge/FridgeScreen";
 
 export const metadata: Metadata = { title: "My fridge · Cooly" };
 
 export default function FridgePage() {
-  return <NotBuiltYet title="My fridge" plan="For now, add what you have with the search on the Recipes screen." />;
+  return (
+    <main id="main" className="px-5 pt-8">
+      <h1 className="font-serif text-title">My fridge</h1>
+      <FridgeScreen />
+    </main>
+  );
 }

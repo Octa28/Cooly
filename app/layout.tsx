@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Atkinson_Hyperlegible_Next, IBM_Plex_Mono, Young_Serif } from "next/font/google";
 import { ThemeProvider } from "next-themes";
+import { A11yApplier } from "@/components/ui/A11yApplier";
 import { TabBar } from "@/components/ui/TabBar";
+import { A11Y_INLINE_SCRIPT } from "@/lib/a11y-shared";
 import "./globals.css";
 
 // Section 11.4: serif for titles, Atkinson for reading, Plex Mono for numbers.
@@ -16,8 +18,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbf8f3" },
-    { media: "(prefers-color-scheme: dark)", color: "#171614" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0f12" },
   ],
 };
 
@@ -28,8 +30,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${youngSerif.variable} ${atkinson.variable} ${plexMono.variable} antialiased`}
     >
+      <head>
+        {/* Applies Settings → Accessibility before the first paint, like next-themes does for the theme. */}
+        <script dangerouslySetInnerHTML={{ __html: A11Y_INLINE_SCRIPT }} />
+      </head>
       <body className="min-h-dvh">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          <A11yApplier />
           <a
             href="#main"
             className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-control focus:bg-surface focus:px-4 focus:py-3"

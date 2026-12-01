@@ -4,8 +4,12 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { CaretLeft } from "@phosphor-icons/react/dist/ssr";
 import { card } from "@/components/ui/styles";
+import { DownloadPdfButton } from "@/components/recipes/DownloadPdfButton";
 import { RecipeIngredients } from "@/components/recipes/RecipeIngredients";
 import { getRecipe, RECIPES } from "@/lib/data";
+
+/** The live prototype, printed in the PDF footer. */
+const SITE_URL = "https://octa28.github.io/Cooly";
 
 export function generateStaticParams() {
   return RECIPES.map((r) => ({ id: r.id }));
@@ -19,7 +23,7 @@ export async function generateMetadata(props: PageProps<"/recipes/[id]">): Promi
 export default function RecipePage(props: PageProps<"/recipes/[id]">) {
   return (
     <main id="main" className="px-5 pt-3 pb-8">
-      <Link href="/recipes" className="-ml-2 inline-flex min-h-11 items-center gap-1 rounded-control px-2 font-medium text-accent">
+      <Link href="/recipes" className="-ml-2 inline-flex min-h-11 print:hidden items-center gap-1 rounded-control px-2 font-medium text-accent">
         <CaretLeft size={20} weight="bold" aria-hidden="true" />
         Recipes
       </Link>
@@ -38,12 +42,18 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
 
   return (
     <>
+      {/* Print only: the wordmark at the top of the PDF. */}
+      <p aria-hidden="true" className="hidden font-display text-title-2 font-extrabold print:block">
+        Cooly
+      </p>
       <h1 className="mt-2 font-display text-title font-extrabold">{recipe.title}</h1>
       <p className="mt-2 text-secondary text-ink-muted">
         <span className="tabular-nums">{recipe.minutes} min</span> · <span className="tabular-nums">{recipe.servings}</span> servings ·{" "}
         {recipe.cuisine}
       </p>
       <p className="mt-3">{recipe.summary}</p>
+
+      <DownloadPdfButton title={recipe.title} />
 
       <RecipeIngredients recipe={recipe} />
 
@@ -53,7 +63,7 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
         </h2>
         <ol className="mt-3 flex flex-col gap-3">
           {recipe.steps.map((step, i) => (
-            <li key={i} className={`flex gap-3 p-4 ${card}`}>
+            <li key={i} className={`flex gap-3 p-4 ${card} break-inside-avoid`}>
               <span
                 aria-hidden="true"
                 className="grid size-7 shrink-0 place-items-center rounded-full bg-raised text-label font-semibold tabular-nums"
@@ -69,6 +79,10 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
       <p className="mt-10 text-label text-ink-muted">
         Cooly is a helper, not a safety tool. Always check food labels; recipe matches are not a medical guarantee for
         allergies.
+      </p>
+      {/* Print only: where the recipe came from. */}
+      <p className="mt-6 hidden border-t border-line pt-3 text-label print:block">
+        From Cooly · {SITE_URL}/recipes/{recipe.id}/
       </p>
     </>
   );

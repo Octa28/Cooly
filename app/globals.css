@@ -338,3 +338,33 @@ html.reduce-motion .scroll-fx,
 html.reduce-motion .hero-fx {
   animation: none;
 }
+
+/*
+ * Print and "Save as PDF" (D-33, CLAUDE.md screen spec "Print / PDF"): black on white in either theme,
+ * no motion, steps never split across pages. What is hidden or print-only is marked in the markup
+ * with Tailwind's print: variant.
+ */
+@media print {
+  :root,
+  .dark {
+    --backdrop: #ffffff;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --raised: #ffffff;
+    --ink: #000000;
+    --ink-muted: #333333;
+    --line: #bbbbbb;
+  }
+  /* Settings → Text size carries over: standard text prints at 12 pt, larger settings print larger. */
+  .scroll-fx,
+  .hero-fx,
+  .reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    translate: none !important;
+    scale: none !important;
+  }
+}
+@page {
+  margin: 16mm;
+}

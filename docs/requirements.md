@@ -83,6 +83,7 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 - **System requirements:**
   - Results shall update only when a search is committed: Enter or leaving the ingredient field, confirming an ingredient's amount, releasing a price handle, entering a typed price, applying filters or choosing a sort.
   - Applying a price range, filters or a sort shall search even with an empty fridge (D-29).
+  - Enter in the ingredient field or the arrow button shall search even with an empty fridge; only leaving the field does not (D-32).
   - A "Find recipes" button shall also commit the search.
   - While the answer is on its way (simulated 500 ms), the search controls shall be inactive and keep keyboard focus. "Finding recipes…" shall be shown, plus skeleton cards when there are no results yet.
 - **MoSCoW:** Must
@@ -122,6 +123,15 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
   - Every change shall save immediately.
 - **MoSCoW:** Must (theme, text size, motion, reset); Should (high contrast, underline links)
 - **Status:** done
+
+### FR-15 Recipe as PDF
+- **User story:** As a student, I want to save a recipe as a PDF, so that I can cook from it offline or send it to a flatmate.
+- **System requirements:**
+  - Each recipe page shall have a "Download as PDF" button that opens the browser's print window, with a hint to choose "Save as PDF" (D-33).
+  - The printed page shall show the Cooly wordmark, title, time, servings, summary, every ingredient with its amount (optional ones hidden for the user's allergies stay hidden), the steps, the allergy disclaimer and the recipe's URL; no navigation, buttons, prices or fridge status; black on white in both themes.
+  - The suggested file name shall be "<recipe title> - Cooly recipe".
+- **MoSCoW:** Should
+- **Status:** done, not tested with users; nutrition is not printed yet because the recipes have no nutrition data
 
 ## Non-functional
 

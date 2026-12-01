@@ -47,7 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             The app frame: full width on phones; on wider screens a 430 px column on the backdrop,
             like a phone, with the tab bar, sheets and toasts kept inside it.
           */}
-          <div className="relative mx-auto min-h-dvh w-full max-w-[430px] bg-bg pb-[calc(6rem+env(safe-area-inset-bottom))] min-[481px]:border-x min-[481px]:border-line min-[481px]:shadow-[0_0_48px_rgb(14_20_23/0.08)]">
+          <div className="relative mx-auto min-h-dvh w-full max-w-[430px] bg-bg pb-[calc(6rem+env(safe-area-inset-bottom))] min-[481px]:border-x min-[481px]:border-line min-[481px]:shadow-[0_0_48px_rgb(14_20_23/0.08)] print:max-w-none print:border-0 print:pb-0 print:shadow-none">
             {children}
           </div>
           <TabBar />

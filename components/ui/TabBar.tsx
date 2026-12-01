@@ -20,7 +20,7 @@ export function TabBar() {
     // Pinned to the bottom of the 430 px app frame, not the whole browser width.
     <nav
       aria-label="Main"
-      className="fixed bottom-0 left-1/2 z-30 w-full max-w-[430px] -translate-x-1/2 border-t border-line bg-bg min-[481px]:border-x"
+      className="fixed bottom-0 left-1/2 z-30 print:hidden w-full max-w-[430px] -translate-x-1/2 border-t border-line bg-bg min-[481px]:border-x"
     >
       <ul className="flex pb-[env(safe-area-inset-bottom)]">
         {TABS.map(({ href, label, Icon }) => {

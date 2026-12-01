@@ -13,6 +13,10 @@ export const OFFERS = offersJson as Offer[];
 /** True while any price is invented; the UI then says "Example prices". */
 export const PRICES_ARE_EXAMPLES = OFFERS.some((o) => o.example);
 
+/** Latest date a real price was collected (YYYY-MM-DD), for "Prices checked on …"; null when every price is an example. */
+export const PRICES_CHECKED_ON: string | null =
+  OFFERS.filter((o) => !o.example && o.collectedOn).map((o) => o.collectedOn as string).sort().at(-1) ?? null;
+
 export function storeName(id: string): string {
   return STORES.find((s) => s.id === id)?.name ?? id;
 }

@@ -901,37 +901,6 @@
     }
   },
   {
-    "id": "kimchi-vegan",
-    "name": "Vegan kimchi",
-    "pluralName": "Vegan kimchi",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "plant-based kimchi"
-    ],
-    "category": "Cans & jars",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 300,
-    "allergens": [],
-    "mayContain": [],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "fridge",
-    "shelfLifeDays": 30,
-    "nutrition": {
-      "kcal": 25,
-      "proteinG": 1.5,
-      "carbsG": 3,
-      "sugarsG": 1.5,
-      "fatG": 0.4,
-      "saturatedFatG": 0.1,
-      "fibreG": 2,
-      "saltG": 2
-    }
-  },
-  {
     "id": "white-beans",
     "name": "White beans (canned, drained)",
     "pluralName": "White beans",
@@ -2309,38 +2278,6 @@
     }
   },
   {
-    "id": "instant-polenta",
-    "name": "Instant polenta",
-    "pluralName": "Instant polenta",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "polenta",
-      "mălai instant"
-    ],
-    "category": "Grains & bread",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 500,
-    "allergens": [],
-    "mayContain": [],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 540,
-    "nutrition": {
-      "kcal": 360,
-      "proteinG": 8,
-      "carbsG": 77,
-      "sugarsG": 0.6,
-      "fatG": 1.5,
-      "saturatedFatG": 0.2,
-      "fibreG": 4,
-      "saltG": 0
-    }
-  },
-  {
     "id": "jasmine-rice",
     "name": "Jasmine rice",
     "pluralName": "Jasmine rice",
@@ -2577,75 +2514,6 @@
       "saturatedFatG": 0.2,
       "fibreG": 7,
       "saltG": 0
-    }
-  },
-  {
-    "id": "precooked-rice",
-    "name": "Precooked rice pouch",
-    "pluralName": "Precooked rice pouches",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "microwave rice",
-      "magnetronrijst"
-    ],
-    "category": "Grains & bread",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 250,
-    "allergens": [],
-    "mayContain": [],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 180,
-    "nutrition": {
-      "kcal": 150,
-      "proteinG": 3,
-      "carbsG": 32,
-      "sugarsG": 0.3,
-      "fatG": 1.5,
-      "saturatedFatG": 0.3,
-      "fibreG": 0.6,
-      "saltG": 0.1
-    }
-  },
-  {
-    "id": "ramen-noodles",
-    "name": "Ramen noodles",
-    "pluralName": "Ramen noodles",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "ramen",
-      "ramennoedels"
-    ],
-    "category": "Grains & bread",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 250,
-    "allergens": [
-      "gluten"
-    ],
-    "mayContain": [
-      "eggs",
-      "soybeans"
-    ],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 365,
-    "nutrition": {
-      "kcal": 360,
-      "proteinG": 11,
-      "carbsG": 72,
-      "sugarsG": 2,
-      "fatG": 2,
-      "saturatedFatG": 0.5,
-      "fibreG": 3,
-      "saltG": 0.5
     }
   },
   {
@@ -3282,40 +3150,6 @@
     }
   },
   {
-    "id": "jerk-seasoning",
-    "name": "Jerk seasoning",
-    "pluralName": "Jerk seasoning",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "jerk spice"
-    ],
-    "category": "Herbs & spices",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 40,
-    "allergens": [],
-    "mayContain": [
-      "celery",
-      "mustard"
-    ],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 730,
-    "nutrition": {
-      "kcal": 250,
-      "proteinG": 7,
-      "carbsG": 45,
-      "sugarsG": 15,
-      "fatG": 4,
-      "saturatedFatG": 0.5,
-      "fibreG": 15,
-      "saltG": 25
-    }
-  },
-  {
     "id": "paprika",
     "name": "Paprika powder",
     "pluralName": "Paprika powder",
@@ -3850,72 +3684,6 @@
     }
   },
   {
-    "id": "green-curry-paste",
-    "name": "Green curry paste (vegan)",
-    "pluralName": "Green curry paste",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "groene currypasta",
-      "Thai green curry paste"
-    ],
-    "category": "Sauces",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 100,
-    "allergens": [],
-    "mayContain": [
-      "crustaceans",
-      "fish"
-    ],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 365,
-    "nutrition": {
-      "kcal": 120,
-      "proteinG": 2,
-      "carbsG": 13,
-      "sugarsG": 6,
-      "fatG": 6,
-      "saturatedFatG": 1,
-      "fibreG": 4,
-      "saltG": 10
-    }
-  },
-  {
-    "id": "harissa",
-    "name": "Harissa paste",
-    "pluralName": "Harissa paste",
-    "kind": "item",
-    "parent": null,
-    "aliases": [
-      "harissa"
-    ],
-    "category": "Sauces",
-    "unit": "g",
-    "gramsPerPiece": null,
-    "gramsPerMl": null,
-    "defaultQuantity": 100,
-    "allergens": [],
-    "mayContain": [],
-    "animal": null,
-    "containsAlcohol": false,
-    "storage": "pantry",
-    "shelfLifeDays": 365,
-    "nutrition": {
-      "kcal": 150,
-      "proteinG": 3,
-      "carbsG": 12,
-      "sugarsG": 7,
-      "fatG": 10,
-      "saturatedFatG": 1.3,
-      "fibreG": 4,
-      "saltG": 3
-    }
-  },
-  {
     "id": "honey",
     "name": "Honey",
     "pluralName": "Honey",
@@ -4052,6 +3820,41 @@
       "saturatedFatG": 1,
       "fibreG": 5,
       "saltG": 12
+    }
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "pluralName": "Mustard",
+    "kind": "item",
+    "parent": null,
+    "aliases": [
+      "mosterd",
+      "muștar",
+      "Dijon mustard"
+    ],
+    "category": "Sauces",
+    "unit": "g",
+    "gramsPerPiece": null,
+    "gramsPerMl": null,
+    "defaultQuantity": 200,
+    "allergens": [
+      "mustard"
+    ],
+    "mayContain": [],
+    "animal": null,
+    "containsAlcohol": false,
+    "storage": "fridge",
+    "shelfLifeDays": 180,
+    "nutrition": {
+      "kcal": 150,
+      "proteinG": 7,
+      "carbsG": 6,
+      "sugarsG": 3,
+      "fatG": 10,
+      "saturatedFatG": 0.6,
+      "fibreG": 3,
+      "saltG": 5
     }
   },
   {
@@ -4220,6 +4023,40 @@
     }
   },
   {
+    "id": "sesame-oil",
+    "name": "Toasted sesame oil",
+    "pluralName": "Toasted sesame oil",
+    "kind": "item",
+    "parent": null,
+    "aliases": [
+      "sesamolie",
+      "sesame oil"
+    ],
+    "category": "Sauces",
+    "unit": "ml",
+    "gramsPerPiece": null,
+    "gramsPerMl": 0.92,
+    "defaultQuantity": 150,
+    "allergens": [
+      "sesame"
+    ],
+    "mayContain": [],
+    "animal": null,
+    "containsAlcohol": false,
+    "storage": "pantry",
+    "shelfLifeDays": 365,
+    "nutrition": {
+      "kcal": 828,
+      "proteinG": 0,
+      "carbsG": 0,
+      "sugarsG": 0,
+      "fatG": 92,
+      "saturatedFatG": 13,
+      "fibreG": 0,
+      "saltG": 0
+    }
+  },
+  {
     "id": "salsa",
     "name": "Tomato salsa",
     "pluralName": "Tomato salsa",
@@ -4324,6 +4161,39 @@
       "fatG": 0,
       "saturatedFatG": 0,
       "fibreG": 0,
+      "saltG": 0
+    }
+  },
+  {
+    "id": "eggplant",
+    "name": "Aubergine",
+    "pluralName": "Aubergines",
+    "kind": "item",
+    "parent": null,
+    "aliases": [
+      "aubergine",
+      "eggplant",
+      "vânătă"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 300,
+    "gramsPerMl": null,
+    "defaultQuantity": 1,
+    "allergens": [],
+    "mayContain": [],
+    "animal": null,
+    "containsAlcohol": false,
+    "storage": "fridge",
+    "shelfLifeDays": 7,
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 1,
+      "carbsG": 6,
+      "sugarsG": 3.5,
+      "fatG": 0.2,
+      "saturatedFatG": 0,
+      "fibreG": 3,
       "saltG": 0
     }
   },
@@ -4449,6 +4319,38 @@
       "saturatedFatG": 0,
       "fibreG": 2.8,
       "saltG": 0.1
+    }
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "pluralName": "Cauliflowers",
+    "kind": "item",
+    "parent": null,
+    "aliases": [
+      "bloemkool",
+      "conopidă"
+    ],
+    "category": "Vegetables",
+    "unit": "g",
+    "gramsPerPiece": 800,
+    "gramsPerMl": null,
+    "defaultQuantity": 800,
+    "allergens": [],
+    "mayContain": [],
+    "animal": null,
+    "containsAlcohol": false,
+    "storage": "fridge",
+    "shelfLifeDays": 7,
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 1.9,
+      "carbsG": 5,
+      "sugarsG": 1.9,
+      "fatG": 0.3,
+      "saturatedFatG": 0.1,
+      "fibreG": 2,
+      "saltG": 0.03
     }
   },
   {
@@ -4741,6 +4643,38 @@
       "saturatedFatG": 0.1,
       "fibreG": 3.5,
       "saltG": 0.1
+    }
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "pluralName": "Leeks",
+    "kind": "item",
+    "parent": null,
+    "aliases": [
+      "prei",
+      "praz"
+    ],
+    "category": "Vegetables",
+    "unit": "pcs",
+    "gramsPerPiece": 200,
+    "gramsPerMl": null,
+    "defaultQuantity": 2,
+    "allergens": [],
+    "mayContain": [],
+    "animal": null,
+    "containsAlcohol": false,
+    "storage": "fridge",
+    "shelfLifeDays": 10,
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1.5,
+      "carbsG": 6,
+      "sugarsG": 3,
+      "fatG": 0.3,
+      "saturatedFatG": 0,
+      "fibreG": 1.8,
+      "saltG": 0
     }
   },
   {

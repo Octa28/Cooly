@@ -666,10 +666,7 @@
         "id": "kimchi",
         "quantity": 150,
         "optional": false,
-        "prep": "chopped",
-        "substitutes": [
-          "kimchi-vegan"
-        ]
+        "prep": "chopped"
       },
       {
         "id": "egg",
@@ -708,7 +705,7 @@
     ],
     "tips": [
       "Older, sourer kimchi gives the best flavour.",
-      "Classic kimchi contains fish sauce; use vegan kimchi if you don't eat fish."
+      "Classic kimchi contains fish sauce, so this recipe isn't vegetarian."
     ],
     "featuredRank": 8,
     "source": "Cooly team",
@@ -2183,12 +2180,12 @@
     "checkedBy": "Cooly team"
   },
   {
-    "id": "instant-mamaliga",
-    "title": "Instant mămăligă with cheese and sour cream",
-    "cuisine": "Romanian",
-    "summary": "Soft polenta with salty cheese and sour cream.",
+    "id": "feta-couscous-spinach",
+    "title": "Feta couscous with spinach and lemon",
+    "cuisine": "Mediterranean",
+    "summary": "Lemony couscous with wilted spinach, cherry tomatoes and feta.",
     "mealTypes": [
-      "breakfast",
+      "lunch",
       "dinner"
     ],
     "servings": 2,
@@ -2206,52 +2203,66 @@
     ],
     "ingredients": [
       {
-        "id": "instant-polenta",
+        "id": "couscous",
         "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 100,
         "optional": false
       },
       {
         "id": "feta",
         "quantity": 100,
         "optional": false,
-        "prep": "crumbled",
-        "substitutes": [
-          "cheese"
-        ]
+        "prep": "crumbled"
       },
       {
-        "id": "sour-cream",
-        "quantity": 100,
+        "id": "vegetable-stock",
+        "quantity": 200,
         "optional": false
       },
       {
-        "id": "butter",
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "zest and juice"
+      },
+      {
+        "id": "cherry-tomatoes",
+        "quantity": 150,
+        "optional": false,
+        "prep": "halved"
+      },
+      {
+        "id": "olive-oil",
         "quantity": 15,
         "optional": false
       },
       {
-        "id": "salt",
-        "quantity": 3,
+        "id": "pepper",
+        "quantity": 1,
         "optional": false
       },
       {
-        "id": "egg",
-        "quantity": 2,
-        "optional": true
+        "id": "walnuts",
+        "quantity": 20,
+        "optional": true,
+        "prep": "chopped"
       }
     ],
     "steps": [
-      "Boil 600 ml of water in the kettle.",
-      "Pour the boiling water into a large heatproof bowl and add the salt.",
-      "Pour in the polenta in a thin stream while whisking or stirring fast with a fork, so it doesn't form lumps.",
-      "Cover the bowl with a plate and leave it for 3 minutes. It thickens into a soft porridge.",
-      "Stir in the butter until it melts.",
-      "Crumble the cheese. Spoon the mămăligă onto plates and top with the cheese and a big spoon of sour cream.",
-      "If you like, add a fried or boiled egg on top for a more filling meal."
+      "Boil the kettle and make 200 ml of stock by dissolving a stock cube (or part of one) in 200 ml of the boiling water.",
+      "Put the couscous in a large heatproof bowl and lay the spinach on top.",
+      "Pour the hot stock over, cover with a plate and leave for 5 minutes. The couscous soaks up the stock and the steam wilts the spinach.",
+      "Meanwhile halve the cherry tomatoes, crumble the feta, grate the lemon zest (only the yellow part) and squeeze the juice.",
+      "Fluff the couscous with a fork and stir the spinach through.",
+      "Stir in the tomatoes, lemon zest and juice, olive oil and pepper. Taste: the feta is salty, so you probably won't need salt.",
+      "Scatter the feta and the chopped walnuts (if using) on top. Eat warm or cold."
     ],
     "tips": [
-      "Traditional Romanian mămăligă is cooked from cornmeal for 20 minutes; instant polenta needs only boiling water.",
-      "Feta or Romanian telemea both work."
+      "Keeps 2 days in the fridge: a good packed lunch."
     ],
     "featuredRank": 27,
     "source": "Cooly team",
@@ -2483,8 +2494,8 @@
         "optional": false
       },
       {
-        "id": "harissa",
-        "quantity": 10,
+        "id": "chili-flakes",
+        "quantity": 1,
         "optional": true
       },
       {
@@ -2516,7 +2527,7 @@
       "Pour the hot stock over the couscous, stir once and cover with a plate. Leave for 5 minutes.",
       "Meanwhile drain and rinse the chickpeas, squeeze the lemon and chop the parsley.",
       "Fluff the couscous with a fork to separate the grains.",
-      "Stir in the chickpeas, lemon juice, olive oil, parsley and harissa (if using). Season with salt.",
+      "Stir in the chickpeas, lemon juice, olive oil, parsley and chili flakes (if using). Season with salt.",
       "Taste and adjust, then serve warm or cold."
     ],
     "tips": [
@@ -2800,8 +2811,8 @@
         "optional": false
       },
       {
-        "id": "precooked-rice",
-        "quantity": 250,
+        "id": "rice",
+        "quantity": 150,
         "optional": false
       },
       {
@@ -2816,13 +2827,13 @@
       }
     ],
     "steps": [
+      "Cook the rice first: rinse it in a sieve, put it in a large microwave-safe bowl with 300 ml of water and cover with a plate, leaving a small gap. Microwave on full power for 5 minutes, then on half power for 10 minutes. Leave it covered while you make the curry.",
       "Prepare: peel and finely chop the onion, peel and grate the garlic and ginger, and drain and rinse the chickpeas.",
-      "Put the onion, garlic, ginger and oil in a large microwave-safe bowl. Cover with a plate and microwave for 3 minutes, until soft.",
+      "Put the onion, garlic, ginger and oil in a second large microwave-safe bowl. Cover and microwave for 3 minutes, until soft.",
       "Stir in the curry powder, then the tomatoes, coconut milk, chickpeas and salt.",
       "Cover again (leave a small gap for steam) and microwave for 8 minutes, stirring halfway.",
       "Stir in the spinach and microwave for 1 minute more, until it wilts.",
-      "Heat the rice pouches as the pack says, usually 2 minutes.",
-      "Taste the curry, add more salt if needed and serve it with the rice."
+      "Fluff the rice with a fork. Taste the curry, add more salt if needed and serve it with the rice."
     ],
     "tips": [
       "Can also be cooked in a pan on the stove: fry the onion, then simmer everything for 15 minutes.",
@@ -3054,8 +3065,8 @@
         "prep": "in florets"
       },
       {
-        "id": "precooked-rice",
-        "quantity": 250,
+        "id": "rice",
+        "quantity": 150,
         "optional": false
       },
       {
@@ -3065,12 +3076,12 @@
       }
     ],
     "steps": [
+      "Cook the rice first: rinse it, put it in a large microwave-safe bowl with 300 ml of water and cover with a plate, leaving a small gap. Microwave on full power for 5 minutes, then on half power for 10 minutes. Leave it covered.",
       "Peel the ginger and cut it into very thin sticks. Slice the spring onions. Cut the broccoli into small florets.",
       "Put the salmon fillets in a microwave-safe dish with the broccoli around them.",
       "Scatter the ginger over the fish. Pour over the soy sauce and 2 tablespoons of water.",
-      "Cover the dish loosely with a plate or microwave lid, leaving a small gap for steam.",
-      "Microwave on full power for 4–5 minutes. The salmon is done when it is pale pink all the way through and flakes easily with a fork.",
-      "Let it stand for 1 minute while you heat the rice pouches as the pack says.",
+      "Cover loosely and microwave on full power for 4–5 minutes. The salmon is done when it is pale pink all the way through and flakes easily with a fork.",
+      "Fluff the rice with a fork and divide it between two plates.",
       "Serve the salmon and broccoli on the rice, spoon over the juices from the dish and sprinkle with spring onion and sesame seeds."
     ],
     "tips": [
@@ -3481,7 +3492,7 @@
   },
   {
     "id": "jerk-chicken-rice-peas",
-    "title": "Jerk chicken with rice and peas",
+    "title": "Jerk-spiced chicken with rice and peas",
     "cuisine": "Jamaican",
     "summary": "Spicy jerk chicken with rice and kidney beans in coconut.",
     "mealTypes": [
@@ -3504,8 +3515,34 @@
         "optional": false
       },
       {
-        "id": "jerk-seasoning",
-        "quantity": 15,
+        "id": "paprika",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "sugar",
+        "quantity": 5,
         "optional": false
       },
       {
@@ -3548,7 +3585,7 @@
       }
     ],
     "steps": [
-      "Marinate the chicken: put the chicken in a bowl with the jerk seasoning, lime juice and oil. Mix with your hands until coated, then wash your hands well. Leave for at least 10 minutes (or up to a day in the fridge).",
+      "Make the jerk-style spice rub: mix the paprika, cinnamon, chili flakes, oregano, grated garlic, sugar, lime juice, oil and a pinch of the salt. Rub it all over the chicken with your hands, then wash your hands well. Leave for at least 10 minutes (or up to a day in the fridge).",
       "Start the rice and peas: rinse the rice. Drain and rinse the kidney beans.",
       "Put the rice, beans, coconut milk, 150 ml of water and the salt in a pan. Stir, bring to the boil, then cover with a lid and cook on the lowest heat for 18 minutes without lifting the lid.",
       "While the rice cooks, put the chicken in the air-fryer basket in one layer.",
@@ -3558,7 +3595,7 @@
     ],
     "tips": [
       "In Jamaica, 'peas' means kidney beans.",
-      "Jerk seasoning can be very spicy; start with less if you're not sure."
+      "Real jerk uses allspice and Scotch bonnet chili; add a pinch of ground allspice if you have it."
     ],
     "featuredRank": 43,
     "source": "Cooly team",
@@ -4715,8 +4752,8 @@
         "optional": false
       },
       {
-        "id": "harissa",
-        "quantity": 15,
+        "id": "chili-flakes",
+        "quantity": 1,
         "optional": true
       },
       {
@@ -4738,7 +4775,7 @@
     "steps": [
       "Heat the oven to 210 °C (190 °C with a fan).",
       "Peel the sweet potato and cut it into 2 cm cubes. Cut the red onion into wedges and the courgette into chunks. Drain and rinse the chickpeas.",
-      "Put everything on a large baking tray. Add the olive oil, cumin, cinnamon, harissa and salt and toss with your hands until coated.",
+      "Put everything on a large baking tray. Add the olive oil, cumin, cinnamon, chili flakes (if using) and salt and toss with your hands until coated.",
       "Spread it out in one layer, using two trays if needed. Crowded vegetables steam instead of roasting.",
       "Roast for 30 minutes, turning everything over once halfway, until the sweet potato is soft and browned at the edges.",
       "Serve hot, with a spoon of yogurt on top if you like."
@@ -4937,7 +4974,7 @@
       "dinner"
     ],
     "servings": 2,
-    "minutes": 50,
+    "minutes": 65,
     "difficulty": "easy",
     "keepsDays": 3,
     "mainEquipment": "oven",
@@ -4957,9 +4994,10 @@
         "prep": "tops cut off, seeds removed"
       },
       {
-        "id": "precooked-rice",
-        "quantity": 250,
-        "optional": false
+        "id": "rice",
+        "quantity": 100,
+        "optional": false,
+        "prep": "rinsed"
       },
       {
         "id": "onion",
@@ -4995,7 +5033,7 @@
       },
       {
         "id": "passata",
-        "quantity": 300,
+        "quantity": 400,
         "optional": false
       },
       {
@@ -5017,11 +5055,11 @@
     "steps": [
       "Heat the oven to 190 °C (170 °C with a fan).",
       "Cut the tops off the peppers and remove the seeds and white parts inside. Keep the tops.",
-      "Make the filling: heat the rice pouch as the pack says. Peel and finely chop the onion, and peel and grate the carrot. Chop the parsley and crumble the cheese.",
-      "Mix the rice, onion, carrot, cheese, egg, parsley, salt and pepper in a bowl.",
-      "Fill the peppers with the mixture, pressing it in gently, and put the tops back on.",
-      "Stand the peppers upright in a baking dish. Pour the passata and 100 ml of water around them.",
-      "Cover the dish with foil and bake for 30 minutes. Remove the foil and bake 10 minutes more, until the peppers are soft and lightly browned.",
+      "Make the filling: rinse the rice in a sieve. Peel and finely chop the onion, and peel and grate the carrot. Chop the parsley and crumble the cheese.",
+      "Mix the raw rice, onion, carrot, cheese, egg, parsley, salt and pepper in a bowl. The rice cooks inside the peppers in the oven, the traditional way.",
+      "Fill the peppers loosely, leaving about 1 cm free at the top because the rice swells, and put the tops back on.",
+      "Stand the peppers upright in a baking dish. Pour the passata and 300 ml of water around them, so the liquid comes about halfway up.",
+      "Cover the dish tightly with foil and bake for 45 minutes. Remove the foil and bake 10 minutes more, until the peppers are soft and the rice is tender (taste a little from one pepper).",
       "Serve with the tomato sauce from the dish and a spoon of sour cream on top."
     ],
     "tips": [
@@ -5274,9 +5312,9 @@
   },
   {
     "id": "thai-green-curry-veg",
-    "title": "Thai green curry with vegetables",
+    "title": "Thai-style coconut vegetable curry",
     "cuisine": "Thai",
-    "summary": "Coconut green curry with vegetables and tofu.",
+    "summary": "Coconut curry with vegetables, tofu, ginger and lime.",
     "mealTypes": [
       "dinner"
     ],
@@ -5296,9 +5334,27 @@
     ],
     "ingredients": [
       {
-        "id": "green-curry-paste",
-        "quantity": 30,
+        "id": "curry-powder",
+        "quantity": 10,
         "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true,
+        "prep": "sliced"
       },
       {
         "id": "coconut-milk",
@@ -5351,16 +5407,16 @@
     ],
     "steps": [
       "Rinse the rice and cook it as the pack says (usually 1.5 times its volume of water, covered, on low heat for 12 minutes).",
-      "Prepare: cut the tofu into 2 cm cubes, the bell pepper into strips and the broccoli into small florets. Trim the green beans.",
-      "Heat the oil in a large pan or wok over medium heat. Add the curry paste and fry for 1 minute, stirring, until fragrant.",
+      "Prepare: cut the tofu into 2 cm cubes, the bell pepper into strips and the broccoli into small florets. Trim the green beans. Peel and grate the garlic and ginger, and slice the chili if using.",
+      "Heat the oil in a large pan or wok over medium heat. Fry the garlic, ginger and chili for 1 minute, then stir in the curry powder for 30 seconds until fragrant.",
       "Pour in the coconut milk and stir until smooth. Bring to a gentle bubble.",
       "Add the broccoli and green beans and simmer for 4 minutes.",
       "Add the tofu and bell pepper and simmer 4 minutes more, until the vegetables are tender but still bright.",
-      "Season with the soy sauce and the juice of half the lime. Taste: add more paste for heat or lime for freshness.",
+      "Season with the soy sauce and the juice of half the lime. Taste: add more curry powder for heat or lime for freshness.",
       "Serve over the rice, with the rest of the lime cut into wedges."
     ],
     "tips": [
-      "Check the curry paste label: many brands contain shrimp paste or fish sauce."
+      "With a vegan Thai green curry paste (2 tablespoons) instead of the curry powder, it tastes more like the real thing."
     ],
     "featuredRank": 64,
     "source": "Cooly team",
@@ -6086,7 +6142,7 @@
   },
   {
     "id": "miso-ramen-egg",
-    "title": "Miso ramen with soft egg",
+    "title": "Miso noodle soup with soft egg",
     "cuisine": "Japanese",
     "summary": "Noodles in miso broth with a soft egg and greens.",
     "mealTypes": [
@@ -6107,12 +6163,9 @@
     ],
     "ingredients": [
       {
-        "id": "ramen-noodles",
+        "id": "egg-noodles",
         "quantity": 160,
-        "optional": false,
-        "substitutes": [
-          "egg-noodles"
-        ]
+        "optional": false
       },
       {
         "id": "miso-paste",
@@ -6174,7 +6227,8 @@
       "Cut the eggs in half and put them on top. Sprinkle with spring onion and sesame seeds."
     ],
     "tips": [
-      "Add tofu cubes or leftover chicken to make it more filling."
+      "Add tofu cubes or leftover chicken to make it more filling.",
+      "Fresh ramen noodles work too, if you find them."
     ],
     "featuredRank": 73,
     "source": "Cooly team",
@@ -7878,5 +7932,936 @@
     "featuredRank": 95,
     "source": "Cooly team",
     "checkedBy": "Cooly team"
+  },
+  {
+    "id": "hutspot",
+    "title": "Hutspot",
+    "cuisine": "Dutch",
+    "summary": "Mashed potato, carrot and onion, the classic Dutch winter dish.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 600,
+        "optional": false,
+        "prep": "peeled, in chunks"
+      },
+      {
+        "id": "carrot",
+        "quantity": 3,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Peel the potatoes and cut them into even chunks of about 4 cm. Peel the carrots and slice them into 1 cm rounds. Peel and roughly chop the onions.",
+      "Put the potatoes, carrots and onions in a large pan, just cover them with water and add 1 teaspoon of the salt.",
+      "Bring to the boil, then cook with the lid half on for 20 minutes, until a knife slides easily into the potatoes and carrots.",
+      "Drain everything well in a colander and put it back in the pan.",
+      "Add the butter and mash roughly with a potato masher or fork. Hutspot is meant to be chunky, with pieces of carrot.",
+      "Stir in the milk a little at a time until it's as smooth as you like it.",
+      "Season with the rest of the salt and the pepper, and serve hot."
+    ],
+    "tips": [
+      "Traditionally served with slow-cooked beef (klapstuk) or a smoked sausage.",
+      "Make a well in the middle and fill it with gravy."
+    ],
+    "featuredRank": 96,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "pannenkoeken",
+    "title": "Dutch pancakes",
+    "cuisine": "Dutch",
+    "summary": "Large, thin Dutch pancakes, sweet or savoury.",
+    "mealTypes": [
+      "breakfast",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "flour",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 20,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put the flour and salt in a large bowl and make a well in the middle. Crack the eggs into the well.",
+      "Whisk the eggs into the flour, then add the milk a little at a time, whisking all the time, until you have a smooth, thin batter with no lumps.",
+      "Leave the batter to rest for 10 minutes. This makes the pancakes softer.",
+      "Heat a large frying pan over medium-high heat and melt a small piece of the butter in it.",
+      "Pour in a ladle of batter and tilt the pan straight away so the batter covers the whole bottom in a thin layer.",
+      "Cook for about 2 minutes, until the top looks dry and the bottom is golden. Loosen the edges, flip with a wide spatula and cook 1–2 minutes more.",
+      "Keep the cooked pancakes warm on a plate under a clean towel. Add a little butter to the pan before each new one.",
+      "Serve rolled up with sugar, or with cheese, apple or syrup, the way the Dutch do."
+    ],
+    "tips": [
+      "For savoury pancakes, put grated cheese or bacon in the pan before pouring the batter."
+    ],
+    "featuredRank": 97,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "spitskool-sausage",
+    "title": "Pointed cabbage with smoked sausage",
+    "cuisine": "Dutch",
+    "summary": "Quick stir-fried cabbage with smoked sausage and mustard.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [],
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "quantity": 400,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "smoked-sausage",
+        "quantity": 275,
+        "optional": false,
+        "prep": "in rounds"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "mustard",
+        "quantity": 10,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Heat the smoked sausage first: put it in a pan of hot water that is just below boiling and leave it for 10 minutes. Don't let it boil, or the skin bursts.",
+      "Meanwhile cut the cabbage in half lengthways, remove the hard core and slice it thinly. Peel and thinly slice the onion.",
+      "Take the sausage out, pat it dry and cut it into 1 cm rounds.",
+      "Heat the oil in a wide frying pan or wok over medium-high heat. Brown the sausage rounds for 3 minutes, turning them once.",
+      "Add the onion and cabbage and stir-fry for 6–8 minutes, until the cabbage is soft but still a little crunchy.",
+      "Season with pepper (the sausage is salty) and stir in the mustard if you like. Serve straight away."
+    ],
+    "tips": [
+      "Good with boiled potatoes or bread.",
+      "A vegetarian smoked sausage works too."
+    ],
+    "featuredRank": 98,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "aloo-gobi",
+    "title": "Aloo gobi (cauliflower and potato curry)",
+    "cuisine": "Indian",
+    "summary": "Cauliflower and potato in a dry, spiced tomato curry.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "cauliflower",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "potato",
+        "quantity": 300,
+        "optional": false,
+        "prep": "in small cubes"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true,
+        "prep": "chopped"
+      }
+    ],
+    "steps": [
+      "Prepare: cut the cauliflower into small florets, peel the potatoes and cut them into 2 cm cubes, and peel and chop the onion.",
+      "Heat the oil in a large pan with a lid over medium heat. Fry the onion for 4 minutes until soft.",
+      "Add the curry powder and cumin and stir for 1 minute until fragrant.",
+      "Add the potatoes and cauliflower and stir until they are coated in the spices.",
+      "Stir in the chopped tomatoes, the salt and 100 ml of water. Cover and cook on low heat for 20 minutes.",
+      "Stir every 5 minutes and add a splash of water if it starts to stick. It's done when the potatoes are soft and the curry is fairly dry.",
+      "Taste, add more salt if needed and sprinkle with coriander. Serve with rice or flatbread."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge and tastes even better the next day."
+    ],
+    "featuredRank": 99,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "sweet-potato-curry",
+    "title": "Sweet potato and spinach curry",
+    "cuisine": "Thai",
+    "summary": "Creamy coconut curry with sweet potato and spinach.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Start the rice: rinse it, put it in a pan with twice its volume of water and a pinch of the salt, bring to the boil, cover and cook on low heat for 12 minutes.",
+      "Peel the sweet potato and cut it into 2 cm cubes. Peel and chop the onion.",
+      "Heat the oil in a large pan over medium heat. Fry the onion for 4 minutes, then stir in the curry powder for 1 minute.",
+      "Add the sweet potato and stir until coated.",
+      "Pour in the coconut milk and the rest of the salt. Bring to a gentle bubble and simmer for 15 minutes, stirring now and then, until the sweet potato is soft.",
+      "Stir in the spinach for 2 minutes until it wilts.",
+      "Taste and adjust the salt, then serve over the rice."
+    ],
+    "tips": [
+      "A squeeze of lime at the end makes it fresher."
+    ],
+    "featuredRank": 100,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "minestrone",
+    "title": "Minestrone",
+    "cuisine": "Italian",
+    "summary": "Chunky Italian vegetable soup with beans and pasta.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "white-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "pasta",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "zucchini",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 700,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Prepare: peel and chop the onion, peel and dice the carrot, and dice the courgette. Drain and rinse the beans. Make 700 ml of stock with a stock cube and boiling water.",
+      "Heat the oil in a large pan over medium heat. Cook the onion and carrot for 5 minutes until soft.",
+      "Add the courgette, chopped tomatoes, beans and stock. Bring to the boil.",
+      "Turn down the heat and simmer for 15 minutes.",
+      "Add the pasta and cook for the time on the pack, stirring now and then so it doesn't stick. Small pasta shapes work best; break spaghetti into short pieces.",
+      "Season with salt and pepper. The soup thickens as it stands; add a little water if needed.",
+      "Serve hot, with grated cheese on top if you're not vegan."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge; the pasta soaks up liquid, so add water when reheating."
+    ],
+    "featuredRank": 101,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "pasta-alla-norma",
+    "title": "Pasta alla Norma",
+    "cuisine": "Italian",
+    "summary": "Sicilian pasta with fried aubergine and tomato.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "eggplant",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "parmesan",
+        "quantity": 30,
+        "optional": true,
+        "prep": "grated"
+      },
+      {
+        "id": "basil",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Cut the aubergine into 2 cm cubes. Bring a large pan of water with 1 teaspoon of the salt to the boil for the pasta.",
+      "Heat 3 tablespoons of the olive oil in a large frying pan over medium-high heat. Fry the aubergine for 8–10 minutes, turning often, until golden and soft. Aubergine soaks up oil; add a little more if the pan is dry.",
+      "Turn the heat down to medium, add the rest of the oil and the garlic and stir for 1 minute.",
+      "Add the chopped tomatoes and the rest of the salt and simmer for 10 minutes.",
+      "Meanwhile cook the pasta for the time on the pack. Scoop out a cup of pasta water, then drain.",
+      "Stir the pasta into the sauce with a splash of pasta water.",
+      "Serve with grated parmesan and torn basil, if you have them."
+    ],
+    "tips": [
+      "In Sicily it's topped with salted ricotta; parmesan or feta work too."
+    ],
+    "featuredRank": 102,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "beef-tacos",
+    "title": "Beef tacos",
+    "cuisine": "Mexican",
+    "summary": "Spiced minced beef in warm wraps with tomato and cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [],
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "minced-beef",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "tomato",
+        "quantity": 2,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "cheese",
+        "quantity": 60,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "paprika",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Prepare: peel and chop the onion, dice the tomatoes and grate the cheese.",
+      "Heat the oil in a frying pan over medium heat and cook the onion for 4 minutes until soft.",
+      "Turn up the heat, add the minced beef and fry for 6–8 minutes, breaking it up with a wooden spoon, until browned with no pink left.",
+      "Stir in the paprika, cumin and salt and cook 1 minute more. Add 2 tablespoons of water if it looks dry.",
+      "Warm the wraps one by one in a dry frying pan for 20 seconds per side.",
+      "Fill each wrap with beef, tomato and cheese, fold and eat straight away."
+    ],
+    "tips": [
+      "Add lettuce, avocado or yogurt if you have them."
+    ],
+    "featuredRank": 103,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "leek-potato-soup",
+    "title": "Leek and potato soup",
+    "cuisine": "French",
+    "summary": "Smooth, mild leek and potato soup.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender",
+      "stove"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "leek",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 800,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cooking-cream",
+        "quantity": 50,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Prepare: trim the leeks, cut them in half lengthways and rinse out any soil between the layers. Slice them. Peel and chop the onion, and peel and cube the potatoes. Make 800 ml of stock with a stock cube and boiling water.",
+      "Melt the butter in a large pan over medium-low heat. Cook the leeks and onion for 8 minutes, stirring now and then, until soft but not brown.",
+      "Add the potatoes and the stock. Bring to the boil, then simmer for 20 minutes until the potatoes are very soft.",
+      "Turn off the heat and let the soup cool for 5 minutes. Hot liquid expands in a blender, so this matters.",
+      "Blend the soup until smooth, filling the blender no more than halfway and holding the lid down with a towel. Work in batches.",
+      "Pour it back into the pan, stir in the cream if using, reheat gently and season with salt and pepper."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge. Served cold, it's called vichyssoise."
+    ],
+    "featuredRank": 104,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "apple-crumble",
+    "title": "Apple crumble",
+    "cuisine": "British",
+    "summary": "Baked apples under a buttery oat crumble.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 4,
+    "minutes": 45,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "dietTags": [
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "apple",
+        "quantity": 3,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "flour",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 60,
+        "optional": false,
+        "prep": "cold, in cubes"
+      },
+      {
+        "id": "oats",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Heat the oven to 180 °C (160 °C with a fan).",
+      "Peel the apples if you like, cut them into quarters, remove the cores and slice them. Spread them in a small baking dish and sprinkle with cinnamon if using.",
+      "Put the flour, sugar and cold butter cubes in a bowl. Rub them together with your fingertips until it looks like coarse breadcrumbs.",
+      "Stir in the oats until they are evenly mixed through.",
+      "Scatter the crumble evenly over the apples. Don't press it down.",
+      "Bake for 30–35 minutes, until the top is golden and the apple juices bubble at the edges.",
+      "Let it cool for 10 minutes before serving. Nice with yogurt or custard."
+    ],
+    "tips": [
+      "Keeps 3 days in the fridge; reheat in the microwave or oven."
+    ],
+    "featuredRank": 105,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "sesame-green-beans",
+    "title": "Sesame green beans with rice",
+    "cuisine": "Chinese",
+    "summary": "Garlicky green beans in soy and sesame, over rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "green-beans",
+        "quantity": 300,
+        "optional": false,
+        "prep": "trimmed"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "sesame-oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Start the rice: rinse it, put it in a pan with twice its volume of water, bring to the boil, cover and cook on low heat for 12 minutes.",
+      "Bring a pan of water to the boil and cook the green beans for 4 minutes, until bright green and just tender. Drain them.",
+      "Heat the sesame oil in a frying pan or wok over medium heat. Fry the garlic for 30 seconds without letting it brown.",
+      "Add the beans and the soy sauce and toss for 3 minutes, until the beans are coated and glossy.",
+      "Serve over the rice, sprinkled with sesame seeds."
+    ],
+    "tips": [
+      "Add tofu or a fried egg to make it more filling."
+    ],
+    "featuredRank": 106,
+    "source": "Cooly team",
+    "checkedBy": null
+  },
+  {
+    "id": "sweet-potato-fries",
+    "title": "Air-fryer sweet potato fries",
+    "cuisine": "International",
+    "summary": "Crispy paprika sweet potato fries.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "halal"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in thin fries"
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Wash the sweet potatoes (no need to peel) and cut them into fries about 1 cm thick. Try to keep them the same size so they cook evenly.",
+      "Pat them dry with a clean towel.",
+      "Toss them with the oil, paprika and salt in a bowl.",
+      "Put them in the air-fryer basket in one layer, in two batches if needed.",
+      "Air-fry at 200 °C for 15–18 minutes, shaking the basket every 5 minutes, until crisp at the edges.",
+      "Serve straight away; they soften as they cool."
+    ],
+    "tips": [
+      "Nice with the garlic yogurt dip from the potato wedges recipe."
+    ],
+    "featuredRank": 107,
+    "source": "Cooly team",
+    "checkedBy": null
   }
 ]

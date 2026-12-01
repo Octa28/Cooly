@@ -12,7 +12,8 @@ SCR = ROOT / "data" / "scraped"
 ING = {v["id"]: v for v in json.load(open(ROOT / "data" / "ingredients.json", encoding="utf-8"))}
 STORES = [{"id": "jumbo", "name": "Jumbo"}, {"id": "dirk", "name": "Dirk"}]
 # Produce usually sold per piece: a name without a size means one piece (garlic: one bulb = 10 cloves; spring onion: a bunch of 6).
-PER_PIECE = {"cucumber": 1, "avocado": 1, "bell-pepper": 1, "zucchini": 1, "baguette": 1, "garlic": 10, "spring-onion": 6}
+PER_PIECE = {"cucumber": 1, "avocado": 1, "bell-pepper": 1, "zucchini": 1, "baguette": 1, "garlic": 10, "spring-onion": 6,
+             "cauliflower": 800, "eggplant": 1, "leek": 1}
 # Typical weight of one piece for ingredients counted in grams or ml ("Witte kool 1 Stuk", "Houdbare melk 6 stuks").
 PIECE_AMOUNT = {"cabbage": 1000, "lettuce": 400, "celery": 400, "frozen-mango": 300, "chicken-breast": 120, "milk": 1000,
                 "broccoli": 500, "kale": 400}
@@ -79,10 +80,44 @@ for r in csv.DictReader(open(SCR / "dirk_prices_filtered.csv", encoding="utf-8")
     products[("dirk", r["sku"])] = r
 mapping = list(csv.DictReader(open(SCR / "product-ingredient-map.csv", encoding="utf-8")))
 
+# --- Dirk names rarely include the pack size, so it is estimated from Jumbo (marked packQuantityEstimated) ---
+def strip_size(name):
+    n = MULTI.sub(" ", name.replace("\xa0", " ")); n = SIZE.sub(" ", n)
+    n = re.sub(r"\b(ca\.?|voordeelverpakking|voordeelpak)\b", " ", n.lower())
+    return " ".join(re.sub(r"[^a-z0-9àâäéèêëïîôöüûç&' ]", " ", n).split())
+
+jumbo_packs = collections.defaultdict(list)      # ingredient -> [(pack quantity, price cents, name without size)]
+for m in mapping:
+    if m["store"] != "jumbo": continue
+    p = products[("jumbo", m["sku"])]
+    q, why = to_ingredient_unit(m["ingredient_id"], p["name"], parse_size(p["name"]))
+    if not why: jumbo_packs[m["ingredient_id"]].append((q, round(float(p["price"]) * 100), strip_size(p["name"])))
+
+def estimate_pack(iid, name, cents):
+    """(pack quantity, how) for a Dirk product without a size, or (None, reason)."""
+    packs = jumbo_packs.get(iid)
+    if not packs: return None, "no pack size, and no Jumbo product to estimate it from"
+    if re.search(r"\blos\b", name.lower()) and ING[iid]["unit"] in ("g", "pcs"):     # loose produce is priced per kg
+        g = 1000; q = g if ING[iid]["unit"] == "g" else max(1, round(g / (ING[iid]["gramsPerPiece"] or 100)))
+        return q, "loose, priced per kg"
+    key = strip_size(name)
+    same = [p for p in packs if p[2] == key or (len(key) > 6 and (p[2].startswith(key) or key.startswith(p[2])))]
+    pool, how = (same, "same product at Jumbo") if same else (packs, "typical Jumbo pack size")
+    if not same:                                   # sizes Jumbo actually sells for this ingredient, weighted to the usual one
+        unit_prices = sorted(c / q for q, c, _ in packs); med = unit_prices[len(unit_prices) // 2]
+        best = min({q for q, _, _ in packs}, key=lambda q: abs(math.log(cents / (med * q))))
+        return best, how
+    return min(pool, key=lambda p: abs(math.log(cents / p[1])))[0], how
+
 offers, skipped = [], []
 for m in mapping:
     p = products[(m["store"], m["sku"])]; iid = m["ingredient_id"]
-    q, why = to_ingredient_unit(iid, p["name"], parse_size(p["name"]))
+    size = parse_size(p["name"]); estimated = None
+    q, why = to_ingredient_unit(iid, p["name"], size)
+    if why and m["store"] == "dirk" and size is None:
+        q, how = estimate_pack(iid, p["name"], round(float(p["price"]) * 100))
+        if q: why, estimated = None, how
+        else: why = how
     if why: skipped.append((m["store"], m["sku"], p["name"], iid, why)); continue
     cents = round(float(p["price"]) * 100)
     up, uu = unit_price(ING[iid]["unit"], q, cents)
@@ -90,7 +125,8 @@ for m in mapping:
                    "packQuantity": q, "priceCents": cents, "regularPriceCents": None, "unitPriceCents": up, "unitPriceUnit": uu,
                    "isOffer": False, "offerText": None, "validFrom": None, "validTo": None,
                    "sourceUrl": p["url"], "collectedOn": p["scraped_at"][:10], "example": False,
-                   "sku": p["sku"], "gtin": p.get("gtin") or None, "variantId": None})
+                   "sku": p["sku"], "gtin": p.get("gtin") or None, "variantId": None,
+                   "packQuantityEstimated": estimated is not None, "packQuantityNote": estimated})
 
 # --- drop unit-price outliers (usually a size read wrongly from the name) ---
 by = collections.defaultdict(list)

@@ -181,6 +181,16 @@ jumbo,302290POT,Jumbo Wortelen 180 g,0.69,carrot
 jumbo,302283POT,Jumbo Wortelen 340 g,0.85,carrot
 jumbo,622763ZK,Jumbo Wortelen 500 g,1.29,carrot
 jumbo,656960POT,Jumbo Wortelen 680 g,1.15,carrot
+dirk,58195,1 de Beste Bloemkoolroosjes,2.39,cauliflower
+dirk,4430,Bloemkool,1.65,cauliflower
+dirk,979,Bonduelle Bloemkoolroosjes,2.19,cauliflower
+jumbo,190963STK,Jumbo Biologische Bloemkool 1 Stuk,2.99,cauliflower
+jumbo,302249STK,Jumbo Bloemkool,1.79,cauliflower
+jumbo,685906ZK,Jumbo Bloemkool Roosjes 450 g,1.59,cauliflower
+jumbo,688102ZK,Jumbo Bloemkool Roosjes Voordeelverpakking 750 g,1.74,cauliflower
+jumbo,347122STK,Jumbo Kleine Bloemkool 2 Personen,1.65,cauliflower
+jumbo,510555ZK,Jumbo Roosjes Bloemkool 200 g,2.19,cauliflower
+jumbo,212157STK,Jumbo Roosjesbloemkool 400 g,2.59,cauliflower
 dirk,4435,Bleekselderij,1.29,celery
 jumbo,448471STK,Jumbo Biologische Bleekselderij 1 Stuk,1.99,celery
 jumbo,736508ZK,Jumbo Snack Wortel & Bleekselderij 200 g,1.85,celery
@@ -387,6 +397,10 @@ jumbo,220714PAK,Jumbo Original Mie Nestjes 500 g,1.18,egg-noodles
 jumbo,220713PAK,Jumbo Roerbak Mie 300 g,1.49,egg-noodles
 jumbo,207385DS,Jumbo Volkoren Mie Nestjes 450 g,1.49,egg-noodles
 jumbo,497541STK,Soubry Chinese Eiermie Eiernudeln 250 g,0.85,egg-noodles
+dirk,4465,Aubergine,0.75,eggplant
+jumbo,302246STK,Jumbo Aubergine,0.99,eggplant
+jumbo,191012STK,Jumbo Biologisch Aubergine 1 Stuk,1.69,eggplant
+jumbo,582524ZK,Jumbo Lila Aubergine 300 g,2.99,eggplant
 dirk,75444,Bio+ Feta,2.55,feta
 dirk,86455,Melkan Zachte witte kaas 45+,1.09,feta
 dirk,56327,Salakis Feta classic,2.99,feta
@@ -624,12 +638,8 @@ jumbo,302252ZK,Jumbo Sperziebonen 500 g,2.19,green-beans
 jumbo,398279ZK,Jumbo Sperziebonen Biologisch 400 g,2.79,green-beans
 jumbo,780728ZK,Jumbo Sperziebonen Gebroken 450 g,1.19,green-beans
 jumbo,785878STK,Jumbo Sperziebonen Gebroken 750 g,1.44,green-beans
-dirk,5117,Koh Thai Curry pasta groen,3.35,green-curry-paste
 dirk,4546,Brandwijk Groene linzen,1.49,green-lentils
 jumbo,711089ZK,Jumbo Gedroogde Groene Linzen 500 g,1.99,green-lentils
-dirk,40992,Le phare du cap bon Harissa,0.99,harissa
-dirk,76077,Silvo Harissa kruiden,3.99,harissa
-jumbo,561865POT,SOUQ Milde Harissa,3.99,harissa
 jumbo,695490STK,Jumbo Haring Hollandse Nieuwe Zonder Staart met Uitjes 2 Stuks,3.19,herring
 dirk,49807,1 de Beste Honing vloeibaar,1.49,honey
 dirk,10742,Melvita Honing bloemen helder,4.09,honey
@@ -651,8 +661,6 @@ dirk,25712,Nissin Soba noodles teriyaki,1.45,instant-noodles
 dirk,42850,NongShim Noedels shin ramyun hot,1.79,instant-noodles
 jumbo,763058DS,Buldak Noedels Spicy Ramen Original 5 x 140 g,9.95,instant-noodles
 jumbo,753500ZK,Nissin Soba Teriyaki Gebakken Noedels 110 g,1.49,instant-noodles
-dirk,54251,Naturalmente Polenta,1.95,instant-polenta
-dirk,40969,Valle Del Sole Maismeel rood,1.79,instant-polenta
 dirk,82783,1 de Beste Pandan rijst,1.48,jasmine-rice
 dirk,42458,Alesie Pandan rijst,5.89,jasmine-rice
 dirk,82725,Lassie Pandanrijst,1.89,jasmine-rice
@@ -701,6 +709,12 @@ jumbo,194205STK,Honig Lasagne Half Volkoren 250 g,1.99,lasagne-sheets
 jumbo,760658PAK,Jumbo's Lasagne 500 g,2.49,lasagne-sheets
 jumbo,732279DS,Jumbo's Volkoren Lasagnebladen Biologisch 500 g,2.49,lasagne-sheets
 jumbo,492831DS,Rummo Lasagne All'Uovo N° 173 500 g,3.29,lasagne-sheets
+dirk,43383,1 de Beste Prei fijn,0.99,leek
+dirk,55927,Prei,0.55,leek
+jumbo,687490STK,Jumbo Biologisch Prei 1 Stuk,0.99,leek
+jumbo,621838ZK,Jumbo Fijngesneden Prei 200g,1.19,leek
+jumbo,329575ZK,Jumbo Gesneden Prei 400 g,2.09,leek
+jumbo,543359STK,Jumbo Prei,0.59,leek
 dirk,82672,1 de Beste Citroenen verpakt,1.49,lemon
 jumbo,764387STK,Jumbo Citroenen 500 g,1.65,lemon
 jumbo,608107ZK,Jumbo Vriesverse Citroen Schijfjes 500 g,2.99,lemon
@@ -921,6 +935,26 @@ jumbo,228635BAK,Jumbo Kastanje Champignons 400 g,2.49,mushroom
 jumbo,710748SC,Jumbo Kastanjechampignons 250 g,1.95,mushroom
 jumbo,304661BAK,Jumbo Middelgrote Champignons 400 g,1.65,mushroom
 jumbo,571476BAK,Jumbo Mini Champignons 175 g,2.09,mushroom
+dirk,3572,Huisman Zaanse mosterd grof gemalen,1.55,mustard
+dirk,241,Kühne Dijon mosterd extra pittig,1.39,mustard
+dirk,24306,Kühne Franse mosterd,1.32,mustard
+dirk,3097,Kühne Mosterd naturel,1.39,mustard
+dirk,68418,Maille Mosterd dijon ancienne,2.49,mustard
+dirk,9415,Maille Mosterd dijon originale,2.09,mustard
+dirk,97316,Marne Mosterd franse,1.65,mustard
+dirk,92301,Marne Mosterd groninger,1.65,mustard
+dirk,79152,SanMarco Mosterd frans,0.98,mustard
+jumbo,892823POT,Doesburgsche Mosterd 300 g,2.38,mustard
+jumbo,27165POT,Kühne Dijon Mosterd Extra Pittig 185 g,1.49,mustard
+jumbo,161983TUB,Kühne Franse Mosterd Mild 205 g,1.39,mustard
+jumbo,327758POT,Kühne Franse Mosterd Mild 255 g,1.49,mustard
+jumbo,175967STK,Kühne Franse Mosterd Mild 265 g,1.69,mustard
+jumbo,370454POT,Kühne Grove Mosterd 185 g,1.39,mustard
+jumbo,561312POT,Marne Limburgse Licht Pittige Mosterd 235 g,1.79,mustard
+jumbo,68625TUB,Marne Milde Mosterd Franse 200 g,1.79,mustard
+jumbo,569492FLS,Marne Milde Mosterd Franse 225 g,1.69,mustard
+jumbo,561315POT,Marne Pittige Mosterd Groninger 235 g,1.79,mustard
+jumbo,561314POT,Marne Scherpe Mosterd Dijon 235 g,1.95,mustard
 dirk,56158,Molina Havermout,0.73,oats
 dirk,30847,Quaker Havermout,2.45,oats
 dirk,7944,Quaker Havermout naturel,3.29,oats
@@ -1255,6 +1289,7 @@ jumbo,187096POT,Conimex Sambal Oelek 200 g,1.75,sambal
 jumbo,161812FLS,Go-Tan Sambal oelek 234g,2.19,sambal
 jumbo,195809STK,Jumbo Sambal Oelek 200 g,0.99,sambal
 jumbo,776260FLS,Jumbo Sambal Oelek 280 g,1.09,sambal
+jumbo,630488FLS,Jumbo Sesamolie 250ML,3.69,sesame-oil
 dirk,1665,Silvo Sesamzaad,2.53,sesame-seeds
 jumbo,734517FLS,Foreway Sesame Seeds White Roasted,2.99,sesame-seeds
 jumbo,143034POT,Verstegen Sesamzaad 44 g,2.79,sesame-seeds

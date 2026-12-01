@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Shopping list · Cooly" };
 export default function ShoppingListPage() {
   return (
     <main id="main" className="px-5 pt-8">
-      <h1 className="font-serif text-title">Shopping list</h1>
+      <h1 className="text-title font-bold">Shopping list</h1>
       <ShoppingListScreen />
     </main>
   );

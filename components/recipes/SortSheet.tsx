@@ -26,7 +26,7 @@ export function SortSheet({ trigger, open, onOpenChange, value, onChange }: Prop
         <legend className="sr-only">Sort by</legend>
         <p className="mb-2 text-secondary text-ink-muted">The three lists keep their order; this sorts the recipes inside each list.</p>
         {SORT_OPTIONS.map((o) => (
-          <label key={o.id} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-control px-1 py-2 hover:bg-sunken">
+          <label key={o.id} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-control px-1 py-2 hover:bg-accent-soft">
             <input
               type="radio"
               name="sort"

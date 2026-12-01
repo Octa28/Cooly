@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useState } from "react";
-import { Minus, Plus, X } from "@phosphor-icons/react";
+import { Minus, Plus, WarningCircle, X } from "@phosphor-icons/react";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { getIngredient, INGREDIENTS } from "@/lib/data";
 import { formatAmount, plural, spokenAmount } from "@/lib/format";
@@ -132,9 +132,9 @@ function FridgeRow({ ingredient, quantity, onChange }: { ingredient: Ingredient;
             onKeyDown={(e) => {
               if (e.key === "Enter") commit();
             }}
-            className="w-full min-w-0 bg-transparent text-right font-mono outline-none"
+            className="w-full min-w-0 bg-transparent text-right outline-none"
           />
-          <span aria-hidden="true" className="font-mono text-secondary text-ink-muted">
+          <span aria-hidden="true" className="text-secondary text-ink-muted">
             {ingredient.unit === "pcs" ? "×" : ingredient.unit}
           </span>
         </label>
@@ -145,13 +145,14 @@ function FridgeRow({ ingredient, quantity, onChange }: { ingredient: Ingredient;
           type="button"
           onClick={() => onChange(0)}
           aria-label={`Remove ${name}`}
-          className="grid size-11 shrink-0 place-items-center rounded-control text-ink-muted hover:bg-sunken hover:text-ink"
+          className="grid size-11 shrink-0 place-items-center rounded-control text-ink-muted hover:bg-accent-soft hover:text-ink"
         >
           <X size={20} aria-hidden="true" />
         </button>
       </div>
       {error && (
-        <p id={errorId} className="basis-full text-label text-many">
+        <p id={errorId} className="flex basis-full items-center gap-1 text-label">
+          <WarningCircle size={16} weight="fill" aria-hidden="true" className="shrink-0 text-many" />
           Type a number, like 200. You have {formatAmount(quantity, ingredient)} now.
         </p>
       )}

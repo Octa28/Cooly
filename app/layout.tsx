@@ -1,15 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Atkinson_Hyperlegible_Next, IBM_Plex_Mono, Young_Serif } from "next/font/google";
+import { Inter } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { A11yApplier } from "@/components/ui/A11yApplier";
 import { TabBar } from "@/components/ui/TabBar";
 import { A11Y_INLINE_SCRIPT } from "@/lib/a11y-shared";
 import "./globals.css";
 
-// Section 11.4: serif for titles, Atkinson for reading, Plex Mono for numbers.
-const youngSerif = Young_Serif({ weight: "400", subsets: ["latin"], variable: "--font-young-serif" });
-const atkinson = Atkinson_Hyperlegible_Next({ subsets: ["latin"], variable: "--font-atkinson" });
-const plexMono = IBM_Plex_Mono({ weight: ["400", "600"], subsets: ["latin"], variable: "--font-plex-mono" });
+// The palette's one typeface (decision D-27). Variable font, so every weight from 400 to 800 is available.
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   title: "Cooly",
@@ -28,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${youngSerif.variable} ${atkinson.variable} ${plexMono.variable} antialiased`}
+      className={`${inter.variable} antialiased`}
     >
       <head>
         {/* Applies Settings → Accessibility before the first paint, like next-themes does for the theme. */}

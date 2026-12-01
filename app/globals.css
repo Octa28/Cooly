@@ -4,39 +4,34 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Design tokens: the team's "Paletă Cyan" (#00A6D6 with white and black), mapped onto the
- * token names from CLAUDE.md section 11.3. Components use them through Tailwind classes
- * (bg-bg, text-ink-muted, border-border…), never raw hex.
- * Contrast is checked for every text pair (≥ 4.5:1) and control outline (≥ 3:1), in both themes.
- * Two changes from the palette, both for contrast: success and error are a shade darker in light
- * mode so they pass on cards, and "few" (amber) is added because the palette has no warning colour.
+ * Design tokens: the team's "Paletă Cyan" design system, used exactly as published
+ * (decision D-27). Components use them through Tailwind classes (bg-bg, text-ink-muted…), never raw hex.
+ * Where a palette colour is too light for text on a surface (cyan, orange, and success/error on
+ * surface-alt), it is used only for fills, marks and outlines, and the text next to it is ink.
  */
 :root {
-  --bg: #ffffff; /* palette: surface */
-  --surface: #f4f8fa; /* palette: surface-alt (cards, tab bar) */
-  --sunken: #e9eff2;
+  --bg: #ffffff; /* surface */
+  --surface: #f4f8fa; /* surface-alt: cards, panels, tab bar */
+  --sunken: #f4f8fa; /* surface-alt again: chips and fields on white */
   --ink: #0e1417;
   --ink-muted: #5b6770;
-  --line: #dce3e7; /* palette: border, decorative only */
-  --border: #5b6770; /* control outlines: the palette says to use ink-muted */
-  --accent: #007ba3; /* palette: brand-strong, for links, outlines, focus */
+  --line: #dce3e7; /* border: decorative separators */
+  --border: #5b6770; /* input and control outlines: the palette says ink-muted */
+  --accent: #007ba3; /* brand-strong: links, outlined buttons, focus, slider handles */
   --on-accent: #ffffff;
-  --accent-soft: #e6f6fb; /* palette: brand-tint; put ink text on it, not accent */
-  --brand: #00a6d6; /* fills only (primary buttons); 2.8:1 on white, so never text */
+  --accent-soft: #e6f6fb; /* brand-tint: selected items, with ink text */
+  --brand: #00a6d6; /* fills only: primary buttons */
   --on-brand: #0e1417;
-  --ok: #127a52;
-  --ok-soft: #e3f3ec;
-  --few: #8f5e00;
-  --few-soft: #fcf0d9;
-  --many: #c43232;
-  --many-soft: #fce9e9;
+  --ok: #15835a; /* success */
+  --few: #ff7a45; /* accent (orange): marks and bars only, never text */
+  --many: #d93b3b; /* error */
   color-scheme: light;
 }
 
 .dark {
   --bg: #0b0f12;
   --surface: #151b1f;
-  --sunken: #1d252a;
+  --sunken: #151b1f;
   --ink: #f2f5f7;
   --ink-muted: #9aa6ae;
   --line: #263037;
@@ -47,11 +42,8 @@
   --brand: #00a6d6;
   --on-brand: #0e1417;
   --ok: #3dd68c;
-  --ok-soft: #0f2a1f;
-  --few: #f0b95a;
-  --few-soft: #2c230f;
+  --few: #ff7a45;
   --many: #ff6b6b;
-  --many-soft: #2e1517;
   color-scheme: dark;
 }
 
@@ -76,29 +68,28 @@
   --color-brand: var(--brand);
   --color-on-brand: var(--on-brand);
   --color-ok: var(--ok);
-  --color-ok-soft: var(--ok-soft);
   --color-few: var(--few);
-  --color-few-soft: var(--few-soft);
   --color-many: var(--many);
-  --color-many-soft: var(--many-soft);
 
-  --font-serif: var(--font-young-serif), Georgia, serif;
-  --font-sans: var(--font-atkinson), system-ui, sans-serif;
-  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-  /* Section 11.5: 6 px controls, 10 px cards and sheets. */
+  /* Shape: 6 px controls, 10 px cards and sheets. */
   --radius-control: 6px;
   --radius-card: 10px;
 
-  /* Section 11.4 type scale, in rem so user zoom works (17 px body). */
-  --text-body: 1.0625rem;
+  /* The palette's type scale, in rem so user zoom and Settings → Text size work. */
+  --text-display: 2.5rem; /* 40 / 44, weight 800 */
+  --text-display--line-height: 1.1;
+  --text-title: 1.75rem; /* title-1: 28 / 34, weight 700 */
+  --text-title--line-height: 1.214;
+  --text-title-2: 1.375rem; /* title-2: 22 / 28, weight 600 */
+  --text-title-2--line-height: 1.273;
+  --text-body: 1rem; /* body: 16 / 24 */
   --text-body--line-height: 1.5;
-  --text-secondary: 0.9375rem;
-  --text-label: 0.8125rem;
-  --text-title: 1.75rem;
-  --text-title--line-height: 1.2;
-  --text-recipe: 1.875rem;
-  --text-recipe--line-height: 1.15;
+  --text-secondary: 0.875rem; /* body-sm: 14 / 20 */
+  --text-secondary--line-height: 1.429;
+  --text-label: 0.8125rem; /* label: 13 / 16, weight 600 */
+  --text-label--line-height: 1.231;
 }
 
 body {
@@ -107,6 +98,7 @@ body {
   font-family: var(--font-sans);
   font-size: var(--text-body);
   line-height: 1.5;
+  font-feature-settings: "tnum"; /* tabular figures, so prices line up */
 }
 
 /* Section 12.1: 2 px accent outline, 2 px offset, on everything focusable.
@@ -257,15 +249,15 @@ body {
   }
 }
 
-/* Settings → Text size: scales every rem in the app (17 / 20 / 24 / 28 px body). */
+/* Settings → Text size: scales every rem in the app (16 / 20 / 24 / 28 px body). */
 html[data-text-size="2"] {
-  font-size: 117.65%;
+  font-size: 125%;
 }
 html[data-text-size="3"] {
-  font-size: 141.18%;
+  font-size: 150%;
 }
 html[data-text-size="4"] {
-  font-size: 164.71%;
+  font-size: 175%;
 }
 
 /* Settings → Always underline links. */

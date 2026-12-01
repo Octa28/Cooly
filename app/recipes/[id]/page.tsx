@@ -37,9 +37,9 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
 
   return (
     <>
-      <h1 className="mt-2 font-serif text-recipe">{recipe.title}</h1>
+      <h1 className="mt-2 text-title font-bold">{recipe.title}</h1>
       <p className="mt-2 text-ink-muted">
-        <span className="font-mono">{recipe.minutes} min</span> · {recipe.servings} servings · {recipe.cuisine}
+        <span>{recipe.minutes} min</span> · {recipe.servings} servings · {recipe.cuisine}
       </p>
       <p className="mt-3">{recipe.summary}</p>
 
@@ -52,7 +52,7 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
         <ol className="mt-3 flex flex-col gap-4">
           {recipe.steps.map((step, i) => (
             <li key={i} className="grid grid-cols-[2rem_1fr] gap-3">
-              <span aria-hidden="true" className="font-mono font-semibold text-ink-muted">
+              <span aria-hidden="true" className="font-semibold text-ink-muted">
                 {i + 1}.
               </span>
               <span>{step}</span>

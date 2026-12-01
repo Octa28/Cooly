@@ -49,7 +49,7 @@ export function ShoppingListScreen() {
   return (
     <>
       <p className="mt-1 text-ink-muted">
-        {plural(left.length, "item", "items")} left · <span className="font-mono">{formatEUR(left.reduce((n, i) => n + lineCost(i), 0))}</span>
+        {plural(left.length, "item", "items")} left · <span>{formatEUR(left.reduce((n, i) => n + lineCost(i), 0))}</span>
       </p>
 
       <div className="mt-6 rounded-card border border-line bg-surface px-4 py-2">
@@ -74,11 +74,11 @@ export function ShoppingListScreen() {
                         <input type="checkbox" checked={item.checked} onChange={() => toggle(item)} className="size-6 shrink-0 accent-accent" />
                         <span className={`flex-1 ${item.checked ? "text-ink-muted line-through" : ""}`}>
                           {ingredient.name}
-                          <span className="block font-mono text-label text-ink-muted">
+                          <span className="block text-label text-ink-muted">
                             {item.packs} × {pack}
                           </span>
                         </span>
-                        <span className={`font-mono tabular-nums ${item.checked ? "text-ink-muted line-through" : ""}`}>
+                        <span className={`tabular-nums ${item.checked ? "text-ink-muted line-through" : ""}`}>
                           {formatEUR(lineCost(item))}
                         </span>
                       </label>
@@ -88,14 +88,14 @@ export function ShoppingListScreen() {
               </ul>
               <p className="flex justify-between border-t border-line py-2 text-secondary">
                 <span>{s.name} total</span>
-                <span className="font-mono tabular-nums">{formatEUR(storeTotal)}</span>
+                <span className="tabular-nums">{formatEUR(storeTotal)}</span>
               </p>
             </section>
           );
         })}
         <p className="flex justify-between border-t-2 border-border py-3 text-lg font-bold">
           <span>Total</span>
-          <span className="font-mono tabular-nums">{formatEUR(total)}</span>
+          <span className="tabular-nums">{formatEUR(total)}</span>
         </p>
       </div>
 

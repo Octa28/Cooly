@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { WarningCircle } from "@phosphor-icons/react";
 import { formatEUR, parseEuroInput } from "@/lib/format";
 import type { PriceRange as Range } from "@/lib/recommender/ranking";
 
@@ -73,7 +74,7 @@ export function PriceRange({ limitCents, mostExpensiveCents, value, onCommit, ex
         <h2 id={`${id}-title`} className="font-semibold">
           Cost to finish
         </h2>
-        <p className="font-mono font-semibold">
+        <p className="font-semibold">
           {formatEUR(lo)} – {formatEUR(hi)}
           {shown.maxCents === null && <span className="sr-only"> (no upper limit)</span>}
         </p>
@@ -162,7 +163,7 @@ function EuroField({ label, cents, onCommit }: { label: string; cents: number; o
         {label}
       </label>
       <div className="mt-1 flex min-h-12 items-center rounded-control border-2 border-border bg-surface px-3 focus-within:border-accent">
-        <span aria-hidden="true" className="font-mono text-ink-muted">
+        <span aria-hidden="true" className="text-ink-muted">
           €
         </span>
         <input
@@ -183,11 +184,12 @@ function EuroField({ label, cents, onCommit }: { label: string; cents: number; o
           onKeyDown={(e) => {
             if (e.key === "Enter") commit();
           }}
-          className="min-w-0 flex-1 bg-transparent pl-1 font-mono outline-none"
+          className="min-w-0 flex-1 bg-transparent pl-1 outline-none"
         />
       </div>
       {error && (
-        <p id={`${id}-error`} className="mt-1 text-label text-many">
+        <p id={`${id}-error`} className="mt-1 flex items-center gap-1 text-label">
+          <WarningCircle size={16} weight="fill" aria-hidden="true" className="shrink-0 text-many" />
           Type an amount like 2.50
         </p>
       )}

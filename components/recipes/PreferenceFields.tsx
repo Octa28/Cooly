@@ -6,7 +6,7 @@ import { ALLERGENS, DIETS, EQUIPMENT } from "@/lib/user-state";
 
 const toggle = <T,>(list: readonly T[], item: T) => (list.includes(item) ? list.filter((x) => x !== item) : [...list, item]);
 
-const row = "flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-1 hover:bg-sunken";
+const row = "flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-1 hover:bg-accent-soft";
 const box = "size-6 shrink-0 accent-accent";
 const legend = "mb-1 text-lg font-bold";
 

@@ -26,7 +26,15 @@ export function StatusMark({ status, size = 16, decorative = false }: { status: 
       {...(decorative ? { "aria-hidden": true } : { role: "img", "aria-label": LABEL[status] })}
       className={`shrink-0 ${COLOUR[status]}`}
     >
-      <circle cx="8" cy="8" r="6.5" fill={status === "ready" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" />
+      {/* The orange "few" colour is too light to outline the mark on its own, so its ring uses the control-border colour. */}
+      <circle
+        cx="8"
+        cy="8"
+        r="6.5"
+        fill={status === "ready" ? "currentColor" : "none"}
+        stroke={status === "few" ? "var(--border)" : "currentColor"}
+        strokeWidth="2"
+      />
       {status === "few" && <path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor" />}
     </svg>
   );

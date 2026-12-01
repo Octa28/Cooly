@@ -210,7 +210,7 @@ export function RecipesScreen() {
       {/* Scrolls away with a fade and slight shrink, Apple-style (hero-fx in globals.css, decision D-23). */}
       <header className={`hero-fx transition-[padding] duration-200 ease-out ${committed ? "pt-6" : "pt-[10vh]"}`}>
         <p className="text-label font-semibold tracking-[0.2em] text-accent uppercase">Cooly</p>
-        <h1 className={`mt-2 font-serif ${committed ? "text-title" : "text-[2.75rem] leading-[1.05]"}`}>What are we cooking?</h1>
+        <h1 className={`mt-2 ${committed ? "text-title font-bold" : "text-display font-extrabold tracking-tight"}`}>What are we cooking?</h1>
         {!committed && (
           <p className="mt-3 max-w-[30ch] text-ink-muted">
             Tell us what&apos;s in your fridge. We&apos;ll show what you can cook now and what the rest costs.
@@ -255,7 +255,7 @@ export function RecipesScreen() {
               <button type="button" className={toolbarButton}>
                 <List size={20} aria-hidden="true" className="shrink-0" />
                 Filters
-                {filterCount > 0 && <span className="font-mono text-accent">· {filterCount}</span>}
+                {filterCount > 0 && <span className="text-accent">· {filterCount}</span>}
               </button>
             }
             open={filtersOpen}
@@ -311,7 +311,7 @@ export function RecipesScreen() {
                 />
               ) : !hasItems ? (
                 <section aria-labelledby="popular-title">
-                  <h2 id="popular-title" className="scroll-fx font-serif text-2xl">
+                  <h2 id="popular-title" className="scroll-fx text-title-2 font-bold">
                     {sort === "recommended" ? "Popular recipes" : "All recipes"}
                   </h2>
                   <p className="mt-1 text-secondary text-ink-muted">Add what you have, and these turn into recipes you can cook now.</p>
@@ -319,7 +319,7 @@ export function RecipesScreen() {
                 </section>
               ) : (
                 <>
-                  <p className="scroll-fx font-serif text-xl">{summary(result.counts, range)}</p>
+                  <p className="scroll-fx text-title-2 font-semibold">{summary(result.counts, range)}</p>
                   {STATUS_ORDER.map((status) => {
                     const list = result.items.filter((r) => r.match.status === status);
                     // A list whose recipes are all on later pages appears once "Show more" reaches it.
@@ -329,7 +329,7 @@ export function RecipesScreen() {
                         <h2 id={`list-${status}`} className="scroll-fx flex items-center gap-2 text-lg font-bold">
                           <StatusMark status={status} size={18} decorative />
                           {STATUS_LABEL[status]}{" "}
-                          <span className="font-mono font-normal text-ink-muted">({result.counts[status]})</span>
+                          <span className="font-normal text-ink-muted">({result.counts[status]})</span>
                         </h2>
                         {list.length === 0 ? (
                           <p className="mt-2 text-secondary text-ink-muted">None right now.</p>
@@ -400,10 +400,10 @@ function Skeleton() {
     <ul aria-hidden="true" className="flex flex-col gap-3">
       {[0, 1, 2].map((i) => (
         <li key={i} className="rounded-card border border-line bg-surface p-4">
-          <div className="h-4 w-24 rounded bg-sunken" />
-          <div className="mt-3 h-6 w-3/4 rounded bg-sunken" />
-          <div className="mt-2 h-4 w-1/2 rounded bg-sunken" />
-          <div className="mt-4 h-11 w-36 rounded-control bg-sunken" />
+          <div className="h-4 w-24 rounded bg-line" />
+          <div className="mt-3 h-6 w-3/4 rounded bg-line" />
+          <div className="mt-2 h-4 w-1/2 rounded bg-line" />
+          <div className="mt-4 h-11 w-36 rounded-control bg-line" />
         </li>
       ))}
     </ul>

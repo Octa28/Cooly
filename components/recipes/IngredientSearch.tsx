@@ -163,7 +163,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       onClick={() => choose(index)}
       onPointerMove={() => setActive(index)}
       className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-3 ${
-        index === active ? "bg-sunken outline-2 -outline-offset-2 outline-ink" : ""
+        index === active ? "bg-accent-soft outline-2 -outline-offset-2 outline-ink" : ""
       }`}
     >
       {o.kind === "ingredient" ? (
@@ -186,7 +186,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
           <span>
             <Highlight text={o.title} query={query} />
           </span>
-          <span className="ml-auto font-mono text-secondary text-ink-muted">{o.minutes} min</span>
+          <span className="ml-auto text-secondary text-ink-muted">{o.minutes} min</span>
         </>
       )}
     </li>
@@ -215,7 +215,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
               <li key={i.id} className="flex min-h-11 items-center rounded-full bg-sunken pl-3">
                 <span>
                   {i.name}{" "}
-                  <span className="font-mono text-secondary text-ink-muted">
+                  <span className="text-secondary text-ink-muted">
                     {i.unit === "pcs" ? `×${fridge[i.id]}` : formatAmount(fridge[i.id], i)}
                   </span>
                 </span>

@@ -46,24 +46,24 @@ export function RecipeCard({ recipe, match, completion }: Props) {
   return (
     <article aria-labelledby={titleId} className="rounded-card border border-line bg-surface p-4">
       {match && (
-        <p className={`mb-1 flex items-center gap-2 text-secondary font-semibold ${STATUS_TEXT_CLASS[match.status]}`}>
+        <p className="mb-1 flex items-center gap-2 text-secondary font-semibold">
           <StatusMark status={match.status} />
           {match.missingCount === 0 ? "Ready to cook" : `Missing ${match.missingCount}`}
         </p>
       )}
-      <h3 id={titleId} className="font-serif text-xl leading-snug">
+      <h3 id={titleId} className="text-title-2 font-semibold">
         {recipe.title}
       </h3>
       <p className="mt-1 text-secondary text-ink-muted">
         {match ? `You have ${match.haveCount} of ${match.items.length}` : recipe.summary}
         {" · "}
-        <span className="font-mono whitespace-nowrap">{recipe.minutes} min</span>
+        <span className="whitespace-nowrap">{recipe.minutes} min</span>
         {diet && ` · ${diet}`}
       </p>
 
       {match && (
-        // Thin coverage bar: how much of the recipe is already in the fridge.
-        <div aria-hidden="true" className="mt-3 h-1 overflow-hidden rounded-full bg-sunken">
+        // Thin coverage bar: how much of the recipe is already in the fridge. Status colour as a fill only; the text above says it in words.
+        <div aria-hidden="true" className="mt-3 h-1 overflow-hidden rounded-full bg-line">
           <div
             className={`h-full bg-current transition-[width] duration-200 ease-out ${STATUS_TEXT_CLASS[match.status]}`}
             style={{ width: `${(match.haveCount / Math.max(1, match.items.length)) * 100}%` }}
@@ -71,7 +71,7 @@ export function RecipeCard({ recipe, match, completion }: Props) {
         </div>
       )}
       {match && match.missingCount > 0 && <p className="mt-2 text-secondary">Need: {missingText(match)}</p>}
-      {needsShopping && <p className="mt-1 font-mono text-secondary">{costText(completion, !match)}</p>}
+      {needsShopping && <p className="mt-1 text-secondary">{costText(completion, !match)}</p>}
 
       <Link
         href={`/recipes/${recipe.id}`}

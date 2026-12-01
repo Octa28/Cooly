@@ -32,8 +32,8 @@ export function Sheet({ trigger, open, onOpenChange, title, description, childre
           {...(description ? {} : { "aria-describedby": undefined })}
         >
           <div className="flex items-center justify-between gap-4 border-b border-line py-2 pr-2 pl-5">
-            <Dialog.Title className="font-serif text-xl">{title}</Dialog.Title>
-            <Dialog.Close className="grid size-11 place-items-center rounded-control text-ink-muted hover:bg-sunken hover:text-ink">
+            <Dialog.Title className="text-title-2 font-semibold">{title}</Dialog.Title>
+            <Dialog.Close className="grid size-11 place-items-center rounded-control text-ink-muted hover:bg-accent-soft hover:text-ink">
               <X size={22} aria-hidden="true" />
               <span className="sr-only">Close</span>
             </Dialog.Close>

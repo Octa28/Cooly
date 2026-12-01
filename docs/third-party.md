@@ -13,9 +13,7 @@ Format: CLAUDE.md section 14.3.
 | Vitest | library | Unit tests for `lib/` | MIT | https://vitest.dev | 2026-11-25 |
 | ESLint + `eslint-config-next` | library | Linting | MIT | https://eslint.org | 2026-11-25 |
 | eslint-plugin-jsx-a11y | library | Accessibility lint rules | MIT | https://github.com/jsx-eslint/eslint-plugin-jsx-a11y | 2026-11-25 |
-| Young Serif | font | Screen titles, recipe names | SIL OFL 1.1 | https://fonts.google.com/specimen/Young+Serif | 2026-11-25 |
-| Atkinson Hyperlegible Next | font | Body text | SIL OFL 1.1 | https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next | 2026-11-25 |
-| IBM Plex Mono | font | Numbers, amounts, minutes | SIL OFL 1.1 | https://fonts.google.com/specimen/IBM+Plex+Mono | 2026-11-25 |
+| Inter | font | All text (from the team's "Paletă Cyan" design system) | SIL OFL 1.1 | https://fonts.google.com/specimen/Inter | 2026-12-01 |
 | Recipes and ingredients in `data/` | dataset | Example recipes | Written for this project (not checked by the team yet) | — | 2026-11-25 |
 | Radix UI Dialog (`@radix-ui/react-dialog`) | library | Accessible bottom sheets (focus trap, Esc, focus return) | MIT | https://www.radix-ui.com/primitives/docs/components/dialog | 2026-11-25 |
 | Example offers in `data/offers.json` | dataset | Placeholder Albert Heijn / Jumbo prices | Invented for this project, not real prices | — | 2026-11-25 |

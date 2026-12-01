@@ -2,7 +2,7 @@
 
 /** Settings → Accessibility. Applied as classes on <html>, so every screen follows them. */
 export interface A11ySettings {
-  /** 1–4: body text 17 / 20 / 24 / 28 px (CLAUDE.md 11.4). */
+  /** 1–4: body text 16 / 20 / 24 / 28 px. */
   textSize: 1 | 2 | 3 | 4;
   motion: "system" | "reduce" | "allow";
   highContrast: boolean;

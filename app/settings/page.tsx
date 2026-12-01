@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Settings · Cooly" };
 export default function SettingsPage() {
   return (
     <main id="main" className="px-5 pt-8">
-      <h1 className="font-serif text-title">Settings</h1>
+      <h1 className="text-title font-bold">Settings</h1>
       <SettingsScreen />
     </main>
   );

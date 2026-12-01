@@ -156,3 +156,16 @@ Append-only. Format: CLAUDE.md section 14.1.
   - Fading cards could hide a focused link at the top edge; `.scroll-fx:focus-within` turns the effect off for the element in use.
 - **Requirements:** FR-10, FR-14, NFR-07, NFR-08
 - **Commit / PR:** see `git log` on feature/search-home
+
+### 2026-12-01 16:57 · feature/search-home
+- **Tool:** Claude Code (Claude Opus 5.5)
+- **Type:** UI scaffolding
+- **Core prompt for slides:** no
+- **Prompt (verbatim):**
+  > disregard claude.md for now. use only this font from here and also color pallete
+  > https://claude.ai/artifact/DcJgXZz7QQ2jvEQXiVMJoT#readme
+- **AI output:** Inter replaces Young Serif, Atkinson Hyperlegible and IBM Plex Mono (`app/layout.tsx`); the palette's type scale and exact colours in `app/globals.css`; serif and mono classes swapped for Inter weights and tabular figures across all screens; status text in ink with coloured marks and bars; error messages in ink with a red icon; text-size settings now 16/20/24/28 px. Decision D-27.
+- **Human in the loop:** Octavian set CLAUDE.md's design rules aside and chose the palette's font and colours. The AI kept the WCAG contrast minimums and the AI log, and said so. Pending PR review.
+- **AI issues found:** Used exactly, the palette's success and error colours (4.44:1 and 4.24:1) and its orange (2.4:1) are too light for text on its own card colour. They were moved to marks and bars, with ink text next to them. The orange "few" ring got a darker outline so the mark stays visible.
+- **Requirements:** NFR-01, NFR-05
+- **Commit / PR:** see `git log` on feature/search-home

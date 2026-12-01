@@ -12,7 +12,7 @@ import { ALL_STORES, constraintsStore, staplesStore } from "@/lib/user-state";
 const BASIC_CANDIDATES = ["salt", "pepper", "oil", "garlic", "soy-sauce", "curry-powder"];
 
 const TEXT_SIZES: { id: A11ySettings["textSize"]; label: string }[] = [
-  { id: 1, label: "Standard (17 px)" },
+  { id: 1, label: "Standard (16 px)" },
   { id: 2, label: "Large (20 px)" },
   { id: 3, label: "Larger (24 px)" },
   { id: 4, label: "Largest (28 px)" },
@@ -30,9 +30,9 @@ const THEMES = [
   { id: "system", label: "Same as my phone" },
 ];
 
-const row = "flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-1 hover:bg-sunken";
+const row = "flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-1 hover:bg-accent-soft";
 const box = "size-6 shrink-0 accent-accent";
-const sectionTitle = "font-serif text-2xl";
+const sectionTitle = "text-title-2 font-bold";
 const legend = "mb-1 text-lg font-bold";
 
 // next-themes only knows the theme in the browser; this is false during server rendering.
@@ -198,7 +198,7 @@ export function SettingsScreen() {
           <Dialog.Portal>
             <Dialog.Overlay className="fixed inset-0 z-40 bg-black/40" />
             <Dialog.Content className="fixed inset-x-5 top-1/3 z-50 mx-auto max-w-md rounded-card bg-bg p-5 shadow-[0_8px_32px_rgb(0_0_0/0.18)]">
-              <Dialog.Title className="font-serif text-xl">Reset all your data?</Dialog.Title>
+              <Dialog.Title className="text-title-2 font-semibold">Reset all your data?</Dialog.Title>
               <Dialog.Description className="mt-2">
                 This empties your fridge and shopping list and clears your food preferences and settings. It can&apos;t be
                 undone.

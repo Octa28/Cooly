@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { StatusMark, STATUS_TEXT_CLASS } from "@/components/ui/StatusMark";
+import { StatusMark } from "@/components/ui/StatusMark";
 import { getIngredient, INGREDIENTS_BY_ID, OFFERS, PRICES_ARE_EXAMPLES, storeName, STORES } from "@/lib/data";
 import { formatAmount, formatEUR, plural, spokenAmount } from "@/lib/format";
 import { visibleIngredients } from "@/lib/recommender/filters";
@@ -43,7 +43,7 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
           {ingredient.name}
           {note && <span className="text-secondary text-ink-muted"> {note}</span>}
         </span>
-        <span className="text-right font-mono text-secondary">
+        <span className="text-right text-secondary">
           <span aria-label={spokenAmount(amount, ingredient)}>
             {ingredient.unit === "pcs" ? `×${amount}` : formatAmount(amount, ingredient)}
           </span>
@@ -55,7 +55,7 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
 
   return (
     <>
-      <p className={`mt-6 flex items-center gap-2 font-semibold ${STATUS_TEXT_CLASS[match.status]}`}>
+      <p className="mt-6 flex items-center gap-2 font-semibold">
         <StatusMark status={match.status} />
         {match.missingCount === 0 ? "Ready to cook" : `Missing ${match.missingCount}`}
         <span className="font-normal text-ink-muted">
@@ -68,7 +68,7 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
           <h2 id="need-title" className="text-lg font-bold">
             You need
           </h2>
-          <p className="font-mono">
+          <p>
             {formatEUR(completion.cents)} {completion.storeId ? `at ${storeName(completion.storeId)}` : "across shops"}
           </p>
           {PRICES_ARE_EXAMPLES && <p className="text-secondary text-ink-muted">Example prices, not checked in a store yet.</p>}

@@ -74,7 +74,7 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
 
 ### FR-09 Start page
 - **User story:** As a student opening the app, I want to see only what I need to start a search, so that I'm not overwhelmed.
-- **System requirements:** `/recipes` shall first show only the brand, "What are we cooking?", the price range, the ingredient search, Filters and Sort. Results shall appear below after the first committed search.
+- **System requirements:** `/recipes` shall first show only the brand, "What are we cooking?", the price range, the ingredient search, Filters and Sort. Results shall appear below after the first committed search. When ingredients, a price range, filters or a sort are already saved, the tab shall open directly on the results, never showing the start screen first (D-31).
 - **MoSCoW:** Must
 - **Status:** done
 

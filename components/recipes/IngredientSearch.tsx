@@ -1,7 +1,6 @@
 "use client";
 
 import { useId, useMemo, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
 import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
 import { INGREDIENTS, RECIPES } from "@/lib/data";
 import { field } from "@/components/ui/styles";
@@ -11,9 +10,7 @@ import type { Fridge, Ingredient } from "@/lib/types";
 const USAGE = new Map<string, number>();
 for (const r of RECIPES) for (const item of r.ingredients) USAGE.set(item.id, (USAGE.get(item.id) ?? 0) + 1);
 
-type Option =
-  | { kind: "ingredient"; ingredient: Ingredient; alias: string | null }
-  | { kind: "recipe"; id: string; title: string; minutes: number };
+type Option = { ingredient: Ingredient; alias: string | null };
 
 function score(ingredient: Ingredient, q: string): { score: number; alias: string | null } {
   let best = { score: 0, alias: null as string | null };
@@ -26,7 +23,7 @@ function score(ingredient: Ingredient, q: string): { score: number; alias: strin
   return best;
 }
 
-/** Matching ingredients (up to 6) and recipes (up to 3) for what's been typed; nothing for an empty field. */
+/** Matching ingredients (up to 6) for what's been typed; nothing for an empty field. Recipes aren't suggested here. */
 function buildOptions(query: string, fridge: Fridge): Option[] {
   const q = normalise(query);
   if (!q) return [];
@@ -40,11 +37,8 @@ function buildOptions(query: string, fridge: Fridge): Option[] {
         a.ingredient.name.localeCompare(b.ingredient.name),
     )
     .slice(0, 6)
-    .map(({ ingredient, alias }) => ({ kind: "ingredient" as const, ingredient, alias }));
-  const recipes = RECIPES.filter((r) => normalise(r.title).includes(q))
-    .slice(0, 3)
-    .map((r) => ({ kind: "recipe" as const, id: r.id, title: r.title, minutes: r.minutes }));
-  return [...ingredients, ...recipes];
+    .map(({ ingredient, alias }) => ({ ingredient, alias }));
+  return ingredients;
 }
 
 function Highlight({ text, query }: { text: string; query: string }) {
@@ -71,7 +65,6 @@ interface Props {
 
 /** Search field that adds ingredients as chips. ARIA 1.2 combobox with a listbox popup. */
 export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }: Props) {
-  const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const listId = useId();
   const [query, setQuery] = useState("");
@@ -80,8 +73,6 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
 
   const options = useMemo(() => buildOptions(query, fridge), [query, fridge]);
   const items = Object.keys(fridge).map((id) => INGREDIENTS.find((i) => i.id === id)!);
-  const ingredientOptions = options.filter((o) => o.kind === "ingredient");
-  const recipeOptions = options.filter((o) => o.kind === "recipe");
   // Suggestions only while something is typed.
   const showList = open && query.trim() !== "";
 
@@ -95,16 +86,11 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
   function choose(index: number) {
     const option = options[index];
     if (!option) return;
-    if (option.kind === "ingredient") {
-      onAdd(option.ingredient);
-      setQuery("");
-      setActive(-1);
-      setOpen(false); // the list closes; it opens again as soon as the next ingredient is typed
-      inputRef.current?.focus();
-    } else {
-      setOpen(false);
-      router.push(`/recipes/${option.id}`);
-    }
+    onAdd(option.ingredient);
+    setQuery("");
+    setActive(-1);
+    setOpen(false); // the list closes; it opens again as soon as the next ingredient is typed
+    inputRef.current?.focus();
   }
 
   function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
@@ -130,7 +116,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
       case ",":
         if (query.trim()) {
           e.preventDefault();
-          if (options[active]?.kind === "ingredient") choose(active);
+          if (options[active]) choose(active);
         }
         break;
       case "Escape":
@@ -147,7 +133,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
     // Options are never focused: the keyboard stays in the combobox input (onKeyDown), as the ARIA pattern asks.
     // eslint-disable-next-line jsx-a11y/click-events-have-key-events
     <li
-      key={o.kind === "ingredient" ? o.ingredient.id : `r-${o.id}`}
+      key={o.ingredient.id}
       id={`${listId}-${index}`}
       role="option"
       aria-selected={index === active}
@@ -159,29 +145,18 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         index === active ? "bg-accent-soft ring-1 ring-accent ring-inset" : ""
       }`}
     >
-      {o.kind === "ingredient" ? (
-        <>
-          <span>
-            <Highlight text={o.ingredient.name} query={query} />
-            {o.alias && (
-              <span className="text-ink-muted">
-                {" "}
-                (<Highlight text={o.alias} query={query} />)
-              </span>
-            )}
+      <span>
+        <Highlight text={o.ingredient.name} query={query} />
+        {o.alias && (
+          <span className="text-ink-muted">
+            {" "}
+            (<Highlight text={o.alias} query={query} />)
           </span>
-          <span className="ml-auto text-secondary text-ink-muted">
-            in {plural(USAGE.get(o.ingredient.id) ?? 0, "recipe", "recipes")}
-          </span>
-        </>
-      ) : (
-        <>
-          <span>
-            <Highlight text={o.title} query={query} />
-          </span>
-          <span className="ml-auto text-secondary text-ink-muted">{o.minutes} min</span>
-        </>
-      )}
+        )}
+      </span>
+      <span className="ml-auto text-secondary text-ink-muted">
+        in {plural(USAGE.get(o.ingredient.id) ?? 0, "recipe", "recipes")}
+      </span>
     </li>
   );
 
@@ -284,24 +259,16 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit }:
         hidden={!showList}
         className="absolute inset-x-0 top-[3.5rem] z-20 max-h-[min(60vh,420px)] overflow-y-auto rounded-card border border-line bg-raised p-1.5 shadow-[0_12px_32px_rgb(14_20_23/0.14)]"
       >
-        {ingredientOptions.length > 0 && (
+        {options.length > 0 && (
           <ul role="group" aria-label="Ingredients">
             <li role="presentation" className="px-3 pt-2 pb-1 text-label font-semibold text-ink-muted">
               Ingredients
             </li>
-            {ingredientOptions.map((o) => option(o, options.indexOf(o)))}
-          </ul>
-        )}
-        {recipeOptions.length > 0 && (
-          <ul role="group" aria-label="Recipes">
-            <li role="presentation" className="px-3 pt-3 pb-1 text-label font-semibold text-ink-muted">
-              Recipes
-            </li>
-            {recipeOptions.map((o) => option(o, options.indexOf(o)))}
+            {options.map((o, index) => option(o, index))}
           </ul>
         )}
         {options.length === 0 && (
-          <p className="px-3 py-3 text-ink-muted">No ingredient or recipe called “{query.trim()}”. Try another word.</p>
+          <p className="px-3 py-3 text-ink-muted">No ingredient called “{query.trim()}”. Try another word.</p>
         )}
       </div>
     </div>

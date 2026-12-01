@@ -61,8 +61,9 @@ interface Props {
   /** Called once the amount is confirmed (decision D-28): picking a suggestion asks "How much?" first. */
   onAdd: (ingredient: Ingredient, quantity: number) => void;
   /** Recipes screen: the search is final (Enter, the arrow button, or focus leaving the search).
-   *  Fridge screen: adding is done (the Done button, Enter on an empty field, or focus leaving). */
-  onCommit: () => void;
+   *  Fridge screen: adding is done (the Done button, Enter on an empty field, or focus leaving).
+   *  `explicit` is true for Enter and the arrow button: on Recipes those search even with an empty fridge (D-32). */
+  onCommit: (explicit: boolean) => void;
   /** Recipes: tags for what's in the fridge under the field, the list below, the arrow button.
    *  Fridge: just the field (the fridge list is the page), the list above it, a Done button, focused at once. */
   variant?: "recipes" | "fridge";
@@ -136,7 +137,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, v
     setPending(null);
     setAmountError(false);
     inputRef.current?.focus(); // ready for the next ingredient
-    if (!inFridge) onCommit(); // Recipes: the lists update as you add
+    if (!inFridge) onCommit(false); // Recipes: the lists update as you add
   }
 
   function cancelAmount() {
@@ -190,7 +191,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, v
           break;
         }
         setOpen(false);
-        onCommit();
+        onCommit(true);
         break;
       case ",":
         if (query.trim()) {
@@ -200,7 +201,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, v
         break;
       case "Escape":
         if (showList) setOpen(false);
-        else if (inFridge && !query) onCommit(); // a second Escape closes the Fridge's search bar
+        else if (inFridge && !query) onCommit(false); // a second Escape closes the Fridge's search bar
         else changeQuery("");
         break;
       case "Backspace":
@@ -252,7 +253,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, v
         if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
           setPending(null);
           setAmountError(false);
-          onCommit();
+          onCommit(false); // just leaving the field never starts a search on its own
         }
       }}
     >
@@ -294,7 +295,7 @@ export function IngredientSearch({ fridge, onAdd, onRemove, onClear, onCommit, v
           title={inFridge ? "Done adding" : "Find recipes"}
           onClick={() => {
             setOpen(false);
-            onCommit();
+            onCommit(true);
           }}
           className="grid size-10 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-[filter] duration-150 hover:brightness-110"
         >

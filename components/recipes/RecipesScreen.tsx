@@ -70,9 +70,9 @@ function hasCriteria(): boolean {
 
 /**
  * The start page and the results in one screen. At first it shows the question and the search
- * controls. Results appear below once a search is committed: Enter, the arrow button or leaving the
- * ingredient field with at least one ingredient added, or applying a budget, filters or a sort, which
- * search even with an empty fridge (D-29). Emptying the fridge goes back to the start screen unless a
+ * controls. Results appear below once a search is committed: leaving the ingredient field with at least
+ * one ingredient added, or Enter, the arrow button, a budget, filters or a sort, which search even with
+ * an empty fridge (D-29, D-32). Emptying the fridge goes back to the start screen unless a
  * price, a filter or a sort is still set.
  * Each search goes through fetchRecipes(), which simulates the server round trip.
  */
@@ -303,7 +303,13 @@ export function RecipesScreen() {
           }}
           className={`scroll-fx transition-opacity duration-150 ${committed ? "mt-5" : "mt-7"} ${loading ? "pointer-events-none opacity-60" : ""}`}
         >
-          <IngredientSearch fridge={fridge} onAdd={add} onRemove={remove} onClear={clear} onCommit={() => search()} />
+          <IngredientSearch
+            fridge={fridge}
+            onAdd={add}
+            onRemove={remove}
+            onClear={clear}
+            onCommit={(explicit) => search(undefined, explicit)}
+          />
 
           {/*
             Budget, filters and sort. On the start screen they sit in a centred grid under the search bar:

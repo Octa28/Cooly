@@ -38,3 +38,22 @@ Append-only. Format: CLAUDE.md section 14.1.
   - Checked frame by frame in the static Pages build, on a direct open and on a tab switch from Fridge: with something saved, the first visible frame is the results; with nothing saved, the start screen.
 - **Requirements:** FR-09, FR-10
 - **Commit / PR:** see `git log` on feature/open-on-results
+
+### 2026-12-01 18:54 · feature/enter-and-pdf
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** UI scaffolding, logic
+- **Core prompt for slides:** no
+- **Prompt (verbatim):**
+  > Make it so on the first page, when you just press the enter key on the search tab for the ingredients, the recipes show up. And also add a tab when you select a recipe where you can download the recipe as a PDF file. Thank you very much.
+- **AI output:**
+  - `IngredientSearch` now tells the screen whether a commit was explicit (Enter, arrow button) or just focus leaving; on Recipes, explicit commits search with an empty fridge.
+  - `components/recipes/DownloadPdfButton.tsx` on the recipe page; a print-only ingredient list in `RecipeIngredients`; print-only wordmark and URL footer; `@media print` tokens in `app/globals.css`; tab bar, back link and buttons hidden in print.
+  - Decisions D-32, D-33; FR-10 updated, FR-15 added.
+- **Human in the loop:** the teammate asked for both features. The AI read "a tab" as a button on the recipe page, and followed CLAUDE.md's rule of print + "Save as PDF" instead of adding a PDF library; a one-tap download is listed in D-33 as an option for the team. Pending PR review.
+- **AI issues found:**
+  - Making Enter search on the start page must not make blur search too, or tapping anywhere would start one; commits now carry an `explicit` flag.
+  - A fixed 11 pt print size was overridden by the Large text setting (a more specific selector); the override was dropped so the PDF follows the text-size setting instead.
+  - "1 × onions" read badly with the plural ingredient names; the print list uses the app's "Onions ×1" format.
+  - Checked by rendering the static build to PDF in light and dark theme (both black on white, one A4 page for Shakshuka) and by checking that Enter and the arrow button search while tapping away doesn't.
+- **Requirements:** FR-10, FR-15
+- **Commit / PR:** see `git log` on feature/enter-and-pdf

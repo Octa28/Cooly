@@ -59,94 +59,123 @@ export function RecipeIngredients({ recipe }: { recipe: Recipe }) {
 
   return (
     <>
-      <p className="mt-5 flex flex-wrap items-center gap-2 text-secondary text-ink-muted">
-        <StatusPill status={match.status} missing={match.missingCount} />
-        You have {match.haveCount} of {match.items.length}
-      </p>
-
-      {need.length > 0 && (
-        <section aria-labelledby="need-title" className="mt-8">
-          <div className="flex items-baseline justify-between gap-3">
-            <h2 id="need-title" className={heading}>
-              You need
-            </h2>
-            <p className="text-secondary text-ink-muted">
-              <span className="text-body font-semibold text-ink tabular-nums">{formatEUR(completion.cents)}</span>{" "}
-              {completion.storeId ? `at ${storeName(completion.storeId)}` : "across shops"}
-            </p>
-          </div>
-          <ul className={list}>
-            {need.map((i) => {
-              const priced = completion.items.find((p) => p.ingredientId === i.id);
-              const price = priced
-                ? `${formatEUR(priced.costCents)}${priced.packs > 1 ? ` (${priced.packs} packs)` : ""}${completion.storeId ? "" : ` · ${storeName(priced.storeId)}`}`
-                : "No price yet";
-              const note = i.state === "partial" ? `(you have ${formatAmount(i.have, getIngredient(i.id))})` : undefined;
-              return row(i.id, i.missingAmount, note, price);
-            })}
-          </ul>
-          {PRICES_ARE_EXAMPLES && <p className="mt-2 text-label text-ink-muted">Example prices, not checked in a store yet.</p>}
-          {/* The screen's main action. Only the user adds things to the list. */}
-          {completion.items.length > 0 && (
-            <button
-              type="button"
-              onClick={() =>
-                setAdded(
-                  addToShoppingList(
-                    completion.items.map((p) => ({
-                      ingredientId: p.ingredientId,
-                      storeId: p.storeId,
-                      productName: p.productName,
-                      packs: p.packs,
-                      packQuantity: p.packQuantity,
-                      priceCents: p.costCents / p.packs,
-                    })),
-                  ),
-                )
-              }
-              className={`mt-4 w-full ${primaryButton}`}
-            >
-              Add missing to shopping list
-            </button>
-          )}
-          <p aria-live="polite" className="mt-2 text-secondary">
-            {added !== null && (
-              <>
-                Added {plural(added, "item", "items")} to your shopping list.{" "}
-                <Link href="/shopping-list" className="font-semibold text-accent">
-                  Open shopping list
-                </Link>
-              </>
-            )}
+      {/*
+        Print only (the PDF, D-33): the whole ingredient list with amounts, the same way for everyone,
+        not what this fridge is missing. Optional ingredients hidden for allergies stay hidden.
+      */}
+      <section aria-hidden="true" className="mt-6 hidden print:block">
+        <h2 className={heading}>Ingredients</h2>
+        <ul className="mt-2 list-disc pl-5">
+          {shown.map((i) => {
+            const ingredient = getIngredient(i.id);
+            return (
+              <li key={i.id}>
+                {ingredient.name}{" "}
+                <span className="tabular-nums">
+                  {ingredient.unit === "pcs" ? `×${i.quantity}` : formatAmount(i.quantity, ingredient)}
+                </span>
+                {i.optional ? " (optional)" : staples.has(i.id) ? " (basic)" : ""}
+              </li>
+            );
+          })}
+        </ul>
+        {hiddenCount > 0 && (
+          <p className="mt-2 text-label">
+            {plural(hiddenCount, "optional ingredient is", "optional ingredients are")} left out because of your allergies.
           </p>
-        </section>
-      )}
+        )}
+      </section>
 
-      {have.length > 0 && (
-        <section aria-labelledby="have-title" className="mt-8">
-          <h2 id="have-title" className={heading}>
-            You have
-          </h2>
-          <ul className={list}>{have.map((i) => row(i.id, i.needed))}</ul>
-        </section>
-      )}
-
-      {(basics.length > 0 || optional.length > 0) && (
-        <section aria-labelledby="extra-title" className="mt-8">
-          <h2 id="extra-title" className={heading}>
-            Also used
-          </h2>
-          <ul className={list}>
-            {basics.map((i) => row(i.id, i.quantity, "(basic)"))}
-            {optional.map((i) => row(i.id, i.quantity, "(optional)"))}
-          </ul>
-        </section>
-      )}
-      {hiddenCount > 0 && (
-        <p className="mt-2 text-secondary text-ink-muted">
-          {plural(hiddenCount, "optional ingredient is", "optional ingredients are")} hidden because of your allergies.
+      <div className="print:hidden">
+        <p className="mt-5 flex flex-wrap items-center gap-2 text-secondary text-ink-muted">
+          <StatusPill status={match.status} missing={match.missingCount} />
+          You have {match.haveCount} of {match.items.length}
         </p>
-      )}
+
+        {need.length > 0 && (
+          <section aria-labelledby="need-title" className="mt-8">
+            <div className="flex items-baseline justify-between gap-3">
+              <h2 id="need-title" className={heading}>
+                You need
+              </h2>
+              <p className="text-secondary text-ink-muted">
+                <span className="text-body font-semibold text-ink tabular-nums">{formatEUR(completion.cents)}</span>{" "}
+                {completion.storeId ? `at ${storeName(completion.storeId)}` : "across shops"}
+              </p>
+            </div>
+            <ul className={list}>
+              {need.map((i) => {
+                const priced = completion.items.find((p) => p.ingredientId === i.id);
+                const price = priced
+                  ? `${formatEUR(priced.costCents)}${priced.packs > 1 ? ` (${priced.packs} packs)` : ""}${completion.storeId ? "" : ` · ${storeName(priced.storeId)}`}`
+                  : "No price yet";
+                const note = i.state === "partial" ? `(you have ${formatAmount(i.have, getIngredient(i.id))})` : undefined;
+                return row(i.id, i.missingAmount, note, price);
+              })}
+            </ul>
+            {PRICES_ARE_EXAMPLES && <p className="mt-2 text-label text-ink-muted">Example prices, not checked in a store yet.</p>}
+            {/* The screen's main action. Only the user adds things to the list. */}
+            {completion.items.length > 0 && (
+              <button
+                type="button"
+                onClick={() =>
+                  setAdded(
+                    addToShoppingList(
+                      completion.items.map((p) => ({
+                        ingredientId: p.ingredientId,
+                        storeId: p.storeId,
+                        productName: p.productName,
+                        packs: p.packs,
+                        packQuantity: p.packQuantity,
+                        priceCents: p.costCents / p.packs,
+                      })),
+                    ),
+                  )
+                }
+                className={`mt-4 w-full ${primaryButton}`}
+              >
+                Add missing to shopping list
+              </button>
+            )}
+            <p aria-live="polite" className="mt-2 text-secondary">
+              {added !== null && (
+                <>
+                  Added {plural(added, "item", "items")} to your shopping list.{" "}
+                  <Link href="/shopping-list" className="font-semibold text-accent">
+                    Open shopping list
+                  </Link>
+                </>
+              )}
+            </p>
+          </section>
+        )}
+
+        {have.length > 0 && (
+          <section aria-labelledby="have-title" className="mt-8">
+            <h2 id="have-title" className={heading}>
+              You have
+            </h2>
+            <ul className={list}>{have.map((i) => row(i.id, i.needed))}</ul>
+          </section>
+        )}
+
+        {(basics.length > 0 || optional.length > 0) && (
+          <section aria-labelledby="extra-title" className="mt-8">
+            <h2 id="extra-title" className={heading}>
+              Also used
+            </h2>
+            <ul className={list}>
+              {basics.map((i) => row(i.id, i.quantity, "(basic)"))}
+              {optional.map((i) => row(i.id, i.quantity, "(optional)"))}
+            </ul>
+          </section>
+        )}
+        {hiddenCount > 0 && (
+          <p className="mt-2 text-secondary text-ink-muted">
+            {plural(hiddenCount, "optional ingredient is", "optional ingredients are")} hidden because of your allergies.
+          </p>
+        )}
+      </div>
     </>
   );
 }

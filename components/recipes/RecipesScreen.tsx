@@ -159,8 +159,10 @@ export function RecipesScreen() {
   const search = useCallback(
     (announce?: (r: RecommendPage) => string, force = false) => {
       if (Object.keys(fridgeStore.get()).length === 0 && !force && !hasCriteria()) {
-        // Nothing to search with: stay on (or go back to) the start screen.
-        reset();
+        // Nothing to search with, e.g. focus just left the empty field: leave the screen as it is.
+        // Not a reset: after Enter on an empty fridge (D-32), tapping a recipe link moves focus out of the
+        // field, and going back to the start screen here would pull the link away mid-click. Removing the
+        // last ingredient or Clear all go back to the start screen themselves (remove, clear).
         return;
       }
       setCommitted(true);
@@ -169,7 +171,7 @@ export function RecipesScreen() {
       setShowOutside(false);
       send(announce);
     },
-    [send, reset],
+    [send],
   );
 
   /*
@@ -405,7 +407,7 @@ export function RecipesScreen() {
                   action="Reset filters"
                   onAction={() => {
                     constraintsStore.set(NO_CONSTRAINTS);
-                    search();
+                    search(undefined, true); // an explicit action: show everything again, even with an empty fridge
                   }}
                 />
               ) : (

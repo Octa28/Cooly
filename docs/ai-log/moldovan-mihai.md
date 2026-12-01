@@ -57,3 +57,17 @@ Append-only. Format: CLAUDE.md section 14.1.
   - Checked by rendering the static build to PDF in light and dark theme (both black on white, one A4 page for Shakshuka) and by checking that Enter and the arrow button search while tapping away doesn't.
 - **Requirements:** FR-10, FR-15
 - **Commit / PR:** see `git log` on feature/enter-and-pdf
+
+### 2026-12-01 19:10 · fix/blur-keeps-results
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** debugging
+- **Core prompt for slides:** no
+- **Prompt (verbatim):**
+  > ownerul a inchis site ul, de acum voi lucra doar local. deschide o versiune a siteului local
+  >
+  > (English: the owner closed the site, from now on I'll only work locally. Open a local version of the site.)
+- **AI output:** opened the teammate's local dev server in the desktop app's browser and walked through the main flow. Found and fixed a bug in `components/recipes/RecipesScreen.tsx`: after Enter on an empty fridge (D-32), tapping "Start prepping" sent the screen back to the start page instead of opening the recipe. "Reset filters" now always searches.
+- **Human in the loop:** the teammate started the dev server; the AI tested in the browser and found the bug itself. Pending review.
+- **AI issues found:** the bug came from the AI's own D-32 change. Tapping a link moves focus out of the search field; that commit ran a search with an empty fridge, which reset to the start screen and removed the link mid-click. Leaving the field now never resets the screen; removing the last ingredient and Clear all still do. The earlier automated check had tested Enter and tapping away, but not tapping a recipe afterwards.
+- **Requirements:** FR-09, FR-10
+- **Commit / PR:** see `git log` on fix/blur-keeps-results

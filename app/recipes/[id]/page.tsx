@@ -60,8 +60,18 @@ async function Recipe({ params }: { params: PageProps<"/recipes/[id]">["params"]
             decoding="async"
             className="aspect-[4/3] w-full rounded-card bg-line object-cover print:h-[4.5cm] print:w-auto"
           />
+          {/* Licence terms (CC BY / BY-SA): who, which licence, where from, and that it was cropped. */}
           <figcaption className="mt-1.5 text-label text-ink-muted">
-            Photo: {photo.credit} · {photo.license}
+            Photo:{" "}
+            {photo.sourceUrl ? (
+              <a href={photo.sourceUrl} className="underline underline-offset-2" target="_blank" rel="noreferrer">
+                {photo.credit}
+              </a>
+            ) : (
+              photo.credit
+            )}{" "}
+            · {photo.license}
+            {photo.sourceUrl && ", cropped"} · a similar dish, not this exact recipe
           </figcaption>
         </figure>
       )}

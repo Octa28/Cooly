@@ -140,7 +140,7 @@ Format: CLAUDE.md section 14.5. Everything below is **proposed** until the team 
   - A recipe without a photo shall keep the text-only card.
   - Every photo shall have an alt text, a credit and a licence; tests shall fail otherwise.
 - **MoSCoW:** Could
-- **Status:** layout done; no photos yet
+- **Status:** done: 93 of 107 recipes have a Wikimedia Commons photo (D-35); not tested with users
 
 ## Non-functional
 

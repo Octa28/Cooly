@@ -94,3 +94,26 @@ Append-only. Format: CLAUDE.md section 14.1.
   - Checked with temporary grey "TEST PHOTO" images (removed before committing), at 390 × 844 in light and dark, in the static build.
 - **Requirements:** FR-16, FR-15
 - **Commit / PR:** see `git log` on feature/recipe-photos
+
+### 2026-12-01 19:58 · feature/recipe-photos
+- **Tool:** Claude (Claude Opus 5.5)
+- **Type:** data, UI scaffolding
+- **Core prompt for slides:** yes (AI-sourced photos with licence checks, and what the AI rejected)
+- **Prompt (verbatim):**
+  > astea sunt retetele, vreau sa adaugi pozele, ai grija sa aiba sizeul bun pentru aplicatie, asigura te ca arata bine cu pozele adaugate si ca totul e functional, verifica aspectul dupa
+  >
+  > (English: these are the recipes, I want you to add the photos, make sure they're the right size for the app, make sure it looks good with the photos and that everything works, check the look afterwards.) The teammate attached the list of 107 recipes from `feature/backend`.
+- **AI output:**
+  - Merged `feature/backend` (107 recipes, 150 ingredients, Jumbo and Dirk prices) into the app; no conflicts, all tests pass.
+  - Searched Wikimedia Commons for every recipe (free licences, at least 1000 px wide, landscape), reviewed the candidates on contact sheets and picked one per recipe.
+  - Cropped and saved 93 photos as 1200 × 800 WebP (38–187 KB, 9.4 MB in total) in `public/recipes/`, with author, licence and source in `data/recipe-photos.json`; the photo caption links to the source.
+  - Decision D-35; `docs/third-party.md` and `docs/data-notes.md` updated.
+- **Human in the loop:** the teammate supplied the recipe list and asked for the photos. The AI chose Commons over AI-generated images because CLAUDE.md 11.7 allows only own or licensed photos. The team should look through the photos and replace any with their own.
+- **AI issues found:**
+  - Search results were often wrong (a hot-air balloon for misir wat, a town square for menemen, packaging for roti); every pick was checked by eye.
+  - After picking, the Commons file titles showed 8 photos that misrepresent the recipe, 5 of them meat on vegan or vegetarian recipes (lamb noodle soup, lamb ciorbă, beef stroganoff, Sichuan beans). They were removed; those recipes keep the text-only card.
+  - Two picks were left out of the first save by mistake (minestrone, sesame green beans) and caught by a count check.
+  - CC BY and BY-SA require naming the change; the caption says "cropped" and links to the source.
+  - Checked in the static build at 390 × 844 in light and dark: 0 failed requests, photos lazy-load, "Show 5 more" works, recipe pages without a photo keep the text layout, the PDF prints the photo small.
+- **Requirements:** FR-16, FR-15
+- **Commit / PR:** see `git log` on feature/recipe-photos

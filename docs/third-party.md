@@ -17,3 +17,4 @@ Format: CLAUDE.md section 14.3.
 | Recipes and ingredients in `data/` | dataset | Example recipes | Written for this project (not checked by the team yet) | — | 2026-11-25 |
 | Radix UI Dialog (`@radix-ui/react-dialog`) | library | Accessible bottom sheets (focus trap, Esc, focus return) | MIT | https://www.radix-ui.com/primitives/docs/components/dialog | 2026-11-25 |
 | Example offers in `data/offers.json` | dataset | Placeholder Albert Heijn / Jumbo prices | Invented for this project, not real prices | — | 2026-11-25 |
+| Recipe photos (93) in `public/recipes/` | image | Dish photos on recipe cards and pages | CC0, public domain, CC BY 2.0–4.0 or CC BY-SA 2.0–4.0, per photo; cropped to 1200 × 800 | Author, licence and Wikimedia Commons page per photo in `data/recipe-photos.json`; shown under each photo | 2026-12-01 |

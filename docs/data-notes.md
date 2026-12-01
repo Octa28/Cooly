@@ -22,6 +22,8 @@
 
 ## Recipe photos (2026-12-01)
 
+93 of the 107 recipes have a photo from Wikimedia Commons (D-35). They show the same kind of dish, not the team's cooking of this exact recipe, and the caption says so. Recipes without a photo: misir-wat, banana-mug-cake, roasted-chickpeas, moroccan-chickpea-traybake, feijao-black-beans-rice, pannenkoeken, lemon-tuna-couscous, steamed-ginger-salmon, vegetable-ciorba, mushroom-stroganoff, tuna-pasta-bake, instant-noodles-tofu-spinach, sweet-potato-black-beans, sesame-green-beans. A team photo can replace any of them: overwrite the file and change `credit`, `license` ("Own photo") and `sourceUrl` (null).
+
 Photos are optional, one per recipe. A recipe without one keeps the text-only card (D-34), so they can be added a few at a time.
 
 To add one:

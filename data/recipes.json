@@ -1,0 +1,6807 @@
+[
+  {
+    "id": "pasta-pomodoro",
+    "title": "Pasta al pomodoro",
+    "cuisine": "Italian",
+    "summary": "Pasta in a quick garlic and tomato sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false,
+        "substitutes": [
+          "passata"
+        ]
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false,
+        "substitutes": [
+          "sunflower-oil"
+        ]
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "basil",
+        "quantity": 5,
+        "optional": true,
+        "prep": "torn"
+      }
+    ],
+    "steps": [
+      "Boil the pasta in salted water for the time on the pack.",
+      "Meanwhile fry the onion in the oil over medium heat for 5 minutes, then add the garlic for 1 minute.",
+      "Add the tomatoes and a pinch of salt and simmer for 10 minutes.",
+      "Drain the pasta, stir it into the sauce and top with basil if you have it."
+    ],
+    "featuredRank": 1,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "carbonara",
+    "title": "Carbonara",
+    "cuisine": "Italian",
+    "summary": "Pasta with egg, cheese and crispy pork.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "medium",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "quantity": 200,
+        "optional": false,
+        "substitutes": [
+          "penne"
+        ]
+      },
+      {
+        "id": "pancetta",
+        "quantity": 100,
+        "optional": false,
+        "prep": "diced",
+        "substitutes": [
+          "bacon"
+        ]
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "parmesan",
+        "quantity": 40,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Boil the spaghetti in salted water for the time on the pack. Keep a cup of the water.",
+      "Fry the pancetta in a dry pan over medium heat for 5 minutes until crisp.",
+      "Beat the eggs with the parmesan and plenty of pepper.",
+      "Take the pan off the heat, add the drained pasta, then the egg mix and a splash of pasta water.",
+      "Stir quickly for 1 minute until creamy; the heat of the pasta cooks the egg."
+    ],
+    "featuredRank": 2,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "nasi-goreng",
+    "title": "Nasi goreng with fried egg",
+    "cuisine": "Indonesian",
+    "summary": "Spicy sweet fried rice topped with a fried egg.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "cabbage",
+        "quantity": 100,
+        "optional": false,
+        "prep": "shredded"
+      },
+      {
+        "id": "ketjap-manis",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "sambal",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice for 12 minutes and spread it out to cool (day-old rice works best).",
+      "Fry the onion, garlic and carrot in half the oil for 4 minutes over high heat.",
+      "Add the cabbage and rice and stir-fry for 4 minutes.",
+      "Stir in the ketjap and sambal.",
+      "Fry the eggs in the rest of the oil and put one on each plate of rice."
+    ],
+    "featuredRank": 3,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "jollof-rice",
+    "title": "Jollof rice",
+    "cuisine": "West African",
+    "summary": "Rice cooked in a spiced tomato and pepper sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 45,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "long-grain-rice",
+        "quantity": 150,
+        "optional": false,
+        "substitutes": [
+          "basmati-rice"
+        ]
+      },
+      {
+        "id": "passata",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Blend or finely chop the pepper, half the onion and the chili.",
+      "Fry the rest of the onion in the oil for 5 minutes, add the tomato paste and fry 2 minutes more.",
+      "Add the pepper mix, passata and curry powder and simmer for 10 minutes.",
+      "Stir in the rinsed rice and the stock, cover and cook on low heat for 20 minutes without stirring.",
+      "Turn off the heat and leave it covered for 5 minutes before serving."
+    ],
+    "featuredRank": 4,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chili-sin-carne",
+    "title": "Chili sin carne",
+    "cuisine": "Mexican",
+    "summary": "Bean and vegetable chili with rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "kidney-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained",
+        "substitutes": [
+          "black-beans"
+        ]
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "corn",
+        "quantity": 140,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Start the rice: simmer it in twice its volume of water for 12 minutes.",
+      "Fry the onion, garlic and pepper in the oil for 5 minutes.",
+      "Add the spices and fry for 1 minute.",
+      "Add the tomatoes, beans and corn and simmer for 15 minutes, stirring now and then.",
+      "Season with salt and serve with the rice."
+    ],
+    "featuredRank": 5,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "banana-pancakes",
+    "title": "Banana pancakes",
+    "cuisine": "International",
+    "summary": "Small fluffy pancakes made with ripe banana.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "banana",
+        "quantity": 2,
+        "optional": false,
+        "prep": "mashed"
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "flour",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false,
+        "substitutes": [
+          "plant-milk"
+        ]
+      },
+      {
+        "id": "baking-powder",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 20,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mash the bananas with a fork and beat in the eggs.",
+      "Stir in the flour, baking powder and milk until just smooth.",
+      "Melt a little butter in a pan over medium heat and add 2 tablespoons of batter per pancake.",
+      "Cook for 2 minutes until bubbles appear, flip and cook 1 minute more.",
+      "Serve with honey if you like."
+    ],
+    "featuredRank": 6,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "misir-wat",
+    "title": "Misir wat (red lentil stew)",
+    "cuisine": "Ethiopian",
+    "summary": "Red lentils in a warm, spicy onion sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 6,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "turmeric",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "pita",
+        "quantity": 2,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fry the onion in the oil over low heat for 10 minutes until soft and golden.",
+      "Add the garlic, ginger, tomato paste and spices and fry for 2 minutes.",
+      "Add the rinsed lentils and 600 ml of water.",
+      "Simmer for 20 minutes, stirring often, until thick; add water if it sticks.",
+      "Season with salt. Eat with flatbread or rice."
+    ],
+    "featuredRank": 7,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "kimchi-fried-rice",
+    "title": "Kimchi fried rice",
+    "cuisine": "Korean",
+    "summary": "Tangy fried rice with kimchi and a fried egg.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "kimchi",
+        "quantity": 150,
+        "optional": false,
+        "prep": "chopped",
+        "substitutes": [
+          "kimchi-vegan"
+        ]
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice for 12 minutes and let it cool (day-old rice works best).",
+      "Fry the kimchi in half the oil over high heat for 3 minutes.",
+      "Add the rice and soy sauce and stir-fry for 4 minutes.",
+      "Fry the eggs in the rest of the oil.",
+      "Top the rice with the eggs, spring onion and sesame seeds."
+    ],
+    "featuredRank": 8,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "kale-stamppot",
+    "title": "Kale stamppot with smoked sausage",
+    "cuisine": "Dutch",
+    "summary": "Mashed potato and kale with smoked sausage.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 600,
+        "optional": false,
+        "prep": "peeled, in chunks"
+      },
+      {
+        "id": "kale",
+        "quantity": 250,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "smoked-sausage",
+        "quantity": 275,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Boil the potatoes in salted water for 15 minutes.",
+      "Put the kale on top of the potatoes for the last 5 minutes, with the lid on.",
+      "Heat the sausage in a small pan of hot (not boiling) water for 10 minutes.",
+      "Drain the potatoes and kale and mash them with the milk, butter, salt and pepper.",
+      "Slice the sausage and serve it on the stamppot."
+    ],
+    "featuredRank": 9,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "roti-chicken-curry",
+    "title": "Roti with chicken curry",
+    "cuisine": "Surinamese",
+    "summary": "Chicken, potato and long beans in curry, wrapped in roti.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "medium",
+    "keepsDays": 2,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "quantity": 300,
+        "optional": false,
+        "prep": "in pieces",
+        "substitutes": [
+          "chicken-breast"
+        ]
+      },
+      {
+        "id": "potato",
+        "quantity": 300,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "green-beans",
+        "quantity": 150,
+        "optional": false,
+        "prep": "cut in 3 cm"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false,
+        "substitutes": [
+          "pita"
+        ]
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion and garlic in the oil for 4 minutes, then add the spices for 1 minute.",
+      "Add the chicken and brown it for 5 minutes.",
+      "Add the potatoes and 400 ml of water and simmer for 20 minutes.",
+      "Add the beans and cook 8 minutes more, until the potatoes are soft and the sauce is thick.",
+      "Warm the wraps in a dry pan and fill them with the curry. Shop-bought roti works too."
+    ],
+    "featuredRank": 10,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "peanut-banana-smoothie",
+    "title": "Peanut butter banana smoothie",
+    "cuisine": "International",
+    "summary": "Thick, filling breakfast smoothie.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 2,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "banana",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "oats",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "plant-milk",
+        "quantity": 400,
+        "optional": false,
+        "substitutes": [
+          "milk"
+        ]
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put everything in the blender.",
+      "Blend for 1 minute until smooth and pour into two glasses."
+    ],
+    "featuredRank": 11,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "mango-lassi",
+    "title": "Mango lassi",
+    "cuisine": "Indian",
+    "summary": "Cold mango and yogurt drink.",
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "frozen-mango",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "yogurt",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put the mango, yogurt, milk and honey in the blender.",
+      "Blend for 1 minute until smooth. Add a little milk if it's too thick."
+    ],
+    "featuredRank": 12,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "gazpacho",
+    "title": "Gazpacho",
+    "cuisine": "Spanish",
+    "summary": "Cold blended tomato and vegetable soup.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "tomato",
+        "quantity": 5,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "baguette",
+        "quantity": 1,
+        "optional": true,
+        "prep": "a 5 cm piece, crust removed"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "vinegar",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Put the vegetables, garlic and bread in the blender.",
+      "Add the oil, vinegar, salt and 100 ml of cold water and blend for 2 minutes until smooth.",
+      "Chill for at least 30 minutes if you have time, then serve cold."
+    ],
+    "featuredRank": 13,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tarator",
+    "title": "Tarator (cold cucumber soup)",
+    "cuisine": "Bulgarian",
+    "summary": "Cold yogurt and cucumber soup with walnuts and dill-like herbs.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 1,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "yogurt",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "walnuts",
+        "quantity": 30,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "parsley",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Blend the cucumber, yogurt, garlic, parsley, salt and 150 ml of cold water for 30 seconds.",
+      "Pour into bowls, drizzle with the oil and sprinkle the walnuts on top."
+    ],
+    "featuredRank": 14,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "hummus-veg-pita",
+    "title": "Hummus with vegetables and pita",
+    "cuisine": "Middle Eastern",
+    "summary": "Homemade hummus with vegetable sticks and pita.",
+    "mealTypes": [
+      "lunch",
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained, keep the liquid"
+      },
+      {
+        "id": "tahini",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "in sticks"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in sticks"
+      },
+      {
+        "id": "pita",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Blend the chickpeas, tahini, lemon juice, garlic, cumin, salt and 3 tablespoons of the chickpea liquid for 2 minutes.",
+      "Spoon it into a bowl and drizzle with the oil.",
+      "Serve with the vegetable sticks and pita."
+    ],
+    "featuredRank": 15,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "muhammara",
+    "title": "Muhammara (red pepper and walnut dip)",
+    "cuisine": "Syrian",
+    "summary": "Sweet-smoky dip of red pepper and walnuts.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 4,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender"
+    ],
+    "ingredients": [
+      {
+        "id": "bell-pepper",
+        "quantity": 2,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "walnuts",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "pita",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Put everything except the pita in the blender.",
+      "Blend in short bursts for about 1 minute; it should stay a little rough.",
+      "Serve with pita or vegetables."
+    ],
+    "featuredRank": 16,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "pesto-pasta-green-beans",
+    "title": "Pesto pasta with green beans",
+    "cuisine": "Italian",
+    "summary": "Homemade basil pesto with pasta and green beans.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "green-beans",
+        "quantity": 150,
+        "optional": false,
+        "prep": "cut in half"
+      },
+      {
+        "id": "basil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "parmesan",
+        "quantity": 30,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "walnuts",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Boil the pasta in salted water; add the beans for the last 5 minutes.",
+      "Blend the basil, parmesan, walnuts, garlic, oil and a pinch of salt with 2 tablespoons of pasta water for 30 seconds.",
+      "Drain the pasta and beans and stir in the pesto."
+    ],
+    "featuredRank": 17,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "lentil-soup",
+    "title": "Creamy red lentil soup",
+    "cuisine": "Turkish",
+    "summary": "Smooth lentil soup with cumin and lemon.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 800,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion and carrot in the oil for 5 minutes.",
+      "Add the tomato paste and spices and fry for 1 minute.",
+      "Add the rinsed lentils and the stock and simmer for 20 minutes.",
+      "Let it cool for 5 minutes, then blend until smooth. Season with salt.",
+      "Serve with a squeeze of lemon."
+    ],
+    "featuredRank": 18,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "carrot-ginger-soup",
+    "title": "Carrot and ginger soup",
+    "cuisine": "International",
+    "summary": "Smooth, bright soup of carrot, ginger and coconut.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "carrot",
+        "quantity": 5,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "ginger",
+        "quantity": 15,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 600,
+        "optional": false
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion in the oil for 5 minutes, then add the ginger for 1 minute.",
+      "Add the carrots and stock and simmer for 15 minutes until soft.",
+      "Let it cool for 5 minutes, add the coconut milk and blend until smooth. Season with salt."
+    ],
+    "featuredRank": 19,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chocolate-tofu-mousse",
+    "title": "Chocolate silken tofu mousse",
+    "cuisine": "International",
+    "summary": "Rich chocolate mousse made from silken tofu.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 4,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "blender",
+    "equipment": [
+      "blender",
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "silken-tofu",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "dark-chocolate",
+        "quantity": 100,
+        "optional": false,
+        "prep": "broken in pieces"
+      },
+      {
+        "id": "honey",
+        "quantity": 20,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      },
+      {
+        "id": "cocoa-powder",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Melt the chocolate in the microwave in 20-second bursts, stirring in between.",
+      "Blend the tofu, melted chocolate and honey for 1 minute until smooth.",
+      "Spoon into 4 glasses and chill for 1 hour. Dust with cocoa powder."
+    ],
+    "featuredRank": 20,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "lemon-tuna-couscous",
+    "title": "Lemon tuna couscous",
+    "cuisine": "International",
+    "summary": "Couscous with tuna, peas and lemon, ready in 10 minutes.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "couscous",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "tuna",
+        "quantity": 145,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "peas",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "zest and juice"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "parsley",
+        "quantity": 5,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Put the couscous and frozen peas in a bowl and pour over 200 ml of boiling stock (stock cube and kettle water).",
+      "Cover with a plate and wait 5 minutes.",
+      "Fluff it with a fork and stir in the tuna, lemon, oil, parsley, salt and pepper."
+    ],
+    "featuredRank": 21,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tabbouleh",
+    "title": "Tabbouleh",
+    "cuisine": "Lebanese",
+    "summary": "Fresh herb and bulgur salad with tomato and lemon.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "bulgur",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "parsley",
+        "quantity": 40,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "mint",
+        "quantity": 10,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "tomato",
+        "quantity": 2,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pour 150 ml of boiling water over the bulgur, cover and wait 10 minutes.",
+      "Drain off any water that's left and let it cool a little.",
+      "Mix in the herbs, vegetables, lemon juice, oil and salt."
+    ],
+    "featuredRank": 22,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tofu-summer-rolls",
+    "title": "Summer rolls with tofu",
+    "cuisine": "Vietnamese",
+    "summary": "Fresh rice-paper rolls with tofu, noodles and a peanut dip.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "medium",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "rice-paper",
+        "quantity": 8,
+        "optional": false
+      },
+      {
+        "id": "rice-noodles",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "tofu",
+        "quantity": 150,
+        "optional": false,
+        "prep": "in strips"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "lettuce",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "mint",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      }
+    ],
+    "steps": [
+      "Pour boiling water over the noodles, wait 4 minutes and drain them under cold water.",
+      "Dip one rice paper in warm water for 10 seconds and lay it flat.",
+      "Put lettuce, noodles, tofu, vegetables and mint on it, fold in the sides and roll it up tight. Repeat.",
+      "Stir the peanut butter, soy sauce, lime juice and 2 tablespoons of hot water into a dip."
+    ],
+    "featuredRank": 23,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "peanut-noodles",
+    "title": "Peanut rice noodles",
+    "cuisine": "Southeast Asian",
+    "summary": "Rice noodles in a creamy peanut, soy and lime sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "rice-noodles",
+        "quantity": 160,
+        "optional": false
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "peanuts",
+        "quantity": 20,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pour boiling water over the noodles and wait 5 minutes.",
+      "Stir the peanut butter, soy sauce, lime juice, garlic and 4 tablespoons of hot water into a smooth sauce.",
+      "Drain the noodles and toss them with the sauce and vegetables.",
+      "Top with peanuts and chili flakes."
+    ],
+    "featuredRank": 24,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "instant-noodles-tofu-spinach",
+    "title": "Instant noodles with tofu and spinach",
+    "cuisine": "International",
+    "summary": "A cheap instant noodle pack made into a real meal.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 1,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "instant-noodles",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "tofu",
+        "quantity": 100,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "spinach",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put the noodles, tofu and spinach in a large bowl.",
+      "Pour over 400 ml of boiling water, add the seasoning from the pack and cover with a plate for 4 minutes.",
+      "Stir in the soy sauce and top with spring onion and chili."
+    ],
+    "featuredRank": 25,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "miso-soup-tofu",
+    "title": "Miso soup with tofu",
+    "cuisine": "Japanese",
+    "summary": "Light miso broth with tofu, spinach and spring onion.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "miso-paste",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "tofu",
+        "quantity": 150,
+        "optional": false,
+        "prep": "in small cubes"
+      },
+      {
+        "id": "spinach",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Stir the miso into 100 ml of hot (not boiling) water in each bowl until it dissolves.",
+      "Add the tofu and spinach and top up each bowl with 300 ml of hot water.",
+      "Wait 2 minutes and sprinkle with spring onion. Eat with rice if you have some."
+    ],
+    "featuredRank": 26,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "instant-mamaliga",
+    "title": "Instant mămăligă with cheese and sour cream",
+    "cuisine": "Romanian",
+    "summary": "Soft polenta with salty cheese and sour cream.",
+    "mealTypes": [
+      "breakfast",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "instant-polenta",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 100,
+        "optional": false,
+        "prep": "crumbled"
+      },
+      {
+        "id": "sour-cream",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pour 600 ml of boiling water into a bowl and whisk in the polenta and salt little by little.",
+      "Cover and wait 3 minutes, then stir in the butter.",
+      "Serve with the cheese and sour cream on top."
+    ],
+    "featuredRank": 27,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "apple-cinnamon-porridge",
+    "title": "Oat porridge with apple and cinnamon",
+    "cuisine": "International",
+    "summary": "Warm oats with grated apple and cinnamon.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 1,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "oats",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "apple",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "walnuts",
+        "quantity": 15,
+        "optional": true,
+        "prep": "chopped"
+      }
+    ],
+    "steps": [
+      "Put the oats in a bowl and pour over 200 ml of boiling water.",
+      "Cover and wait 5 minutes, then stir in the apple and cinnamon.",
+      "Top with honey and walnuts if you like."
+    ],
+    "featuredRank": 28,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "thai-glass-noodle-salad",
+    "title": "Glass noodle salad",
+    "cuisine": "Thai",
+    "summary": "Glass noodles with crunchy vegetables, lime and chili.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "glass-noodles",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "tofu",
+        "quantity": 150,
+        "optional": false,
+        "prep": "in strips",
+        "substitutes": [
+          "prawns"
+        ]
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "lime",
+        "quantity": 2,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "peanuts",
+        "quantity": 20,
+        "optional": true,
+        "prep": "chopped"
+      }
+    ],
+    "steps": [
+      "Pour boiling water over the noodles, wait 5 minutes and rinse them in cold water.",
+      "Stir the lime juice, soy sauce and sugar together.",
+      "Toss the noodles with the tofu, vegetables, herbs and dressing, and top with peanuts."
+    ],
+    "featuredRank": 29,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "moroccan-couscous",
+    "title": "Moroccan couscous with chickpeas",
+    "cuisine": "Moroccan",
+    "summary": "Spiced couscous with chickpeas, raisins and herbs.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "kettle",
+    "equipment": [
+      "kettle"
+    ],
+    "ingredients": [
+      {
+        "id": "couscous",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "raisins",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "harissa",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "parsley",
+        "quantity": 10,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mix the couscous, spices and raisins in a bowl.",
+      "Pour over 200 ml of boiling stock, cover and wait 5 minutes.",
+      "Fluff with a fork and stir in the chickpeas, lemon juice, oil, harissa and parsley."
+    ],
+    "featuredRank": 30,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "mug-omelette",
+    "title": "Mug omelette",
+    "cuisine": "International",
+    "summary": "A fluffy omelette cooked in a mug in 2 minutes.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 20,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "cheese",
+        "quantity": 20,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "salt",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Beat the eggs and milk in a large greased mug.",
+      "Stir in the spinach, cheese, salt and pepper.",
+      "Microwave for 1 minute, stir, then 30 to 60 seconds more until set. Careful: the mug gets hot."
+    ],
+    "featuredRank": 31,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "jacket-potato-beans",
+    "title": "Jacket potato with beans and cheese",
+    "cuisine": "British",
+    "summary": "A soft baked potato filled with beans and melted cheese.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 600,
+        "optional": false,
+        "prep": "2 large ones"
+      },
+      {
+        "id": "baked-beans",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "cheddar",
+        "quantity": 60,
+        "optional": false,
+        "prep": "grated",
+        "substitutes": [
+          "gouda"
+        ]
+      },
+      {
+        "id": "butter",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Prick the potatoes all over with a fork.",
+      "Microwave them for 5 minutes, turn them over and microwave 4 to 6 minutes more until soft.",
+      "Heat the beans in a covered bowl for 2 minutes, stirring halfway.",
+      "Cut the potatoes open, add butter and salt, then the beans and cheese."
+    ],
+    "featuredRank": 32,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "microwave-mac-cheese",
+    "title": "Mac and cheese",
+    "cuisine": "American",
+    "summary": "Creamy macaroni cooked and finished in the microwave.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 1,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "macaroni",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "cheddar",
+        "quantity": 50,
+        "optional": false,
+        "prep": "grated",
+        "substitutes": [
+          "gouda"
+        ]
+      },
+      {
+        "id": "salt",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Put the macaroni, a pinch of salt and 200 ml of water in a large bowl.",
+      "Microwave for 2 minutes at a time, stirring each time, for about 6 to 8 minutes until soft and the water is gone.",
+      "Stir in the milk and cheese and microwave 30 seconds more. Season with pepper."
+    ],
+    "featuredRank": 33,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chickpea-curry",
+    "title": "Chickpea curry",
+    "cuisine": "Indian",
+    "summary": "Chickpeas in a spiced tomato and coconut sauce, made in the microwave.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "curry-powder",
+        "quantity": 8,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "precooked-rice",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Microwave the onion, garlic, ginger and oil in a large covered bowl for 3 minutes.",
+      "Stir in the curry powder, tomatoes, coconut milk and chickpeas.",
+      "Microwave covered for 8 minutes, stirring halfway, then stir in the spinach and heat 1 minute more.",
+      "Heat the rice as the pack says and serve it with the curry."
+    ],
+    "featuredRank": 34,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "bean-tacos",
+    "title": "Bean tacos",
+    "cuisine": "Mexican",
+    "summary": "Spiced black beans in warm tortillas with salsa and cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "black-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "salsa",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "avocado",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "cheese",
+        "quantity": 40,
+        "optional": true,
+        "prep": "grated"
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mash half the beans with the spices and salt, then stir in the rest.",
+      "Microwave them in a covered bowl for 2 minutes.",
+      "Wrap the tortillas in a damp paper towel and microwave for 30 seconds.",
+      "Fill the tortillas with beans, salsa, avocado and cheese, and squeeze over some lime."
+    ],
+    "featuredRank": 35,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "sweet-potato-black-beans",
+    "title": "Sweet potato with black beans and salsa",
+    "cuisine": "Mexican",
+    "summary": "Soft sweet potato filled with beans, salsa and yogurt.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 600,
+        "optional": false,
+        "prep": "2 medium ones"
+      },
+      {
+        "id": "black-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "salsa",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "corn",
+        "quantity": 70,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Prick the sweet potatoes and microwave them for 8 to 10 minutes, turning halfway, until soft.",
+      "Mix the beans, corn, cumin and salt and microwave for 2 minutes.",
+      "Split the potatoes open and fill them with the beans, salsa, lime juice and coriander."
+    ],
+    "featuredRank": 36,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "steamed-ginger-salmon",
+    "title": "Ginger-soy steamed salmon with rice",
+    "cuisine": "Chinese",
+    "summary": "Salmon steamed with ginger and soy, with rice and broccoli.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "salmon-fillet",
+        "quantity": 250,
+        "optional": false,
+        "prep": "2 fillets"
+      },
+      {
+        "id": "ginger",
+        "quantity": 15,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "broccoli",
+        "quantity": 200,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "precooked-rice",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put the salmon and broccoli in a microwave dish, scatter over the ginger and pour on the soy sauce and 2 tablespoons of water.",
+      "Cover loosely and microwave for 4 to 5 minutes until the fish flakes easily.",
+      "Heat the rice as the pack says.",
+      "Serve with the spring onion and sesame seeds on top."
+    ],
+    "featuredRank": 37,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "onigiri-tuna-mayo",
+    "title": "Onigiri with tuna mayo",
+    "cuisine": "Japanese",
+    "summary": "Rice balls filled with tuna mayonnaise.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "medium",
+    "keepsDays": 1,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "short-grain-rice",
+        "quantity": 200,
+        "optional": false,
+        "prep": "rinsed"
+      },
+      {
+        "id": "tuna",
+        "quantity": 145,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "mayonnaise",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Put the rice and 300 ml of water in a large covered bowl and microwave for 5 minutes on full power, then 10 minutes at half power.",
+      "Leave it covered for 5 minutes and let it cool until you can handle it.",
+      "Mix the tuna, mayonnaise and soy sauce.",
+      "With wet, salted hands, flatten a handful of rice, put a spoon of tuna in the middle and shape it into a ball or triangle."
+    ],
+    "featuredRank": 38,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "banana-mug-cake",
+    "title": "Banana mug cake",
+    "cuisine": "International",
+    "summary": "A soft banana cake baked in a mug.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "banana",
+        "quantity": 1,
+        "optional": false,
+        "prep": "mashed"
+      },
+      {
+        "id": "egg",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "flour",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "baking-powder",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mash the banana in a large mug and beat in the egg.",
+      "Stir in the flour, baking powder, honey and cinnamon.",
+      "Microwave for 90 seconds; the top should spring back. Let it cool for 2 minutes."
+    ],
+    "featuredRank": 39,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "baked-apple-oats",
+    "title": "Baked apple with oats",
+    "cuisine": "International",
+    "summary": "A warm apple filled with oats, raisins and cinnamon.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "microwave",
+    "equipment": [
+      "microwave"
+    ],
+    "ingredients": [
+      {
+        "id": "apple",
+        "quantity": 2,
+        "optional": false,
+        "prep": "cored"
+      },
+      {
+        "id": "oats",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "raisins",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 15,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      },
+      {
+        "id": "yogurt",
+        "quantity": 100,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Hollow out the apples a bit more with a teaspoon.",
+      "Mix the oats, raisins, cinnamon and honey and press the mix into the apples.",
+      "Microwave in a covered bowl for 3 to 4 minutes until soft. Serve with yogurt if you like."
+    ],
+    "featuredRank": 40,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "roasted-chickpeas",
+    "title": "Air-fryer roasted chickpeas",
+    "cuisine": "International",
+    "summary": "Crunchy spiced chickpeas, a cheap high-protein snack.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained and dried"
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Pat the chickpeas very dry with a clean towel.",
+      "Toss them with the oil, spices and salt.",
+      "Air-fry at 200 °C for 12 to 15 minutes, shaking the basket every 5 minutes, until crunchy."
+    ],
+    "featuredRank": 41,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "falafel-wrap",
+    "title": "Falafel wrap",
+    "cuisine": "Middle Eastern",
+    "summary": "Crispy chickpea falafel in a wrap with salad and tahini.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "medium",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained and dried"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "quartered"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "parsley",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "flour",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false,
+        "substitutes": [
+          "pita"
+        ]
+      },
+      {
+        "id": "lettuce",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "tahini",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      }
+    ],
+    "steps": [
+      "Chop the chickpeas, onion, garlic and parsley very finely (or mash them hard with a fork), then mix in the cumin, flour and salt.",
+      "Shape into 12 small patties and brush them with the oil.",
+      "Air-fry at 190 °C for 12 minutes, turning them halfway.",
+      "Stir the tahini, lemon juice and 3 tablespoons of water into a sauce.",
+      "Fill the wraps with lettuce, tomato, falafel and sauce."
+    ],
+    "featuredRank": 42,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "jerk-chicken-rice-peas",
+    "title": "Jerk chicken with rice and peas",
+    "cuisine": "Jamaican",
+    "summary": "Spicy jerk chicken with rice and kidney beans in coconut.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "jerk-seasoning",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "long-grain-rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "kidney-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Rub the chicken with the jerk seasoning, lime juice and oil and leave it for at least 10 minutes.",
+      "Put the rice, beans, coconut milk, 150 ml of water and the salt in a pan, bring to the boil and cook covered on low heat for 18 minutes.",
+      "Meanwhile air-fry the chicken at 200 °C for 18 to 20 minutes, turning halfway, until no longer pink inside.",
+      "Serve the chicken on the rice and peas with spring onion."
+    ],
+    "featuredRank": 43,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "airfryer-salmon-broccoli",
+    "title": "Salmon with rice and broccoli",
+    "cuisine": "International",
+    "summary": "Air-fried salmon with honey-soy glaze, rice and broccoli.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "salmon-fillet",
+        "quantity": 250,
+        "optional": false,
+        "prep": "2 fillets"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "broccoli",
+        "quantity": 250,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice in twice its volume of water for 12 minutes.",
+      "Mix the soy sauce, honey and garlic and brush it on the salmon.",
+      "Toss the broccoli with the oil and salt.",
+      "Air-fry the salmon and broccoli together at 190 °C for 9 to 10 minutes until the fish flakes easily."
+    ],
+    "featuredRank": 44,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chicken-quesadilla",
+    "title": "Chicken quesadilla",
+    "cuisine": "Mexican",
+    "summary": "Crisp tortillas filled with chicken, peppers and melted cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "quantity": 200,
+        "optional": false,
+        "prep": "in thin strips"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in strips"
+      },
+      {
+        "id": "paprika",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "tortilla",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 100,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "salsa",
+        "quantity": 100,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Toss the chicken and pepper with the oil, spices and salt.",
+      "Air-fry at 200 °C for 10 minutes, shaking halfway, until the chicken is cooked through.",
+      "Fill 2 tortillas with the chicken, pepper and cheese and cover each with a second tortilla.",
+      "Air-fry one at a time at 180 °C for 4 minutes, turning halfway. Cut into wedges and serve with salsa."
+    ],
+    "featuredRank": 45,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "crispy-tofu-rice",
+    "title": "Crispy tofu with rice and soy glaze",
+    "cuisine": "Chinese",
+    "summary": "Crunchy tofu cubes in a sticky soy and garlic glaze.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "tofu",
+        "quantity": 300,
+        "optional": false,
+        "prep": "pressed and cubed"
+      },
+      {
+        "id": "flour",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 15,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "broccoli",
+        "quantity": 200,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      }
+    ],
+    "steps": [
+      "Cook the rice for 12 minutes; steam the broccoli on top for the last 5.",
+      "Toss the tofu with the oil, then the flour.",
+      "Air-fry at 200 °C for 15 minutes, shaking twice, until crisp.",
+      "Warm the soy sauce, honey and garlic in a small pan for 1 minute and toss the tofu in it.",
+      "Serve on the rice and broccoli with spring onion."
+    ],
+    "featuredRank": 46,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chicken-teriyaki-bowl",
+    "title": "Chicken teriyaki rice bowl",
+    "cuisine": "Japanese",
+    "summary": "Sticky teriyaki chicken with rice and cucumber.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "quantity": 350,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Cook the rice as the pack says.",
+      "Mix the soy sauce, honey, ginger and garlic. Keep half for the end.",
+      "Toss the chicken in the other half and air-fry at 200 °C for 16 to 18 minutes, turning halfway, until cooked through.",
+      "Slice the chicken, pour over the rest of the sauce and serve on the rice with cucumber and sesame."
+    ],
+    "featuredRank": 47,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "greek-salad-pita-chips",
+    "title": "Greek salad with pita chips",
+    "cuisine": "Greek",
+    "summary": "Tomato, cucumber, olives and feta with crunchy pita chips.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "tomato",
+        "quantity": 3,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "olives",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "feta",
+        "quantity": 150,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "pita",
+        "quantity": 2,
+        "optional": false,
+        "prep": "cut in triangles"
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Brush the pita triangles with a little of the oil and air-fry at 180 °C for 5 to 6 minutes until crisp.",
+      "Mix the tomato, cucumber, onion and olives with the rest of the oil, oregano and salt.",
+      "Put the feta on top and serve with the pita chips."
+    ],
+    "featuredRank": 48,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "potato-wedges-garlic-dip",
+    "title": "Potato wedges with garlic yogurt dip",
+    "cuisine": "International",
+    "summary": "Crispy potato wedges with a cool garlic dip.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 500,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "greek-yogurt",
+        "quantity": 150,
+        "optional": false,
+        "substitutes": [
+          "yogurt"
+        ]
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "lemon-juice",
+        "quantity": 5,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Toss the wedges with the oil, paprika and salt.",
+      "Air-fry at 200 °C for 20 minutes, shaking every 5 minutes.",
+      "Stir the yogurt, garlic, lemon juice and a pinch of salt into a dip."
+    ],
+    "featuredRank": 49,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "arepas-black-beans",
+    "title": "Arepas with black beans and cheese",
+    "cuisine": "Venezuelan",
+    "summary": "Corn flatbreads filled with spiced beans and cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "medium",
+    "keepsDays": null,
+    "mainEquipment": "air-fryer",
+    "equipment": [
+      "air-fryer"
+    ],
+    "ingredients": [
+      {
+        "id": "precooked-cornmeal",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "black-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 80,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "avocado",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      }
+    ],
+    "steps": [
+      "Mix the cornmeal and salt with 300 ml of warm water and knead into a soft dough. Rest 5 minutes.",
+      "Shape 6 balls and flatten them to 1.5 cm thick. Brush with the oil.",
+      "Air-fry at 200 °C for 15 to 18 minutes, turning halfway, until they sound hollow when tapped.",
+      "Mash the beans with the cumin and warm them in the air fryer in a small dish for 3 minutes.",
+      "Split the arepas and fill them with beans, cheese and avocado."
+    ],
+    "featuredRank": 50,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "banana-oat-cookies",
+    "title": "Banana oat cookies",
+    "cuisine": "International",
+    "summary": "Soft two-ingredient cookies, with raisins.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 6,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "banana",
+        "quantity": 2,
+        "optional": false,
+        "prep": "mashed"
+      },
+      {
+        "id": "oats",
+        "quantity": 120,
+        "optional": false
+      },
+      {
+        "id": "raisins",
+        "quantity": 40,
+        "optional": false,
+        "substitutes": [
+          "dark-chocolate"
+        ]
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Heat the oven to 180 °C and line a tray with baking paper.",
+      "Mash the bananas and stir in the oats, raisins and cinnamon.",
+      "Put 12 spoonfuls on the tray and flatten them a little.",
+      "Bake for 15 minutes until golden at the edges."
+    ],
+    "featuredRank": 51,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "homemade-granola",
+    "title": "Granola",
+    "cuisine": "International",
+    "summary": "Crunchy honey-oat granola with nuts.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 8,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": 5,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "oats",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "walnuts",
+        "quantity": 80,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "honey",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "raisins",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 160 °C and line a tray with baking paper.",
+      "Mix the oats, walnuts, cinnamon and salt, then stir in the honey and oil.",
+      "Spread on the tray and bake for 20 minutes, stirring halfway.",
+      "Let it cool on the tray (it crisps up), then stir in the raisins. Keeps 2 weeks in a closed jar."
+    ],
+    "featuredRank": 52,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "baked-feta-pasta",
+    "title": "Baked feta pasta",
+    "cuisine": "Greek",
+    "summary": "Cherry tomatoes and feta roasted into a creamy pasta sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "feta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cherry-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      },
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "basil",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Put the tomatoes, garlic, oil and chili in a baking dish with the feta block in the middle.",
+      "Bake for 25 minutes. Meanwhile boil the pasta in salted water.",
+      "Mash the feta and tomatoes into a sauce, stir in the drained pasta and the basil."
+    ],
+    "featuredRank": 53,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "lentil-lasagne",
+    "title": "Lentil lasagne",
+    "cuisine": "Italian",
+    "summary": "Layers of lentil-tomato sauce, pasta and cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 4,
+    "minutes": 60,
+    "difficulty": "medium",
+    "keepsDays": 4,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "green-lentils",
+        "quantity": 200,
+        "optional": false,
+        "prep": "cooked or 400 g canned",
+        "substitutes": [
+          "precooked-lentils"
+        ]
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "passata",
+        "quantity": 500,
+        "optional": false
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "lasagne-sheets",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cooking-cream",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 120,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion, carrot and garlic in the oil for 6 minutes.",
+      "Add the lentils, passata, oregano, salt and 100 ml of water and simmer for 10 minutes.",
+      "Heat the oven to 190 °C. In a baking dish, layer sauce, lasagne sheets and a little cream; repeat 3 times.",
+      "Finish with cream and the cheese.",
+      "Bake for 35 minutes until golden and the pasta is soft. Rest 5 minutes before cutting."
+    ],
+    "featuredRank": 54,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "shakshuka",
+    "title": "Oven-baked shakshuka",
+    "cuisine": "North African",
+    "summary": "Eggs baked in a spiced tomato and pepper sauce.",
+    "mealTypes": [
+      "breakfast",
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "feta",
+        "quantity": 50,
+        "optional": true,
+        "prep": "crumbled"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "sliced-bread",
+        "quantity": 4,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Mix the tomatoes, pepper, onion, garlic, spices, oil and salt in a baking dish and bake for 15 minutes.",
+      "Make 4 hollows and crack an egg into each.",
+      "Bake 8 to 10 minutes more until the whites are set. Top with feta and eat with bread."
+    ],
+    "featuredRank": 55,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tuna-pasta-bake",
+    "title": "Tuna pasta bake",
+    "cuisine": "Italian",
+    "summary": "Pasta, tuna and sweetcorn in tomato sauce under melted cheese.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven",
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "penne",
+        "quantity": 200,
+        "optional": false,
+        "substitutes": [
+          "fusilli",
+          "macaroni"
+        ]
+      },
+      {
+        "id": "tuna",
+        "quantity": 145,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "passata",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "corn",
+        "quantity": 140,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cheese",
+        "quantity": 80,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C and boil the pasta for 2 minutes less than the pack says.",
+      "Mix the drained pasta with the tuna, passata, corn, onion, oregano and salt in a baking dish.",
+      "Cover with the cheese and bake for 20 minutes until bubbling."
+    ],
+    "featuredRank": 56,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "moroccan-chickpea-traybake",
+    "title": "Moroccan chickpea tray bake",
+    "cuisine": "Moroccan",
+    "summary": "Roasted vegetables and chickpeas with warm spices.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "zucchini",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "harissa",
+        "quantity": 15,
+        "optional": true
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "greek-yogurt",
+        "quantity": 100,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Heat the oven to 210 °C.",
+      "Toss everything except the yogurt on a large tray.",
+      "Roast for 30 minutes, turning once, until the sweet potato is soft and browned.",
+      "Serve with a spoon of yogurt if you like."
+    ],
+    "featuredRank": 57,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "sheet-pan-chicken-veg",
+    "title": "Sheet-pan chicken and vegetables",
+    "cuisine": "International",
+    "summary": "Chicken thighs roasted with potatoes and vegetables on one tray.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 45,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "paprika",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 210 °C.",
+      "Toss the potatoes, carrots, onion and garlic with half the oil and some salt on a tray and roast for 10 minutes.",
+      "Rub the chicken with the rest of the oil, paprika, oregano and salt and put it on the tray with the lemon.",
+      "Roast for 30 to 35 minutes until the chicken is cooked through and the potatoes are golden."
+    ],
+    "featuredRank": 58,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "baked-cod-tomatoes",
+    "title": "Baked cod with tomatoes and potatoes",
+    "cuisine": "Spanish",
+    "summary": "Cod baked on potatoes with tomatoes, olives and paprika.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "cod-fillet",
+        "quantity": 300,
+        "optional": false,
+        "prep": "2 fillets"
+      },
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "cherry-tomatoes",
+        "quantity": 200,
+        "optional": false,
+        "prep": "halved"
+      },
+      {
+        "id": "olives",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "paprika",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200 °C.",
+      "Toss the potatoes with half the oil and salt in a baking dish and bake for 20 minutes.",
+      "Put the cod, tomatoes, olives and garlic on top, sprinkle with paprika and the rest of the oil.",
+      "Bake for 12 to 15 minutes until the fish flakes easily. Squeeze over lemon."
+    ],
+    "featuredRank": 59,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "ardei-umpluti",
+    "title": "Ardei umpluți (stuffed peppers)",
+    "cuisine": "Romanian",
+    "summary": "Peppers stuffed with rice, vegetables and cheese, baked in tomato sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 50,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "oven",
+    "equipment": [
+      "oven"
+    ],
+    "ingredients": [
+      {
+        "id": "bell-pepper",
+        "quantity": 4,
+        "optional": false,
+        "prep": "tops cut off, seeds removed"
+      },
+      {
+        "id": "precooked-rice",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "cheese",
+        "quantity": 100,
+        "optional": false,
+        "prep": "crumbled"
+      },
+      {
+        "id": "egg",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "parsley",
+        "quantity": 10,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "passata",
+        "quantity": 300,
+        "optional": false
+      },
+      {
+        "id": "sour-cream",
+        "quantity": 100,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Heat the oven to 190 °C.",
+      "Mix the rice, onion, carrot, cheese, egg, parsley, salt and pepper and fill the peppers.",
+      "Stand them in a baking dish, pour the passata and 100 ml of water around them and cover with foil.",
+      "Bake for 30 minutes, take off the foil and bake 10 minutes more. Serve with sour cream."
+    ],
+    "featuredRank": 60,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "Egg fried rice",
+    "cuisine": "Chinese",
+    "summary": "Leftover rice, eggs and peas in one pan.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "peas",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Use cold cooked rice; yesterday's is ideal. If not, cook it for 12 minutes and spread it out to cool.",
+      "Fry the garlic and carrot in the oil over high heat for 2 minutes.",
+      "Push everything aside, scramble the eggs, then mix them in.",
+      "Add the rice and peas, stir-fry for 4 minutes and finish with soy sauce."
+    ],
+    "featuredRank": 61,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "spanish-omelette",
+    "title": "Spanish omelette",
+    "cuisine": "Spanish",
+    "summary": "Thick potato and onion omelette, good hot or cold.",
+    "mealTypes": [
+      "dinner",
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "medium",
+    "keepsDays": 2,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "egg",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the potatoes and onion in the oil over low-medium heat for 15 minutes, covered, until soft.",
+      "Beat the eggs with the salt and stir in the potatoes and onion (pour off most of the oil first).",
+      "Pour back into the pan and cook on low heat for 6 minutes until almost set.",
+      "Slide it onto a plate, flip it back into the pan and cook 2 minutes more."
+    ],
+    "featuredRank": 62,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "mushroom-risotto",
+    "title": "Mushroom risotto",
+    "cuisine": "Italian",
+    "summary": "Creamy rice with mushrooms and parmesan.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "medium",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "risotto-rice",
+        "quantity": 160,
+        "optional": false
+      },
+      {
+        "id": "mushroom",
+        "quantity": 250,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 800,
+        "optional": false
+      },
+      {
+        "id": "parmesan",
+        "quantity": 40,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the mushrooms in the oil over high heat for 5 minutes and set aside.",
+      "In the same pan, soften the onion and garlic in half the butter for 4 minutes, then stir in the rice for 1 minute.",
+      "Add the hot stock one ladle at a time, stirring often and waiting until it's absorbed, for about 18 minutes.",
+      "Stir in the mushrooms, parmesan and the rest of the butter. Season and rest 2 minutes."
+    ],
+    "featuredRank": 63,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "thai-green-curry-veg",
+    "title": "Thai green curry with vegetables",
+    "cuisine": "Thai",
+    "summary": "Coconut green curry with vegetables and tofu.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 30,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "green-curry-paste",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "tofu",
+        "quantity": 200,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in strips"
+      },
+      {
+        "id": "broccoli",
+        "quantity": 150,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "green-beans",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 10,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice as the pack says.",
+      "Fry the curry paste in the oil for 1 minute, then stir in the coconut milk.",
+      "Add the vegetables and tofu and simmer for 8 minutes.",
+      "Season with soy sauce and lime juice and serve with the rice. (Check the paste: some contain shrimp.)"
+    ],
+    "featuredRank": 64,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "dal-tadka",
+    "title": "Dal tadka",
+    "cuisine": "Indian",
+    "summary": "Yellow lentils finished with spices fried in oil.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "turmeric",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "cumin",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true,
+        "prep": "sliced"
+      },
+      {
+        "id": "garam-masala",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Simmer the rinsed lentils with the turmeric and 600 ml of water for 20 minutes until soft. Cook the rice alongside.",
+      "Stir the tomato and salt into the lentils.",
+      "In a small pan, heat the oil and fry the cumin for 30 seconds, then the onion, garlic and chili for 5 minutes.",
+      "Pour the hot spiced oil over the dal, sprinkle with garam masala and serve with the rice."
+    ],
+    "featuredRank": 65,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "feijao-black-beans-rice",
+    "title": "Black beans with rice (feijão)",
+    "cuisine": "Brazilian",
+    "summary": "Garlicky stewed black beans with rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "black-beans",
+        "quantity": 480,
+        "optional": false,
+        "prep": "with their liquid"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 4,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "paprika",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "cumin",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Cook the rice in twice its volume of water for 12 minutes.",
+      "Fry the onion and garlic in the oil for 5 minutes, then add the spices.",
+      "Add the beans with their liquid and simmer for 15 minutes; mash a few to thicken.",
+      "Season and serve over the rice with lime."
+    ],
+    "featuredRank": 66,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "vegan-erwtensoep",
+    "title": "Vegan split pea soup (erwtensoep)",
+    "cuisine": "Dutch",
+    "summary": "Thick Dutch pea soup with vegetables.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 4,
+    "minutes": 60,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "split-peas",
+        "quantity": 300,
+        "optional": false,
+        "prep": "rinsed"
+      },
+      {
+        "id": "potato",
+        "quantity": 250,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "celery",
+        "quantity": 100,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 1500,
+        "optional": false
+      },
+      {
+        "id": "smoked-sausage",
+        "quantity": 275,
+        "optional": true,
+        "prep": "sliced"
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Bring the peas and stock to the boil, then simmer for 30 minutes with the lid half on.",
+      "Add the vegetables and simmer 25 minutes more, stirring often so it doesn't stick.",
+      "Season. It gets very thick when cool; add water when you reheat it.",
+      "Smoked sausage is a classic optional extra (it makes it not vegan)."
+    ],
+    "featuredRank": 67,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "peanut-stew-sweet-potato",
+    "title": "Peanut stew with sweet potato",
+    "cuisine": "Ghanaian",
+    "summary": "Rich peanut and tomato stew with sweet potato and spinach.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "sweet-potato",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in cubes"
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "chili",
+        "quantity": 1,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "spinach",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fry the onion, garlic, ginger and chili in the oil for 5 minutes.",
+      "Add the sweet potato, tomatoes and stock and simmer for 20 minutes.",
+      "Stir in the peanut butter until smooth, then the spinach for 2 minutes.",
+      "Season and serve as it is or with rice."
+    ],
+    "featuredRank": 68,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "mujaddara",
+    "title": "Mujaddara (lentils, rice and crispy onion)",
+    "cuisine": "Lebanese",
+    "summary": "Lentils and rice topped with deep-golden onions.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "green-lentils",
+        "quantity": 120,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "cumin",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "yogurt",
+        "quantity": 100,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Simmer the lentils in 600 ml of water for 15 minutes.",
+      "Meanwhile fry the onions in the oil over medium heat for 15 minutes, stirring often, until deep brown.",
+      "Add the rice, cumin, salt and half the onions to the lentils, with water to just cover. Cook covered on low heat for 15 minutes.",
+      "Serve topped with the rest of the onions and yogurt if you like."
+    ],
+    "featuredRank": 69,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "rice-congee-ginger",
+    "title": "Savoury rice congee with ginger",
+    "cuisine": "Chinese",
+    "summary": "Soft rice porridge with ginger, soy and spring onion.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 2,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "ginger",
+        "quantity": 15,
+        "optional": false,
+        "prep": "in thin sticks"
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 1000,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": true,
+        "prep": "soft-boiled"
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bring the rice, ginger and stock to the boil.",
+      "Simmer on low heat for 30 minutes, stirring often, until thick and creamy. Add water if needed.",
+      "Serve with soy sauce and spring onion, and an egg if you like."
+    ],
+    "featuredRank": 70,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "vegetable-ciorba",
+    "title": "Vegetable ciorbă",
+    "cuisine": "Romanian",
+    "summary": "Sour Romanian vegetable soup with lemon and herbs.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "servings": 4,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 4,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "celery",
+        "quantity": 100,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "potato",
+        "quantity": 300,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "green-beans",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 1500,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "parsley",
+        "quantity": 15,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "sour-cream",
+        "quantity": 80,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fry the onion, carrot and celery in the oil for 5 minutes.",
+      "Add the stock, pepper and potatoes and simmer for 15 minutes.",
+      "Add the beans and tomatoes and simmer 10 minutes more.",
+      "Turn off the heat and stir in the lemon juice (to taste: it should be sour), parsley and salt. Serve with sour cream."
+    ],
+    "featuredRank": 71,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tomato-egg-stir-fry",
+    "title": "Tomato and egg stir-fry with rice",
+    "cuisine": "Chinese",
+    "summary": "Soft scrambled egg and juicy tomato over rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 3,
+        "optional": false,
+        "prep": "in wedges"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "sugar",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice in twice its volume of water for 12 minutes.",
+      "Beat the eggs with a pinch of salt and scramble them softly in half the oil. Take them out.",
+      "Fry the tomatoes in the rest of the oil for 3 minutes until juicy, with the sugar and soy sauce.",
+      "Return the eggs, stir once and serve over rice with spring onion."
+    ],
+    "featuredRank": 72,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "miso-ramen-egg",
+    "title": "Miso ramen with soft egg",
+    "cuisine": "Japanese",
+    "summary": "Noodles in miso broth with a soft egg and greens.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "ramen-noodles",
+        "quantity": 160,
+        "optional": false,
+        "substitutes": [
+          "egg-noodles"
+        ]
+      },
+      {
+        "id": "miso-paste",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 900,
+        "optional": false
+      },
+      {
+        "id": "egg",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "spinach",
+        "quantity": 80,
+        "optional": false
+      },
+      {
+        "id": "corn",
+        "quantity": 70,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "ginger",
+        "quantity": 5,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "sesame-seeds",
+        "quantity": 5,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Boil the eggs for 6½ minutes, cool them in cold water and peel.",
+      "Heat the stock with the garlic and ginger, take it off the boil and stir in the miso.",
+      "Cook the noodles as the pack says and divide them between bowls with the spinach and corn.",
+      "Pour over the hot broth and top with the halved eggs, spring onion and sesame."
+    ],
+    "featuredRank": 73,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "menemen",
+    "title": "Menemen",
+    "cuisine": "Turkish",
+    "summary": "Soft scrambled eggs with peppers and tomato.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "egg",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 3,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "sliced-bread",
+        "quantity": 4,
+        "optional": false,
+        "substitutes": [
+          "pita"
+        ]
+      }
+    ],
+    "steps": [
+      "Fry the pepper (and onion if using) in the oil for 5 minutes.",
+      "Add the tomatoes and cook for 5 minutes until soft.",
+      "Stir in the beaten eggs and cook gently, stirring, for 2 minutes until just set.",
+      "Season with salt and chili flakes and eat with bread."
+    ],
+    "featuredRank": 74,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "mushroom-stroganoff",
+    "title": "Mushroom stroganoff",
+    "cuisine": "Russian",
+    "summary": "Mushrooms in a creamy paprika sauce with rice.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 25,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "mushroom",
+        "quantity": 400,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "paprika",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "sour-cream",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "vegetable-stock",
+        "quantity": 150,
+        "optional": false
+      },
+      {
+        "id": "parsley",
+        "quantity": 10,
+        "optional": true,
+        "prep": "chopped"
+      },
+      {
+        "id": "butter",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false,
+        "substitutes": [
+          "pasta"
+        ]
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice for 12 minutes.",
+      "Fry the mushrooms in the butter over high heat for 6 minutes, then add the onion and garlic for 4 minutes.",
+      "Stir in the paprika, then the stock, and simmer for 3 minutes.",
+      "Off the heat, stir in the sour cream. Season and serve with rice and parsley."
+    ],
+    "featuredRank": 75,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "rijstebrij",
+    "title": "Rice pudding (rijstebrij)",
+    "cuisine": "Dutch",
+    "summary": "Creamy Dutch rice pudding with cinnamon.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 4,
+    "minutes": 35,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "short-grain-rice",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 1000,
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "quantity": 10,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bring the milk to the boil in a large pan, watching it so it doesn't boil over.",
+      "Stir in the rice and cook on the lowest heat for 30 minutes, stirring often so it doesn't stick.",
+      "Stir in the sugar and serve warm or cold with cinnamon."
+    ],
+    "featuredRank": 76,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chicken-paprikash",
+    "title": "Chicken paprikash",
+    "cuisine": "Hungarian",
+    "summary": "Chicken in a creamy paprika and pepper sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "quantity": 400,
+        "optional": false,
+        "prep": "in pieces"
+      },
+      {
+        "id": "onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in strips"
+      },
+      {
+        "id": "paprika",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "sour-cream",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false,
+        "substitutes": [
+          "pasta"
+        ]
+      }
+    ],
+    "steps": [
+      "Brown the chicken in the oil for 5 minutes and take it out.",
+      "Fry the onions for 8 minutes until soft, then stir in the paprika off the heat.",
+      "Add the pepper, tomatoes, chicken and 100 ml of water and simmer covered for 20 minutes. Cook the rice meanwhile.",
+      "Stir in the sour cream off the heat and serve with the rice."
+    ],
+    "featuredRank": 77,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "title": "Spaghetti bolognese",
+    "cuisine": "Italian",
+    "summary": "Beef and tomato ragù with spaghetti.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 4,
+    "minutes": 40,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "minced-beef",
+        "quantity": 400,
+        "optional": false
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely diced"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "chopped-tomatoes",
+        "quantity": 800,
+        "optional": false
+      },
+      {
+        "id": "tomato-paste",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "dried-oregano",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "spaghetti",
+        "quantity": 400,
+        "optional": false,
+        "substitutes": [
+          "penne"
+        ]
+      },
+      {
+        "id": "parmesan",
+        "quantity": 40,
+        "optional": true,
+        "prep": "grated"
+      },
+      {
+        "id": "oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 4,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Fry the onion, carrot and garlic in the oil for 5 minutes.",
+      "Add the beef and fry for 6 minutes, breaking it up, until browned.",
+      "Stir in the tomato paste, tomatoes and oregano and simmer for 20 minutes.",
+      "Boil the spaghetti in salted water and serve with the sauce and parmesan."
+    ],
+    "featuredRank": 78,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "beef-broccoli-stir-fry",
+    "title": "Beef and broccoli stir-fry",
+    "cuisine": "Chinese",
+    "summary": "Quick beef strips and broccoli in a soy-garlic sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "beef-strips",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "broccoli",
+        "quantity": 300,
+        "optional": false,
+        "prep": "in florets"
+      },
+      {
+        "id": "garlic",
+        "quantity": 2,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "ginger",
+        "quantity": 10,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      },
+      {
+        "id": "flour",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "rice",
+        "quantity": 150,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cook the rice for 12 minutes.",
+      "Toss the beef with the flour and half the soy sauce.",
+      "Stir-fry the beef in a very hot pan with the oil for 2 minutes and take it out.",
+      "Stir-fry the broccoli, garlic and ginger with 3 tablespoons of water for 4 minutes.",
+      "Return the beef with the rest of the soy sauce and the honey, toss for 1 minute and serve on the rice."
+    ],
+    "featuredRank": 79,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "garlic-prawn-pasta",
+    "title": "Garlic prawn pasta",
+    "cuisine": "Italian",
+    "summary": "Spaghetti with prawns, garlic, chili and lemon.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "servings": 2,
+    "minutes": 20,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": "stove",
+    "equipment": [
+      "stove"
+    ],
+    "ingredients": [
+      {
+        "id": "pasta",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "prawns",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "garlic",
+        "quantity": 3,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "zest and juice"
+      },
+      {
+        "id": "parsley",
+        "quantity": 10,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Boil the spaghetti in salted water. Keep a cup of the water.",
+      "Fry the garlic and chili in the oil over low heat for 2 minutes without browning.",
+      "Add the prawns and cook 2 to 3 minutes until pink all through.",
+      "Toss in the pasta, lemon, parsley and a splash of pasta water."
+    ],
+    "featuredRank": 80,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "overnight-oats",
+    "title": "Overnight oats",
+    "cuisine": "International",
+    "summary": "Oats soaked overnight in milk and yogurt, with fruit.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "oats",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "quantity": 100,
+        "optional": false,
+        "substitutes": [
+          "plant-milk"
+        ]
+      },
+      {
+        "id": "yogurt",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "frozen-berries",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 10,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Mix the oats, milk and yogurt in a jar.",
+      "Put the berries on top, close the jar and leave it in the fridge overnight.",
+      "Stir and eat cold, with honey if you like."
+    ],
+    "featuredRank": 81,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "avocado-crispbread",
+    "title": "Smashed avocado on rye crispbread",
+    "cuisine": "International",
+    "summary": "Lemony avocado on crunchy rye crispbread.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "avocado",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "rye-crispbread",
+        "quantity": 3,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cherry-tomatoes",
+        "quantity": 60,
+        "optional": true,
+        "prep": "halved"
+      }
+    ],
+    "steps": [
+      "Mash the avocado with the lemon juice and salt.",
+      "Spread it on the crispbread and top with tomatoes and chili."
+    ],
+    "featuredRank": 82,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "greek-yogurt-bowl",
+    "title": "Greek yogurt bowl with honey, oats and fruit",
+    "cuisine": "Greek",
+    "summary": "Thick yogurt with fruit, oats and honey.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "greek-yogurt",
+        "quantity": 200,
+        "optional": false
+      },
+      {
+        "id": "banana",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "frozen-berries",
+        "quantity": 50,
+        "optional": false,
+        "prep": "thawed"
+      },
+      {
+        "id": "oats",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "walnuts",
+        "quantity": 15,
+        "optional": true,
+        "prep": "chopped"
+      }
+    ],
+    "steps": [
+      "Spoon the yogurt into a bowl.",
+      "Top with the fruit, oats, walnuts and honey."
+    ],
+    "featuredRank": 83,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "chia-pudding-coconut",
+    "title": "Chia pudding with coconut milk",
+    "cuisine": "International",
+    "summary": "Creamy chia seeds soaked in coconut milk with mango.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "servings": 2,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": 3,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "chia-seeds",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "coconut-milk",
+        "quantity": 250,
+        "optional": false
+      },
+      {
+        "id": "plant-milk",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "frozen-mango",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "quantity": 15,
+        "optional": false,
+        "substitutes": [
+          "sugar"
+        ]
+      }
+    ],
+    "steps": [
+      "Stir the chia, coconut milk, plant milk and honey in a jar. Stir again after 5 minutes so it doesn't clump.",
+      "Leave it in the fridge for at least 3 hours or overnight.",
+      "Top with the mango (it thaws in the fridge)."
+    ],
+    "featuredRank": 84,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "tuna-white-bean-salad",
+    "title": "Tuna and white bean salad",
+    "cuisine": "Italian",
+    "summary": "High-protein salad of tuna, beans, onion and lemon.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "tuna",
+        "quantity": 145,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "white-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "cherry-tomatoes",
+        "quantity": 150,
+        "optional": false,
+        "prep": "halved"
+      },
+      {
+        "id": "parsley",
+        "quantity": 10,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "lemon",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mix the lemon juice, oil, salt and pepper in a bowl.",
+      "Add everything else and toss gently."
+    ],
+    "featuredRank": 85,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "caprese-salad",
+    "title": "Caprese salad",
+    "cuisine": "Italian",
+    "summary": "Tomato, mozzarella and basil with olive oil.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "tomato",
+        "quantity": 3,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "mozzarella",
+        "quantity": 125,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "basil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 20,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "baguette",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Lay the tomato and mozzarella slices on a plate, overlapping.",
+      "Tuck in the basil, drizzle with oil and season. Eat with bread."
+    ],
+    "featuredRank": 86,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "hummus-veg-wrap",
+    "title": "Hummus and vegetable wrap",
+    "cuisine": "Middle Eastern",
+    "summary": "Wraps filled with hummus and crunchy vegetables.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "hummus",
+        "quantity": 100,
+        "optional": false
+      },
+      {
+        "id": "carrot",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in sticks"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in strips"
+      },
+      {
+        "id": "lettuce",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "chili-flakes",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spread each wrap with hummus.",
+      "Add the vegetables, roll them up tightly and cut in half."
+    ],
+    "featuredRank": 87,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "smashed-chickpea-sandwich",
+    "title": "Smashed chickpea sandwich",
+    "cuisine": "International",
+    "summary": "Creamy smashed chickpeas with lemon on bread.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 2,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "tahini",
+        "quantity": 20,
+        "optional": false,
+        "substitutes": [
+          "mayonnaise"
+        ]
+      },
+      {
+        "id": "lemon-juice",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "sliced-bread",
+        "quantity": 4,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mash the chickpeas with a fork, leaving some chunks.",
+      "Mix in the tahini, lemon, onion, salt and pepper.",
+      "Spread on 2 slices of bread, add cucumber and close with the other slices."
+    ],
+    "featuredRank": 88,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "black-bean-corn-salad",
+    "title": "Black bean and corn salad",
+    "cuisine": "Mexican",
+    "summary": "Beans, corn, pepper and avocado with lime.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": 1,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "black-beans",
+        "quantity": 240,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "corn",
+        "quantity": 140,
+        "optional": false,
+        "prep": "drained"
+      },
+      {
+        "id": "bell-pepper",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      },
+      {
+        "id": "avocado",
+        "quantity": 1,
+        "optional": false,
+        "prep": "diced"
+      },
+      {
+        "id": "lime",
+        "quantity": 2,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "cumin",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      },
+      {
+        "id": "salt",
+        "quantity": 2,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mix the lime juice, oil, cumin and salt in a bowl.",
+      "Add everything else and toss."
+    ],
+    "featuredRank": 89,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "panzanella",
+    "title": "Panzanella",
+    "cuisine": "Italian",
+    "summary": "Tuscan salad of tomatoes and day-old bread.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "baguette",
+        "quantity": 1,
+        "optional": false,
+        "prep": "day-old, in chunks",
+        "substitutes": [
+          "sliced-bread"
+        ]
+      },
+      {
+        "id": "tomato",
+        "quantity": 4,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "in chunks"
+      },
+      {
+        "id": "red-onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "basil",
+        "quantity": 10,
+        "optional": false
+      },
+      {
+        "id": "olive-oil",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "vinegar",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "quantity": 3,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Mix the tomatoes with the salt and leave for 5 minutes to release their juice.",
+      "Add the bread, cucumber, onion, oil and vinegar and toss well.",
+      "Leave for 10 minutes so the bread soaks up the juices. Add basil."
+    ],
+    "featuredRank": 90,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "asian-slaw-peanut",
+    "title": "Asian slaw with peanut dressing",
+    "cuisine": "Southeast Asian",
+    "summary": "Crunchy cabbage and carrot slaw with peanut dressing.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 15,
+    "difficulty": "easy",
+    "keepsDays": 1,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "quantity": 300,
+        "optional": false,
+        "prep": "finely shredded"
+      },
+      {
+        "id": "carrot",
+        "quantity": 2,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "spring-onion",
+        "quantity": 2,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "soy-sauce",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "rice-vinegar",
+        "quantity": 15,
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "quantity": 1,
+        "optional": false,
+        "prep": "juiced"
+      },
+      {
+        "id": "peanuts",
+        "quantity": 20,
+        "optional": false,
+        "prep": "chopped"
+      },
+      {
+        "id": "coriander",
+        "quantity": 10,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Whisk the peanut butter, soy sauce, vinegar, lime juice and 2 tablespoons of water.",
+      "Toss with the vegetables and top with peanuts and coriander."
+    ],
+    "featuredRank": 91,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "smoked-salmon-bagel",
+    "title": "Smoked salmon and cream cheese bagel",
+    "cuisine": "American",
+    "summary": "Bagel with cream cheese, smoked salmon and cucumber.",
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "bagel",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cream-cheese",
+        "quantity": 40,
+        "optional": false
+      },
+      {
+        "id": "smoked-salmon",
+        "quantity": 50,
+        "optional": false
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "thinly sliced"
+      },
+      {
+        "id": "lemon-juice",
+        "quantity": 5,
+        "optional": false
+      },
+      {
+        "id": "pepper",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Cut the bagel in half and spread with cream cheese.",
+      "Add the cucumber and salmon, a squeeze of lemon and pepper. (Not for pregnant people: cold-smoked fish.)"
+    ],
+    "featuredRank": 92,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "broodje-haring",
+    "title": "Broodje haring",
+    "cuisine": "Dutch",
+    "summary": "Dutch soused herring in a soft roll with chopped onion.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "herring",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "baguette",
+        "quantity": 1,
+        "optional": false,
+        "prep": "cut into 2 soft rolls",
+        "substitutes": [
+          "sliced-bread"
+        ]
+      },
+      {
+        "id": "onion",
+        "quantity": 1,
+        "optional": false,
+        "prep": "finely chopped"
+      }
+    ],
+    "steps": [
+      "Cut the rolls open.",
+      "Put a herring in each and top with onion. (Not for pregnant people: raw fish.)"
+    ],
+    "featuredRank": 93,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "peanut-banana-wrap",
+    "title": "Peanut butter and banana wrap",
+    "cuisine": "International",
+    "summary": "A quick, filling wrap with peanut butter and banana.",
+    "mealTypes": [
+      "snack"
+    ],
+    "servings": 1,
+    "minutes": 5,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "tortilla",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "peanut-butter",
+        "quantity": 30,
+        "optional": false
+      },
+      {
+        "id": "banana",
+        "quantity": 1,
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "quantity": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spread the wrap with peanut butter.",
+      "Put the whole banana on one edge, sprinkle with cinnamon and roll it up."
+    ],
+    "featuredRank": 94,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  },
+  {
+    "id": "roast-chicken-wrap",
+    "title": "Chicken wrap with ready-roasted chicken",
+    "cuisine": "International",
+    "summary": "Shop-bought roast chicken in a wrap with salad and yogurt sauce.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "servings": 2,
+    "minutes": 10,
+    "difficulty": "easy",
+    "keepsDays": null,
+    "mainEquipment": null,
+    "equipment": [],
+    "ingredients": [
+      {
+        "id": "roast-chicken",
+        "quantity": 200,
+        "optional": false,
+        "prep": "shredded"
+      },
+      {
+        "id": "tortilla",
+        "quantity": 2,
+        "optional": false
+      },
+      {
+        "id": "lettuce",
+        "quantity": 60,
+        "optional": false
+      },
+      {
+        "id": "tomato",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "cucumber",
+        "quantity": 1,
+        "optional": false,
+        "prep": "sliced"
+      },
+      {
+        "id": "greek-yogurt",
+        "quantity": 60,
+        "optional": false,
+        "substitutes": [
+          "yogurt"
+        ]
+      },
+      {
+        "id": "garlic",
+        "quantity": 1,
+        "optional": false,
+        "prep": "grated"
+      },
+      {
+        "id": "salt",
+        "quantity": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      "Stir the yogurt, garlic and salt into a sauce.",
+      "Fill the wraps with lettuce, tomato, cucumber, chicken and sauce, and roll them up."
+    ],
+    "featuredRank": 95,
+    "source": "Cooly team",
+    "checkedBy": "Cooly team"
+  }
+]

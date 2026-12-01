@@ -35,10 +35,12 @@ import {
  * "You can cook 3 recipes right now." Numbers over adjectives.
  * With a price range set, it says so, because a free-to-cook recipe can sit below a "From" price.
  */
-function summary(counts: Record<Status, number>, range: Range): string {
-  const { ready, few } = counts;
+function summary(counts: Record<Status, number>, range: Range, hasItems: boolean): string {
+  const { ready, few, many } = counts;
   const limited = range.minCents > 0 || range.maxCents !== null;
   const scope = limited ? " in this price range" : "";
+  // Searched with only a price, filters or a sort (D-29): say what's there and what would help.
+  if (!hasItems) return `${plural(ready + few + many, "recipe", "recipes")}${scope}. Add what you have to see what you can cook.`;
   if (ready > 0) return `You can cook ${plural(ready, "recipe", "recipes")} right now${scope}.`;
   if (few > 0)
     return `Nothing${scope} is ready yet, but ${plural(few, "recipe is", "recipes are")} missing only a few things.`;
@@ -58,11 +60,20 @@ function budgetLabel(range: Range): string {
   return `${formatEUR(range.minCents)} – ${formatEUR(range.maxCents)}`;
 }
 
+/** True when a price range, a filter or a sort other than Best match is set: enough to search with. */
+function hasCriteria(): boolean {
+  const range = priceRangeStore.get();
+  return (
+    range.minCents > 0 || range.maxCents !== null || activeFilterCount(constraintsStore.get()) > 0 || sortStore.get() !== "recommended"
+  );
+}
+
 /**
  * The start page and the results in one screen. At first it shows the question and the search
- * controls. Results appear below once a search is committed with at least one ingredient added:
- * Enter, the arrow button or leaving the ingredient field, or applying a budget, filters or a sort.
- * Without ingredients nothing is searched, and removing the last one goes back to the start screen.
+ * controls. Results appear below once a search is committed: Enter, the arrow button or leaving the
+ * ingredient field with at least one ingredient added, or applying a budget, filters or a sort, which
+ * search even with an empty fridge (D-29). Emptying the fridge goes back to the start screen unless a
+ * price, a filter or a sort is still set.
  * Each search goes through fetchRecipes(), which simulates the server round trip.
  */
 export function RecipesScreen() {
@@ -91,8 +102,7 @@ export function RecipesScreen() {
   const hydrated = storedFridge !== null && today !== null && staples !== null;
   const fridge = useMemo(() => storedFridge ?? {}, [storedFridge]);
   const hasItems = Object.keys(fridge).length > 0;
-  // Results only ever show for a fridge with something in it.
-  const committed = (committedByUser || result !== null) && hasItems;
+  const committed = committedByUser || result !== null;
 
   /** Sends the current search (read fresh from the stores) and shows the answer when it arrives. */
   const send = useCallback(
@@ -112,7 +122,9 @@ export function RecipesScreen() {
         if (id !== request.current) return; // a newer search was sent meanwhile
         setResult(page);
         setLoading(false);
-        setAnnouncement(announce ? announce(page) : summary(page.counts, query.range));
+        setAnnouncement(
+          announce ? announce(page) : summary(page.counts, query.range, Object.keys(query.fridge).length > 0),
+        );
       });
     },
     [today],
@@ -132,15 +144,23 @@ export function RecipesScreen() {
     });
   }
 
-  /** A committed search from the user: controls go inactive until the answer arrives. */
+  /** Back to the start screen, dropping any answer still on its way. */
+  const reset = useCallback(() => {
+    request.current++;
+    setLoading(false);
+    setCommitted(false);
+    setResult(null);
+  }, []);
+
+  /**
+   * A committed search from the user: controls go inactive until the answer arrives.
+   * `force` (applying a budget, filters or a sort) searches even with nothing in the fridge (D-29).
+   */
   const search = useCallback(
-    (announce?: (r: RecommendPage) => string) => {
-      if (Object.keys(fridgeStore.get()).length === 0) {
-        // Nothing to search with: stay on (or go back to) the start screen, and drop any answer still on its way.
-        request.current++;
-        setLoading(false);
-        setCommitted(false);
-        setResult(null);
+    (announce?: (r: RecommendPage) => string, force = false) => {
+      if (Object.keys(fridgeStore.get()).length === 0 && !force && !hasCriteria()) {
+        // Nothing to search with: stay on (or go back to) the start screen.
+        reset();
         return;
       }
       setCommitted(true);
@@ -149,7 +169,7 @@ export function RecipesScreen() {
       setShowOutside(false);
       send(announce);
     },
-    [send],
+    [send, reset],
   );
 
   // Coming back with a filled fridge: fetch the results straight away.
@@ -206,14 +226,15 @@ export function RecipesScreen() {
   );
   const clearUndo = useCallback(() => setUndo(null), []);
 
-  function add(ingredient: Ingredient) {
-    addToFridge(ingredient.id, ingredient.defaultQuantity);
-    setAnnouncement(`Added ${spokenAmount(ingredient.defaultQuantity, ingredient)}.`);
+  function add(ingredient: Ingredient, quantity: number) {
+    addToFridge(ingredient.id, quantity);
+    setAnnouncement(`Added ${spokenAmount(quantity, ingredient)}.`);
   }
 
   function remove(ingredient: Ingredient) {
     const previous = fridgeStore.get();
     removeFromFridge(ingredient.id);
+    if (Object.keys(fridgeStore.get()).length === 0 && !hasCriteria()) reset();
     setAnnouncement(`Removed ${ingredient.name.toLowerCase()}.`);
     offerUndo(`Removed ${ingredient.name.toLowerCase()}.`, previous);
   }
@@ -222,6 +243,7 @@ export function RecipesScreen() {
     const previous = fridgeStore.get();
     const count = Object.keys(previous).length;
     fridgeStore.set({});
+    if (!hasCriteria()) reset();
     setAnnouncement(`Removed all ${plural(count, "ingredient", "ingredients")}.`);
     offerUndo(`Removed ${plural(count, "ingredient", "ingredients")}.`, previous);
   }
@@ -297,7 +319,7 @@ export function RecipesScreen() {
                 value={range}
                 onApply={(next) => {
                   priceRangeStore.set(next);
-                  search();
+                  search(undefined, true);
                 }}
                 limitCents={limitCents}
                 mostExpensiveCents={maxCents}
@@ -321,7 +343,7 @@ export function RecipesScreen() {
               value={constraints}
               onApply={(next) => {
                 constraintsStore.set(next);
-                search((r) => `Filters applied. ${plural(r.total, "recipe matches", "recipes match")}.`);
+                search((r) => `Filters applied. ${plural(r.total, "recipe matches", "recipes match")}.`, true);
               }}
               countFor={(draft) => preview(draft, range).ranked.length}
             />
@@ -339,7 +361,7 @@ export function RecipesScreen() {
               value={sort}
               onChange={(next) => {
                 sortStore.set(next);
-                search(() => `Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`);
+                search(() => `Sorted by ${SORT_OPTIONS.find((o) => o.id === next)!.label.toLowerCase()}.`, true);
               }}
             />
           </div>
@@ -368,7 +390,7 @@ export function RecipesScreen() {
                 />
               ) : (
                 <>
-                  <p className="scroll-fx font-display text-title-2 font-semibold">{summary(result.counts, range)}</p>
+                  <p className="scroll-fx font-display text-title-2 font-semibold">{summary(result.counts, range, hasItems)}</p>
                   {STATUS_ORDER.map((status) => {
                     const list = result.items.filter((r) => r.match.status === status);
                     // Empty lists are never shown, and a list whose recipes are all on later pages

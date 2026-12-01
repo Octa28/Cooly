@@ -6,13 +6,9 @@ import { card, primaryButton } from "@/components/ui/styles";
 import { nextUndoId, type UndoOffer, UndoToast } from "@/components/ui/UndoToast";
 import { IngredientSearch } from "@/components/recipes/IngredientSearch";
 import { getIngredient, INGREDIENTS } from "@/lib/data";
-import { formatAmount, plural, spokenAmount } from "@/lib/format";
-import type { Fridge, Ingredient, Unit } from "@/lib/types";
+import { formatAmount, plural, QUANTITY_STEP, spokenAmount, UNIT_WORD } from "@/lib/format";
+import type { Fridge, Ingredient } from "@/lib/types";
 import { addToFridge, fridgeStore } from "@/lib/user-state";
-
-/** How much one tap on − or + changes, per unit. */
-const STEP: Record<Unit, number> = { g: 50, ml: 100, pcs: 1 };
-const UNIT_WORD: Record<Unit, string> = { g: "grams", ml: "millilitres", pcs: "pieces" };
 
 /** Categories in the order they appear in data/ingredients.json (vegetables before tins, and so on). */
 const CATEGORY_ORDER = [...new Set(INGREDIENTS.map((i) => i.category))];
@@ -57,9 +53,9 @@ export function FridgeScreen() {
     setAnnouncement(spokenAmount(quantity, ingredient));
   }
 
-  function add(ingredient: Ingredient) {
-    addToFridge(ingredient.id, ingredient.defaultQuantity);
-    setAnnouncement(`Added ${spokenAmount(ingredient.defaultQuantity, ingredient)}.`);
+  function add(ingredient: Ingredient, quantity: number) {
+    addToFridge(ingredient.id, quantity);
+    setAnnouncement(`Added ${spokenAmount(quantity, ingredient)}.`);
   }
 
   function stopAdding() {
@@ -126,7 +122,7 @@ function FridgeRow({
   quantity: number;
   onChange: (q: number) => void;
 }) {
-  const step = STEP[ingredient.unit];
+  const step = QUANTITY_STEP[ingredient.unit];
   const name = ingredient.name.toLowerCase();
   const [text, setText] = useState<string | null>(null); // null while not editing
   const [error, setError] = useState(false);
